@@ -1,0 +1,292 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 1779,
+    "sha256": "9252b8c8fd8b5d79b240e36ef25527fe0abd419a69c688620171a16ba6786c20"
+  },
+  {
+    "path": "CLAUDE.md",
+    "bytes": 456,
+    "sha256": "6250c7f771216a7634bf3922c3f6c7426dad2e8c6ae6bb247a0e6fa3f7f77c23"
+  },
+  {
+    "path": "GEMINI.md",
+    "bytes": 483,
+    "sha256": "7902262763ea803678ba2905fcb9d320a9da7994a8c3a2c2be08fdaefecf0c44"
+  },
+  {
+    "path": "RESEARCH_PLAN.md",
+    "bytes": 1636,
+    "sha256": "2605095b24d857f53c00678571b40b118e9fad448f2572be849d9c053e8a18bd"
+  },
+  {
+    "path": "TASK_QUEUE.md",
+    "bytes": 3225,
+    "sha256": "81cf81f60782fdbaf1263eeedb7a88ec5d179068a2cbff9418ccf7f18340c085"
+  },
+  {
+    "path": "RESEARCH_LOG.md",
+    "bytes": 296,
+    "sha256": "ca1aafa800b6bc1117d067405d9171eacb67ed7e56f3b71cddbfcb68efecdba1"
+  },
+  {
+    "path": "START_AGENTS.md",
+    "bytes": 1453,
+    "sha256": "7f5173dd738b276f5644e356e40a6d9b72b0641ea2d60937d3928f86c5481f31"
+  },
+  {
+    "path": "MULTI_AGENT_RESEARCH_GUIDE.md",
+    "bytes": 12928,
+    "sha256": "88eb17e5186d19b7f1b4b444f6e2cdd29aa2366a6f316012308eed1110ebeea9"
+  },
+  {
+    "path": "FastPayment_Research_Chat_Handover.md",
+    "bytes": 25998,
+    "sha256": "452c769fa41a9eba532490fb4886c9bf106e324efa7a6264176fea66497a55c4"
+  },
+  {
+    "path": "analysis_fastpayment.md",
+    "bytes": 50508,
+    "sha256": "81638877aa83823a59a2f37b96601ef36d3c07b1b0171e0f66ea50009a1bd2c7"
+  },
+  {
+    "path": "fps_spread_expanded.zip",
+    "bytes": 2623568,
+    "sha256": "3da2c7c82fb6534fe26ffc2e3c84e66d710a3fb12ef461d4bbdc75926b6b6f29"
+  },
+  {
+    "path": "fps_cds_research_package.zip",
+    "bytes": 3704697,
+    "sha256": "a238f1b306b78600ad17fbfb1192ccbf5195a8fcc090e1104a939b8b5b21fb0b"
+  },
+  {
+    "path": "fps_sovereign_panel.dta",
+    "bytes": 1155844,
+    "sha256": "f167c2255ac87f730c1994e7e0b01bde74aabbf8f5e29c64f3ba0f10d4e1193c"
+  },
+  {
+    "path": "sovereign_spreads_monthly.csv",
+    "bytes": 315726,
+    "sha256": "09b9a0c4a23e7526cfafcd729bcd1c008673db55e83000b6dfc750c2c0bcd6f2"
+  },
+  {
+    "path": "spreads_coverage.csv",
+    "bytes": 602,
+    "sha256": "79fbb45155e64e862601994c32f138da87733c55c2e544c9a7e114da2a232126"
+  },
+  {
+    "path": "P_Sovereign Spreads_Metadata.xlsx",
+    "bytes": 4326,
+    "sha256": "4d8b9d553fe99270749637eaaa0d155915caf49525f1fee58e88788b836c792c"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 1094,
+    "sha256": "6acde525a9223e6cd1b99dfa9c4520ee34df7dfd73c042efca4d9967c819ae6c"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/build_master.py",
+    "bytes": 14184,
+    "sha256": "c2f107f7d52da048a66bb8482e0125fcf7dba6de9e67cedcb220c67f6c73f167"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/data_dictionary.csv",
+    "bytes": 18125,
+    "sha256": "8e63ac1a93ce6a3644334e70417000aa98c80b0c4f8eabff6ffe81dbc9b1e281"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_audit_summary.csv",
+    "bytes": 408,
+    "sha256": "ecc424a7aaa05d555d2dbd8bc2acc46f7b68d47f3ad7a8e6bf455ae1674c33c1"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_candidate_treatment_panel.csv",
+    "bytes": 3726395,
+    "sha256": "1d6686e5a9591b37df12c8f05fc93a2c4284c557fe0265996c9c58dad0797622"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_comparison_support.csv",
+    "bytes": 175518,
+    "sha256": "eeff81e21d168ae4e0bd270e423905f699313ab7efdf38ac1c6218377e71ac60"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_eligibility_audit.csv",
+    "bytes": 15520,
+    "sha256": "ac2e46f27698a7515abf78f07cd32514a60afd6fdec7f9e2c6fe885551cd3b62"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_evidence_links.csv",
+    "bytes": 6186,
+    "sha256": "78e35751a3c8d26276a184049bb9a930418e7e87ff7fa7db34b42b693e704d8a"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_master_country_status.csv",
+    "bytes": 52380,
+    "sha256": "2ab642157c07a6207f725b3156b6d58a2af9ee3a304e1e2fae15a8e18267444c"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/fps_master_evidence.csv",
+    "bytes": 53487,
+    "sha256": "d37d7540c5c4340e28821c7a62d1df884e44b1e9bd55bfc4f5eaa1a496034a87"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/make_dictionary.py",
+    "bytes": 6183,
+    "sha256": "5e0fcdf430f05efa62e0e11ba9333661e6b8975603609ee46f1a7eee0a3b612f"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch1_country_status.csv",
+    "bytes": 7157,
+    "sha256": "ab86d51e7e0fd1eee62d4e6bcd5f54e7fdd5fad7c0615cbc39099d9ae1e97cec"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch1_evidence.csv",
+    "bytes": 10505,
+    "sha256": "c226a481b4f13ddb1c8238b116ddad4b296011a1432a6cd42bf0476a1def926b"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch2_country_status.csv",
+    "bytes": 7877,
+    "sha256": "856b8ebd18ea15c75e9d9eb95607ff12c3a6242fedf722e755d60ce6bac0f3e4"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch2_evidence.csv",
+    "bytes": 11680,
+    "sha256": "fcb8276b3d08f2feb44f33143f6ff6f4840a06b32fac41e69c2a04846857120a"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch3_country_status.csv",
+    "bytes": 7640,
+    "sha256": "f9ed2ef6238b3dad2afe4526dee448d556ddbf7b5ffc63c46a5a7f330fc424f1"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch3_evidence.csv",
+    "bytes": 12066,
+    "sha256": "2414135c945ef72c3cd54996be2339f40c171f5bef7cfc7e179ccdceb7f7ff04"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch4_country_status.csv",
+    "bytes": 7292,
+    "sha256": "42e926ffcb77328fb0334048a9efe1257d032c1b4d7fece1f9f75bee734491a9"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch4_evidence.csv",
+    "bytes": 11522,
+    "sha256": "66afbd24736d349e797f5347ee81c7b966dbf8cabf41aecd537be8bffe6ec458"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch5_country_status.csv",
+    "bytes": 4920,
+    "sha256": "6c8d4f9c5b305fef75448c2240c6786b5f8df6babab07e28e3d5ee9b58aeceda"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/original_batches/fps_batch5_evidence.csv",
+    "bytes": 7695,
+    "sha256": "b2e3e6cb5b048aa8edf94efc8c47a5c2af9f5e179460fbc78fcc2b5f6d366d19"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/README.md",
+    "bytes": 5345,
+    "sha256": "bca887d7ed7fe2049256ceb4a63eb7d9663bdd2da1b35d931088b53f5cd571b6"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/source_manifest.csv",
+    "bytes": 999,
+    "sha256": "8e47d549ba62db58d667dcaec20e226beeaaacdd6d35e1b2c0cbcd81f0fec6b9"
+  },
+  {
+    "path": "fps_master_research_package/fps_master_package/validate_master.py",
+    "bytes": 2240,
+    "sha256": "c61a7a474ea91a785a3f4b0d43f7b81ed8ddff3bef10bdb2c0f0965ea4fa9076"
+  },
+  {
+    "path": "harmonization_audit_20261219/annual_aggregation_check.csv",
+    "bytes": 89521,
+    "sha256": "41bb5d4483236cf824c3210a1217f72b7b774baf88268b34a9ed60b897d41e9c"
+  },
+  {
+    "path": "harmonization_audit_20261219/claude_annual_original_decoded.csv",
+    "bytes": 1075942,
+    "sha256": "231764d0f91d67a805b67c4ab3dae2315bb154cc74f8e02954aa6b14f0a2034a"
+  },
+  {
+    "path": "harmonization_audit_20261219/cohort_time_support.csv",
+    "bytes": 1955436,
+    "sha256": "084944446e590a20e2cd5b41f205751db89065914e0759a49b35e6d12c35ba05"
+  },
+  {
+    "path": "harmonization_audit_20261219/country_month_harmonized.csv",
+    "bytes": 3956854,
+    "sha256": "ea2c49c5ad851868bc3215aa98aa9c6e61d927e427e2bd7e8c086c596551d644"
+  },
+  {
+    "path": "harmonization_audit_20261219/country_year_harmonized.csv",
+    "bytes": 401590,
+    "sha256": "c8af0586e0e561d67cf57ca363fb7261bada3df712957f6112a7b5eaa567f954"
+  },
+  {
+    "path": "harmonization_audit_20261219/embig_reconciliation.csv",
+    "bytes": 113570,
+    "sha256": "9c2d17f582aca59745763d848b09e791278afeca9a83cee6790d62eb8db11ada"
+  },
+  {
+    "path": "harmonization_audit_20261219/event_windows.csv",
+    "bytes": 62588,
+    "sha256": "a79fc5d3d0f18b5a497eb8fe7b4d51e31b40fc0756a19cb6a1d1c33b9943548c"
+  },
+  {
+    "path": "harmonization_audit_20261219/harmonize.py",
+    "bytes": 16177,
+    "sha256": "5b11c232abf170f9b53308b0582b8da1ce5dbf56336229b2ae991f3dbf67dcc3"
+  },
+  {
+    "path": "harmonization_audit_20261219/identification_summary.csv",
+    "bytes": 2781,
+    "sha256": "2f868d5a3c93d1fbd500d8ab0fc0d6b9f5bb2b8bcbd58d55d83594851489eca5"
+  },
+  {
+    "path": "harmonization_audit_20261219/macro_crosswalk_audit.csv",
+    "bytes": 881,
+    "sha256": "e606cc15769a3627dae3a6347dd5d7de47222ca5edf7fa9710af43f9a8c60abf"
+  },
+  {
+    "path": "harmonization_audit_20261219/outcome_coverage.csv",
+    "bytes": 15328,
+    "sha256": "d23bd366307e54e2b15d7fe8f9a3cbc48218e6e083c4d603081d58dbc0bb10f4"
+  },
+  {
+    "path": "harmonization_audit_20261219/rating_comparator_priority.csv",
+    "bytes": 5735,
+    "sha256": "1718aeb5ad5ca00209408d5274723fa237f5dfe61c484a8074f22f857f609cd9"
+  },
+  {
+    "path": "harmonization_audit_20261219/rating_measurement_diagnostics.csv",
+    "bytes": 2681,
+    "sha256": "ea650b7c785d12e85ee252e94952ff743c3df7f30fd37008ea33b89d689e802b"
+  },
+  {
+    "path": "harmonization_audit_20261219/README.md",
+    "bytes": 13441,
+    "sha256": "11bac9606b43bec41177d13c8995b57e0ce43507a27e494d38b1cd6345998951"
+  },
+  {
+    "path": "harmonization_audit_20261219/run_status.json",
+    "bytes": 406,
+    "sha256": "4ed1895f185023e6a848bb85c2b528437720b481e7e6f8bd6a363b2d8f921819"
+  },
+  {
+    "path": "harmonization_audit_20261219/source_manifest.csv",
+    "bytes": 1925,
+    "sha256": "a5682614fec888ab13f8190035b8d7d25b8679fb65ca976f90970a6e4129d834"
+  },
+  {
+    "path": "harmonization_audit_20261219/treatment_crosswalk.csv",
+    "bytes": 7049,
+    "sha256": "ffb773ed5e95783ac28b8b4dd6723e2f3c280bfd6e17d8fe7c5ed28a3744c301"
+  },
+  {
+    "path": "harmonization_audit_20261219/treatment_panel.csv",
+    "bytes": 3787236,
+    "sha256": "bb4affd1616e234b3784e9b1cf6a2e424a5a5a1a3ac0716cd19fb2f820841c00"
+  }
+]

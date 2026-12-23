@@ -1,0 +1,18 @@
+{
+  "month_rows": 14040,
+  "annual_rows": 1170,
+  "treatment_rows": 60840,
+  "support_rows": 23783,
+  "annual_min_months": 9,
+  "core_controls": [
+    "gdp_growth",
+    "gdp_pc",
+    "inflation",
+    "current_account",
+    "public_debt"
+  ],
+  "observed_cds": 0,
+  "verified_controls": 0,
+  "estimation_approved": false,
+  "source_verification": "not performed; provenance gaps remain"
+}
