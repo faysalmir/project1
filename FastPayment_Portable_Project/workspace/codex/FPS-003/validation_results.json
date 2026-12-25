@@ -1,0 +1,372 @@
+{
+  "checks": [
+    {
+      "check": "source hash and length: fps_master_research_package/fps_master_package/fps_master_country_status.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_master_research_package/fps_master_package/fps_candidate_treatment_panel.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_sovereign_panel.dta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: sovereign_spreads_monthly.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: spreads_coverage.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_spread_expanded.zip::fps_spread_expanded/inputs/embi_monthly.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_spread_expanded.zip::fps_spread_expanded/inputs/bcrp_sources.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_spread_expanded.zip::fps_spread_expanded/outputs/country_month_economics.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_spread_expanded.zip::fps_spread_expanded/outputs/country_year_economics.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source hash and length: fps_cds_research_package.zip::fps_spread_expanded/cds/cds_monthly.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "byte reproducibility: rebuild_20261224_030746",
+      "passed": false,
+      "detail": [
+        "run_status.json"
+      ]
+    },
+    {
+      "check": "byte reproducibility: rebuild_20261224_031507",
+      "passed": false,
+      "detail": [
+        "run_status.json"
+      ]
+    },
+    {
+      "check": "byte reproducibility: rebuild_20261224_031652",
+      "passed": false,
+      "detail": [
+        "run_status.json"
+      ]
+    },
+    {
+      "check": "country universe",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly exact skeleton",
+      "passed": true,
+      "detail": 14040
+    },
+    {
+      "check": "annual exact skeleton",
+      "passed": true,
+      "detail": 1170
+    },
+    {
+      "check": "treatment exact skeleton",
+      "passed": true,
+      "detail": 60840
+    },
+    {
+      "check": "treatment original rows unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unresolved treatment remains missing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "none verified as comparator or never-treated",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: embig_prior_bp",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: embig_claude_bp",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: local_yield_gap_bp",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: claude_local_yield_pct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: claude_ust10y_pct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: claude_vix",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly values match original: claude_em_composite_bp",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "yield differential arithmetic",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "CDS source and outcome empty",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Stata original dimensions and keys",
+      "passed": true,
+      "detail": [
+        945,
+        120
+      ]
+    },
+    {
+      "check": "rating independently decoded matches annual output",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "decoded DTA numeric variables match independent reader",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rating range and diagnostics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "EMBIG reconciliation rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly core controls flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "annual core controls flag",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "monthly economic source fields preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "annual economic source fields preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "annual aggregation 6/9/12: embig_prior_bp",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "annual aggregation 6/9/12: embig_claude_bp",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "annual aggregation 6/9/12: local_yield_gap_bp",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "annual aggregation 6/9/12: cds_usd5y_bp",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "support grid and paired rows independently reproduce",
+      "passed": true,
+      "detail": {
+        "expected": 23783,
+        "actual": 23783,
+        "mismatch_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "paired treated actually treated at target",
+      "passed": true,
+      "detail": {
+        "count": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "event-window values reproduce",
+      "passed": true,
+      "detail": {
+        "mismatches": 0
+      }
+    },
+    {
+      "check": "summary counts reproduce",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "estimation remains blocked",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "metrics": {
+    "manifest_entries": 10,
+    "rebuilds": {
+      "rebuild_20261224_030746": {
+        "compared": 16,
+        "byte_differences": [
+          "run_status.json"
+        ]
+      },
+      "rebuild_20261224_031507": {
+        "compared": 16,
+        "byte_differences": [
+          "run_status.json"
+        ]
+      },
+      "rebuild_20261224_031652": {
+        "compared": 16,
+        "byte_differences": [
+          "run_status.json"
+        ]
+      }
+    },
+    "treatment_states": {
+      "unresolved": 29250,
+      "potential_pre_event_not_verified_control": 24670,
+      "launch_or_anticipation_excluded": 567,
+      "post_selected_event_candidate": 6353
+    },
+    "missing_treatment": 29817,
+    "rating": {
+      "observed": 902,
+      "countries": 45,
+      "fractional": 664,
+      "adjacent_pairs": 857,
+      "nonzero_adjacent_changes": 528,
+      "unknown_claude_year_zero_group": [
+        "ECU",
+        "GEO",
+        "IRQ",
+        "MNG",
+        "ZMB"
+      ]
+    },
+    "embig_overlap": {
+      "overlap": 1506,
+      "prior_only": 0,
+      "claude_only": 12,
+      "median_absolute_gap_bp": 0.8206042500000024,
+      "within_1bp": 765,
+      "largest_gap": {
+        "key": [
+          "ARG",
+          "2020-04"
+        ],
+        "claude_minus_prior_bp": -666.7421869999998
+      }
+    },
+    "negative_local_gaps": 422,
+    "monthly_coverage": {
+      "embig_prior_bp": {
+        "observations": 1506,
+        "countries": 7,
+        "with_core": 1357
+      },
+      "embig_claude_bp": {
+        "observations": 1518,
+        "countries": 7,
+        "with_core": 1369
+      },
+      "local_yield_gap_bp": {
+        "observations": 2947,
+        "countries": 17,
+        "with_core": 2851
+      },
+      "cds_usd5y_bp": {
+        "observations": 0,
+        "countries": 0,
+        "with_core": 0
+      }
+    },
+    "annual_coverage": {
+      "embig_prior_bp": {
+        "observations": 123,
+        "countries": 7,
+        "with_core": 111
+      },
+      "embig_claude_bp": {
+        "observations": 124,
+        "countries": 7,
+        "with_core": 112
+      },
+      "local_yield_gap_bp": {
+        "observations": 229,
+        "countries": 15,
+        "with_core": 221
+      },
+      "cds_usd5y_bp": {
+        "observations": 0,
+        "countries": 0,
+        "with_core": 0
+      },
+      "rating_claude_1_21": {
+        "observations": 902,
+        "countries": 45,
+        "with_core": 851
+      }
+    },
+    "verified_support_cells": 0
+  },
+  "passed": 43,
+  "failed": 4,
+  "estimation_approved": false,
+  "external_sources_verified": false,
+  "pandas_version": "3.1.2"
+}
