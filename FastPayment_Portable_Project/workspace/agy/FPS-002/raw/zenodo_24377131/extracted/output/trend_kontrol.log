@@ -1,0 +1,22 @@
+(a) zamanla korelasyon, 2008-2023:
+ln_DWT   -0.913
+ln_EXP   -0.156
+HPI      -0.650
+ln_RER    0.967
+ln_CDS    0.629
+GPR       0.223
+
+(b) korelasyonlar  [ham | trendden arindirilmis]:
+   ln_DWT ~ln_RER   -0.81 | +0.68
+   ln_DWT ~GPR      -0.50 | -0.76
+   ln_DWT ~ln_CDS   -0.38 | +0.62
+   ln_EXP ~ln_RER   +0.01 | +0.62
+   ln_EXP ~GPR      -0.53 | -0.51
+   ln_EXP ~ln_CDS   +0.39 | +0.63
+   HPI    ~ln_RER   -0.49 | +0.71
+   HPI    ~GPR      -0.63 | -0.65
+   HPI    ~ln_CDS   +0.00 | +0.70
+
+(c) makale modeli + dogrusal trend:
+   trendsiz (makale)  F=11.88 df=7 pi=-1.265 | ln_CDS +0.950(p=0.032**)  GPR -0.011(p=0.008***)  ln_REUSDTRY -1.652(p=0.011**)
+   trendli            F=9.67 df=6 pi=-1.257 | ln_CDS +0.966(p=0.120)  GPR -0.012(p=0.036**)  ln_REUSDTRY -1.761(p=0.572) | trend p=0.972

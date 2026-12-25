@@ -1,0 +1,75 @@
+========================================================================
+KONTROL: makaledeki ana model (k=3) yeniden uretiliyor
+========================================================================
+Ana model [CDS,GPR,RER]  (makale: F=11.88, boot p=0.015)
+  n_ecm=15  df=7  F=11.88  boot p=0.015 (5% cv=7.77)  pi=-1.265 (p=0.000)  BG p=0.101
+  Uzun donem theta (HAC p, gamma'nin):
+    ln_CDS         +0.950  (p=0.032**)
+    GPR            -0.011  (p=0.008***)
+    ln_REUSDTRY    -1.652  (p=0.011**)
+
+========================================================================
+TEST 1 — SONRASI: 2008-2023, k=4
+========================================================================
+1a  [CDS,GPR,RER,IRON]  (makale eski model: F=6.21, boot p=0.114)
+  n_ecm=15  df=5  F=6.21  boot p=0.114 (5% cv=9.21)  pi=-1.282 (p=0.005)  BG p=0.032
+  Uzun donem theta (HAC p, gamma'nin):
+    ln_CDS         +0.822  (p=0.279)
+    GPR            -0.012  (p=0.261)
+    ln_REUSDTRY    -1.486  (p=0.108)
+    ln_IRON        +0.049  (p=0.890)
+1b  [CDS,GPR,RER,SAC]
+  n_ecm=15  df=5  F=7.32  boot p=0.086 (5% cv=9.88)  pi=-1.321 (p=0.000)  BG p=0.066
+  Uzun donem theta (HAC p, gamma'nin):
+    ln_CDS         +1.246  (p=0.279)
+    GPR            -0.010  (p=0.131)
+    ln_REUSDTRY    -2.016  (p=0.166)
+    ln_SAC         +0.162  (p=0.695)
+  AIC secimi (IRON): AR=[1], DL={'ln_CDS': [0, 1], 'GPR': [0, 1], 'ln_REUSDTRY': [0, 1]}  -> dusurulen: ['ln_IRON']
+  AIC secimi (SAC): AR=[1], DL={'ln_CDS': [0, 1], 'GPR': [0, 1], 'ln_REUSDTRY': [0, 1]}  -> dusurulen: ['ln_SAC']
+
+========================================================================
+TEST 3 — TUM SERI: 2004-2023, CDS'siz
+========================================================================
+3o  [GPR,RER] (makale robust, referans)
+  n_ecm=19  df=13  F=2.63  boot p=0.376 (5% cv=6.47)  pi=-0.569 (p=0.015)  BG p=0.984
+  Uzun donem theta (HAC p, gamma'nin):
+    GPR            -0.019  (p=0.029**)
+    ln_REUSDTRY    -0.857  (p=0.016**)
+3a  [GPR,RER,IRON]
+  n_ecm=19  df=11  F=1.17  boot p=0.827 (5% cv=6.35)  pi=-0.576 (p=0.061)  BG p=0.465
+  Uzun donem theta (HAC p, gamma'nin):
+    GPR            -0.018  (p=0.093*)
+    ln_REUSDTRY    -0.855  (p=0.010***)
+    ln_IRON        +0.300  (p=0.544)
+3b  [GPR,RER,SAC]
+  n_ecm=19  df=11  F=1.83  boot p=0.564 (5% cv=6.16)  pi=-0.559 (p=0.017)  BG p=0.555
+  Uzun donem theta (HAC p, gamma'nin):
+    GPR            -0.015  (p=0.071*)
+    ln_REUSDTRY    -0.985  (p=0.026**)
+    ln_SAC         +0.051  (p=0.970)
+  AIC secimi (IRON): AR=[1], DL={'GPR': [0], 'ln_REUSDTRY': [0]}  -> dusurulen: ['ln_IRON']
+  AIC secimi (SAC): AR=[1], DL={'GPR': [0], 'ln_REUSDTRY': [0]}  -> dusurulen: ['ln_SAC']
+
+========================================================================
+TEST 2 — ONCESI/SONRASI: 2004-2023, kirilma kuklasi + SAC_L1 x D
+========================================================================
+Asimptotik PSS degerleri kukla icerince tam gecerli degil; F yalniz bilgi icin.
+
+Kirilma 2008  (oncesi 4 yil, sonrasi 16 yil)  n_ecm=19 df=9  F=2.23  pi=-0.626 (p=0.020)
+  SAC uzun donem ONCESI  theta=+0.449  (p=0.732)
+  SAC uzun donem SONRASI theta=+0.113  (p=0.931)
+  Fark (delta=0 testi)   p=0.020**   kukla D p=0.377
+  GPR theta=-0.0109 (p=0.305)  RER theta=-0.668 (p=0.158)
+
+Kirilma 2009  (oncesi 5 yil, sonrasi 15 yil)  n_ecm=19 df=9  F=2.28  pi=-0.728 (p=0.014)
+  SAC uzun donem ONCESI  theta=+0.495  (p=0.507)
+  SAC uzun donem SONRASI theta=+0.299  (p=0.695)
+  Fark (delta=0 testi)   p=0.062*   kukla D p=0.935
+  GPR theta=-0.0039 (p=0.659)  RER theta=-0.573 (p=0.170)
+
+Kirilma 2010  (oncesi 6 yil, sonrasi 14 yil)  n_ecm=19 df=9  F=3.74  pi=-0.393 (p=0.243)
+  SAC uzun donem ONCESI  theta=-1.420  (p=0.390)
+  SAC uzun donem SONRASI theta=-0.958  (p=0.491)
+  Fark (delta=0 testi)   p=0.179   kukla D p=0.002
+  GPR theta=-0.0214 (p=0.104)  RER theta=-0.943 (p=0.158)

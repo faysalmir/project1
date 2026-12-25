@@ -1,0 +1,384 @@
+***************************************************************************
+***********************COLOMBIA********************************************
+***************************************************************************
+
+clear all
+cls
+
+global COL = "C:\COL"
+
+global MEX = "C:\MEX"
+
+global R = "C:\RESULTS"
+
+
+***************************************************************************
+***PRE-EVENT AVERAGE WINDOW************************************************
+
+forvalues d = 2/3 {
+
+	foreach x in 2 5 10 15 {
+	
+		foreach c in 5 10 15 20 {
+
+			use DATA_FXI_COL.dta
+
+			keep if int_oral_dum_`d' != .
+
+			keep date int_oral_dum_`d' business_day
+
+			gen diff_days = business_day-business_day[_n-1]
+			gen diff_days_lead = diff_days[_n+1]
+			drop diff_days
+			rename diff_days_lead diff_days
+
+			gen days = 1
+			replace days = . if diff_days[_n-1] <= `x'
+			gen event = sum(days)
+
+			drop days diff_days int_oral_dum_`d'
+
+			bysort event: keep if _n==1
+								
+			save "${COL}\CF_EVENTS_d`d'_x`x'_c`c'.dta", replace
+
+***************************************************************************
+		
+			clear
+
+			use DATA_FXI_COL.dta
+			merge 1:1 date using CF_EVENTS_d`d'_x`x'_c`c'.dta
+			drop _merge
+
+			keep date event business_day ER
+
+			forvalues w = 1/`c' {
+
+				gen er_pre_`w' = ER[_n-`w']  if event !=.
+
+			}
+
+			keep if event !=.
+
+			reshape long er_pre_, i(date)
+
+			egen cf = mean(er_pre_), by(event)
+
+			gen business_day_2 = business_day - _j
+			drop business_day
+			rename business_day_2 business_day
+			
+			drop er date business_day _j
+			
+			collapse cf, by(event)
+
+			save "${COL}\CF_MEAN_d`d'_x`x'_c`c'.dta", replace
+			
+		}
+	
+	}
+	
+}
+
+clear
+
+***************************************************************************
+***POST-EVENT TESTING WINDOW***********************************************
+	
+ forvalues d = 2/3 {
+
+	foreach x in 2 5 10 15 {
+	
+		foreach k in 3 6 11 16 {
+		    
+
+			use DATA_FXI_COL.dta
+
+			keep if int_oral_dum_`d' != .
+			keep date int_oral_dum_`d' business_day
+
+			gen diff_days = business_day-business_day[_n-1]
+			gen diff_days_lead = diff_days[_n+1]
+			drop diff_days
+			rename diff_days_lead diff_days
+
+			gen days = 1
+			replace days = . if diff_days[_n-1] <= `x'
+			gen event = sum(days)
+
+			drop days 
+
+			bysort event: keep if _n==_N
+					
+			save "${COL}\EVENTS_d`d'_x`x'_k`k'.dta", replace
+
+***************************************************************************
+			
+			clear
+
+			use DATA_FXI_COL.dta
+
+			merge 1:1 date using EVENTS_d`d'_x`x'_k`k'.dta
+			drop _merge
+
+			keep date event business_day ER
+
+			forvalues l = 1/`k' {
+
+				gen er_post_`l' = ER[_n+`l'] if event !=.
+			}
+
+			keep if event !=.
+
+			reshape long er_post_, i(event)
+
+			gen business_day2 = business_day + _j
+			drop business_day
+			rename business_day2 business_day
+
+			drop ER date
+
+			order event business_day _j er_post
+			
+			drop if _j == 0
+            sort event
+			save "${COL}\CTP_RETURNS_d`d'_x`x'_k`k'.dta", replace
+
+			}
+		}
+	}
+ 
+ 
+***************************************************************************
+***CALENDAR-TIME PORFOLIO ESTIMATIONS FOR DAILY EXCHANGE RATE RETURNS******
+
+clear all
+use DATA_FXI_COL.dta
+label var int_oral_dum_2 "Weaken"
+label var int_oral_dum_3 "Strenghten"
+
+ forvalues d = 2/3 {
+
+	foreach x in 2 5 10 15 {
+	
+		foreach k in 3 6 11 16 {
+		    
+			foreach c in 5 10 15 20 {
+
+	
+				use CTP_RETURNS_d`d'_x`x'_k`k'.dta
+				
+				merge m:1 event using CF_MEAN_d`d'_x`x'_c`c'.dta
+				
+				keep if _merge == 3
+				drop _merge
+
+				gen ar  = er_post - cf
+				
+						
+***************************************************************************
+	
+				sort business_day 
+				merge m:1 business_day using DATA_FXI.dta
+				keep if _merge==3
+				drop _merge
+
+				
+				eststo:reg ar PR LATAM INT EFFR
+				
+				clear
+			}
+		}
+	}
+ }
+ 
+esttab * using "${R}\ESTIMATIONS_COL",stats (N r2, labels ("Obs" "R-Squared")) r se nostar brackets
+
+***************************************************************************
+***********************MEXICO**********************************************
+***************************************************************************
+
+clear all
+
+***************************************************************************
+***PRE-EVENT AVERAGE WINDOW************************************************
+
+	
+forvalues d = 2/3 {
+
+	foreach x in 2 5 10 15 {
+	
+		foreach c in 5 10 15 20 {
+
+			use DATA_FXI_MEX.dta
+
+			keep if int_oral_dum_`d' != .
+
+			keep date int_oral_dum_`d' business_day
+
+			gen diff_days = business_day-business_day[_n-1]
+			gen diff_days_lead = diff_days[_n+1]
+			drop diff_days
+			rename diff_days_lead diff_days
+
+			gen days = 1
+			replace days = . if diff_days[_n-1] <= `x'
+			gen event = sum(days)
+
+			drop days diff_days int_oral_dum_`d'
+
+			bysort event: keep if _n==1
+								
+			save "${MEX}\CF_EVENTS_d`d'_x`x'_c`c'.dta", replace
+
+***************************************************************************
+		
+			clear
+
+			use DATA_FXI_MEX.dta
+			merge 1:1 date using CF_EVENTS_d`d'_x`x'_c`c'.dta
+			drop _merge
+
+			keep date event business_day ER
+
+			forvalues w = 1/`c' {
+
+				gen er_pre_`w' = ER[_n-`w']  if event !=.
+
+			}
+
+			keep if event !=.
+
+			reshape long er_pre_, i(date)
+
+			egen cf = mean(er_pre_), by(event)
+
+			gen business_day_2 = business_day - _j
+			drop business_day
+			rename business_day_2 business_day
+			
+			drop er date business_day _j
+			
+			collapse cf, by(event)
+
+			save "${MEX}\CF_MEAN_d`d'_x`x'_c`c'.dta", replace
+			
+		}
+	
+	}
+	
+}
+
+
+***************************************************************************
+***POST-EVENT TESTING WINDOW***********************************************
+
+	
+ forvalues d = 2/3 {
+
+	foreach x in 2 5 10 15 {
+	
+		foreach k in 3 6 11 16 {
+		    
+			use DATA_FXI_MEX.dta
+
+			keep if int_oral_dum_`d' != .
+			keep date int_oral_dum_`d' business_day
+
+			gen diff_days = business_day-business_day[_n-1]
+			gen diff_days_lead = diff_days[_n+1]
+			drop diff_days
+			rename diff_days_lead diff_days
+
+			gen days = 1
+			replace days = . if diff_days[_n-1] <= `x'
+			gen event = sum(days)
+
+			drop days 
+
+			bysort event: keep if _n==_N
+					
+			save "${MEX}\EVENTS_d`d'_x`x'_k`k'.dta", replace
+
+************************************************************************************
+			
+			clear
+
+			use DATA_FXI_MEX.dta
+
+			merge 1:1 date using EVENTS_d`d'_x`x'_k`k'.dta
+			drop _merge
+
+			keep date event business_day ER
+
+			forvalues l = 1/`k' {
+
+				gen er_post_`l' = ER[_n+`l'] if event !=.
+			}
+
+			keep if event !=.
+
+			reshape long er_post_, i(event)
+
+			gen business_day2 = business_day + _j
+			drop business_day
+			rename business_day2 business_day
+
+			drop ER date
+
+			order event business_day _j er_post
+			
+			drop if _j == 0
+            sort event
+			save "${MEX}\CTP_RETURNS_d`d'_x`x'_k`k'.dta", replace
+
+			}
+		}
+	}
+  
+***************************************************************************
+***CALENDAR-TIME PORFOLIO ESTIMATIONS FOR DAILY EXCHANGE RATE RETURNS******
+
+use DATA_FXI_MEX.dta
+label var int_oral_dum_2 "Weaken"
+label var int_oral_dum_3 "Strenghten"
+
+ forvalues d = 2/3 {
+
+	foreach x in 2 5 10 15 {
+	
+		foreach k in 3 6 11 16{
+		    
+			foreach c in 5 10 15 20 {
+
+	
+				use CTP_RETURNS_d`d'_x`x'_k`k'.dta
+				
+				merge m:1 event using CF_MEAN_d`d'_x`x'_c`c'.dta
+				
+				keep if _merge == 3
+				drop _merge
+
+				gen ar  = er_post - cf
+				
+						
+*****************************************************************
+	
+				sort business_day 
+				merge m:1 business_day using DATA_FXI.dta
+				keep if _merge==3
+				drop _merge
+
+				eststo:reg ar PR LATAM INT EFFR
+				
+				clear
+			}
+		}
+	}
+ }
+ 
+esttab * using "${R}\ESTIMATIONS_MEX",stats (N r2, labels ("Obs" "R-Squared")) r se nostar brackets
+
+
+dir "${R}\ESTIMATIONS_COL.txt"
+dir "${R}\ESTIMATIONS_MEX.txt"

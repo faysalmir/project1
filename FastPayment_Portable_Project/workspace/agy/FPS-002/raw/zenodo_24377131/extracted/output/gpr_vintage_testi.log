@@ -1,0 +1,25 @@
+(a) iki surum 2003-2021: duzey r=0.845  yillik fark r=0.758
+    2008-2021: duzey r=0.818  yillik fark r=0.702
+year            2008  2009  2010   2011   2012   2013   2014   2015   2016   2017   2018   2019   2020  2021   2022   2023
+makale          97.8  94.7  84.2  131.4  159.6  137.2  130.8  163.4  176.1  140.7  119.8  114.6  114.1  92.9  156.4  130.7
+guncel_olcekli  52.9  38.9  90.8  130.2  166.8   97.9  116.7  180.4  216.5  142.8  166.0  155.6  118.6  83.5  194.0  137.2
+
+Referans: makale serisi, 2008-2023: n=16 F=11.88 boot p=0.015 pi=-1.265
+   theta ln_CDS       +0.9502 (p=0.032**)
+   theta GPR          -0.0115 (p=0.008***)
+   theta ln_REUSDTRY  -1.6516 (p=0.011**)
+
+BIRINCIL: guncel tek surum, 2008-2023: n=16 F=5.18 boot p=0.142 pi=-1.255
+   theta ln_CDS       +0.9185 (p=0.084*)
+   theta GPR          -0.0081 (p=0.005***)
+   theta ln_REUSDTRY  -1.3217 (p=0.071*)
+
+KARAR: H3 DESTEKLENMEDI  (theta=-0.0081, p=0.005, bounds boot p=0.142)
+
+(b) referans: makale serisi, 2004-2023 CDS'siz: n=20 F=2.63 boot p=0.376 pi=-0.569
+   theta GPR          -0.0193 (p=0.029**)
+   theta ln_REUSDTRY  -0.8567 (p=0.016**)
+
+(b) guncel tek surum, 2004-2023 CDS'siz: n=20 F=3.74 boot p=0.191 pi=-0.630
+   theta GPR          -0.0145 (p=0.014**)
+   theta ln_REUSDTRY  -0.2967 (p=0.411)

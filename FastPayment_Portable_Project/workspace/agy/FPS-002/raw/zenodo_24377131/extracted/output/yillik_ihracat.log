@@ -1,0 +1,15 @@
+
+Yillik 2008-2023, bagimli=HPI: F=11.88 boot p=0.015 pi=-1.265
+   theta ln_CDS       +0.9502 (p=0.032**)
+   theta GPR          -0.0115 (p=0.008***)
+   theta ln_REUSDTRY  -1.6516 (p=0.011**)
+
+Yillik 2008-2023, bagimli=EXP: F=5.79 boot p=0.095 pi=-1.146
+   theta ln_CDS       +0.2726 (p=0.284)
+   theta GPR          -0.0019 (p=0.341)
+   theta ln_REUSDTRY  -0.0807 (p=0.790)
+
+Yillik 2008-2023, bagimli=DWT: F=5.25 boot p=0.086 pi=-1.299
+   theta ln_CDS       +0.8061 (p=0.125)
+   theta GPR          -0.0149 (p=0.014**)
+   theta ln_REUSDTRY  -2.6849 (p=0.043**)
