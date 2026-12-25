@@ -1,0 +1,59 @@
+﻿evidence_id,iso3,event_role,system,publisher,source_url,access_date,evidence_summary
+B4-POL-001,POL,first,Express Elixir,Bank Millennium,https://www.bankmillennium.pl/o-banku/centrum-prasowe/informacje-prasowe/-/news/ruszyly-przelewy-natychmiastowe?id=4729,2026-12-16,"14 June 2012 announcement: three banks started Express Elixir, seconds and continuous service."
+B4-POL-002,POL,first,Express Elixir,KIR,https://www.kir.pl/en/clearing,2026-12-16,"First Polish instant clearing system, 2012; continuous domestic bank transfers."
+B4-POL-003,POL,first,Express Elixir,World Bank,https://fastpayments.worldbank.org/node/398,2026-12-16,Implementation year 2012; credit transfers.
+B4-POL-004,POL,modern,BLIK P2P,World Bank,https://fastpayments.worldbank.org/sites/default/files/2025-07/FPS_Governance%20Note_Final.pdf#page=62,2026-12-16,Dates mobile-addressed P2P addition to 2015 (indexed excerpt).
+B4-POL-005,POL,modern,BLIK P2P,BLIK,https://www.blik.com/media/Raport%20BLIK%20-%2010%20lat%20BLIKN%C4%98%C5%81O%21.pdf#page=15,2026-12-16,Operator timeline page visually checked: P2P in 2016; brand launch 9 February 2015.
+B4-POL-006,POL,modern,BLIK P2P,mBank,https://pl.media.mbank.pl/36217-startuje-blik-polski-system-platnosci-mobilnych,2026-12-16,9 February 2015 release describes P2P as planned.
+B4-POL-007,POL,modern,BLIK P2P,mBank,https://pl.media.mbank.pl/35830-mbank-rozwija-blik-natychmiastowe-przelewy-na-numer-telefonu-dostepne,2026-12-16,4 April 2016 confirms four-bank P2P availability; not necessarily first launch.
+B4-ROU-001,ROU,first,Plati Instant,TRANSFOND,https://www.platiinstant.ro/en/the-service,2026-12-16,Public service at first two banks 22 April 2019; 24/7; technical testing completed in 2018.
+B4-ROU-002,ROU,first,Plati Instant,European Payments Council,https://www.europeanpaymentscouncil.eu/news-insights/insight/instant-payments-romania-engine-development-payments-sector,2026-12-16,Confirms 2019 domestic instant payment launch.
+B4-ROU-003,ROU,modern,RoPay,TRANSFOND,https://www.transfond.ro/en/about-us/history,2026-12-16,"RoPay launch 14 October 2024; QR, deep link, NFC and mobile alias."
+B4-ROU-004,ROU,modern,RoPay,RoPay,https://www.ropay.ro/lansare-ropay/,2026-12-16,Operational launch announcement on 14 October 2024.
+B4-ROU-005,ROU,modern,RoPay,TRANSFOND,https://www.platiinstant.ro/en/the-service,2026-12-16,Public service at first two banks 22 April 2019; 24/7; technical testing completed in 2018.
+B4-KAZ-001,KAZ,first,Sunqar,National Payment Corporation,https://npck.kz/en/sunqar-system/,2026-12-16,"7 February 2019 operation, three banks, phone aliases and P2P."
+B4-KAZ-002,KAZ,first,Sunqar,Government of Kazakhstan,https://primeminister.kz/en/news/17486,2026-12-16,7 September 2018 pilot.
+B4-KAZ-003,KAZ,modern,Upgraded IPS,National Bank of Kazakhstan,https://nationalbank.kz/en/news/novosti/13765,2026-12-16,20 June 2022 upgraded IPS launch; continuous interbank consumer service.
+B4-KAZ-004,KAZ,modern,Upgraded IPS,National Payment Corporation,https://npck.kz/en/results-of-the-instant-payment-system-for-three-months/,2026-12-16,Confirms launch and subsequent actual operation.
+B4-KAZ-005,KAZ,modern,Upgraded IPS,World Bank,https://fastpayments.worldbank.org/node/185,2026-12-16,Lists distinct Open API platform implementation in 2024.
+B4-GEO-001,GEO,first,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/natia-turnava-key-payment-system-projects-set-to-launch-in-2026,2026-12-16,National IPS planned for 2026.
+B4-GEO-002,GEO,first,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/the-national-bank-of-georgia-introduces-a-new-payment-system-for-automated-transfers-and-e,2026-12-16,May 2026 upgraded infrastructure described as foundation for future IPS.
+B4-GEO-003,GEO,first,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/payment-ecosystem,2026-12-16,Historical payment ecosystem overview; alternative retail systems require screening.
+B4-GEO-004,GEO,modern,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/natia-turnava-key-payment-system-projects-set-to-launch-in-2026,2026-12-16,National IPS planned for 2026.
+B4-GEO-005,GEO,modern,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/the-national-bank-of-georgia-introduces-a-new-payment-system-for-automated-transfers-and-e,2026-12-16,May 2026 upgraded infrastructure described as foundation for future IPS.
+B4-ARM-001,ARM,first,ArcaPay,Central Bank of Armenia,https://www.cba.am/file_manager/Financial%20Stability%20Report%202024%20ENG.pdf#page=73,2026-12-16,Visually checked printed page 71: license June 2023; real-time P2P began November 2024; four banks by March 2025.
+B4-ARM-002,ARM,first,ArcaPay,World Bank,https://fastpayments.worldbank.org/node/531,2026-12-16,Arca Pay implementation 2024 (indexed record).
+B4-ARM-003,ARM,first,ArcaPay,Central Bank of Armenia,https://www.cba.am/en/payment-system-operators-and-participants,2026-12-16,Distinguishes ArCa card system founded 2001 and earlier RTGS from ArcaPay.
+B4-ARM-004,ARM,modern,ArcaPay,Central Bank of Armenia,https://www.cba.am/file_manager/Financial%20Stability%20Report%202024%20ENG.pdf#page=73,2026-12-16,Visually checked printed page 71: license June 2023; real-time P2P began November 2024; four banks by March 2025.
+B4-ARM-005,ARM,modern,ArcaPay,World Bank,https://fastpayments.worldbank.org/node/531,2026-12-16,Arca Pay implementation 2024 (indexed record).
+B4-UZB-001,UZB,first,Anor (pilot),Central Bank of Uzbekistan,https://cbu.uz/ru/press_center/news/121735/,2026-12-16,February 2020 Anor pilot; continuous real-time transfers for legal entities and individual entrepreneurs.
+B4-UZB-002,UZB,first,Anor (pilot),UzDaily,https://www.uzdaily.uz/en/anor-instant-payment-system-launched/,2026-12-16,"Reports pilot started 18 February 2020, business users, phased bank onboarding."
+B4-UZB-003,UZB,first,Anor (pilot),World Bank,https://fastpayments.worldbank.org/node/203,2026-12-16,Indexed country record has no populated system details.
+B4-UZB-004,UZB,first,Anor (pilot),Central Bank of Uzbekistan,https://cbu.uz/en/statistics/paysistem/2135511/,2026-12-16,December 2024 IPS transaction statistics; not proof of household retail access.
+B4-UZB-005,UZB,modern,Anor / subsequent expansion,Central Bank of Uzbekistan,https://cbu.uz/ru/press_center/news/121735/,2026-12-16,February 2020 Anor pilot; continuous real-time transfers for legal entities and individual entrepreneurs.
+B4-UZB-006,UZB,modern,Anor / subsequent expansion,UzDaily,https://www.uzdaily.uz/en/anor-instant-payment-system-launched/,2026-12-16,"Reports pilot started 18 February 2020, business users, phased bank onboarding."
+B4-UZB-007,UZB,modern,Anor / subsequent expansion,Central Bank of Uzbekistan,https://cbu.uz/en/statistics/paysistem/2135511/,2026-12-16,December 2024 IPS transaction statistics; not proof of household retail access.
+B4-MNG-001,MNG,first,Low-value payment system,Bank of Mongolia,https://www.mongolbank.mn/mn/p/1301,2026-12-16,Historical timeline: low-value system moved to real-time 24/7 in 2014; ACH+ introduced 2019.
+B4-MNG-002,MNG,first,Low-value payment system,Bank of Mongolia,https://www.mongolbank.mn/en/p/1301,2026-12-16,ACH+ supports continuous low-value real-time payments and separate batch processing.
+B4-MNG-003,MNG,modern,ACH+,Bank of Mongolia,https://www.mongolbank.mn/mn/p/1301,2026-12-16,Historical timeline: low-value system moved to real-time 24/7 in 2014; ACH+ introduced 2019.
+B4-MNG-004,MNG,modern,ACH+,Bank of Mongolia,https://www.mongolbank.mn/en/p/1301,2026-12-16,ACH+ supports continuous low-value real-time payments and separate batch processing.
+B4-MNG-005,MNG,modern,ACH+,World Bank,https://fastpayments.worldbank.org/node/307,2026-12-16,"ACH implementation 2019, indexed country record."
+B4-LKA-001,LKA,first,CEFTS,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/sites/default/files/Payments_Bulletin_3Q2025_e.pdf#page=39,2026-12-16,Chronology dates CEFTS launch August 2015 and describes earlier ATM switch.
+B4-LKA-002,LKA,first,CEFTS,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/en/financial-system/financial-infrastructure/payments-and-settlements-systems,2026-12-16,"CEFTS real-time transfers within seconds, continuous service."
+B4-LKA-003,LKA,first,CEFTS,LankaPay,https://www.lankapay.net/en/about-us,2026-12-16,"Operator history distinguishes same-day SLIPS, ATM switch and CEFTS."
+B4-LKA-004,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/sites/default/files/Payments_Bulletin_3Q2025_e.pdf#page=40,2026-12-16,Visually checked chronology printed p40: July 2017 launch.
+B4-LKA-005,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/en/node/1852,2026-12-16,2017 statement lists JustPay under 2016 with prospective functionality.
+B4-LKA-006,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/sites/default/files/Payments_Bulletin_2Q2023_e.pdf#page=26,2026-12-16,"Indexed bulletin describes 2017 implementation, real-time third-party app payments via CEFTS."
+B4-LKA-007,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/en/financial-system/financial-infrastructure/payments-and-settlements-systems,2026-12-16,"CEFTS real-time transfers within seconds, continuous service."
+B4-MDV-001,MDV,first,Favara,Maldives Monetary Authority,https://www.mma.gov.mv/documents/iulaan/PR-2023-5181-english.pdf,2026-12-16,"Visually checked launch release: 26 August 2023, three banks, continuous instant transfers, aliases and requests."
+B4-MDV-002,MDV,first,Favara,World Bank,https://fastpayments.worldbank.org/node/363,2026-12-16,MIPS implementation 2023 (indexed record).
+B4-MDV-003,MDV,first,Favara,Maldives Islamic Bank,https://www.mib.com.mv/favara,2026-12-16,Confirms instant transfers between participating domestic banks.
+B4-MDV-004,MDV,modern,Favara,Maldives Monetary Authority,https://www.mma.gov.mv/documents/iulaan/PR-2023-5181-english.pdf,2026-12-16,"Visually checked launch release: 26 August 2023, three banks, continuous instant transfers, aliases and requests."
+B4-MDV-005,MDV,modern,Favara,World Bank,https://fastpayments.worldbank.org/node/363,2026-12-16,MIPS implementation 2023 (indexed record).
+B4-MDV-006,MDV,modern,Favara,Maldives Islamic Bank,https://www.mib.com.mv/favara,2026-12-16,Confirms instant transfers between participating domestic banks.
+B4-IRQ-001,IRQ,first,IRPSI,Central Bank of Iraq,https://cbi.iq/news/view/2854,2026-12-16,"IRPSI operational September 2015, national card switch and mobile interoperability; RTGS separately upgraded June 2024."
+B4-IRQ-002,IRQ,first,IRPSI,Central Bank of Iraq,https://cbi.iq/news/view/2873,2026-12-16,April 2025 lists bank participation across payment systems.
+B4-IRQ-003,IRQ,first,IRPSI,UNDP,https://www.undp.org/arab-states/press-releases/turning-point-iraqs-leap-digital-economy,2026-12-16,"2024 digital payment regulation, not operational FPS evidence."
+B4-IRQ-004,IRQ,modern,Retail payment modernization,Central Bank of Iraq,https://cbi.iq/news/view/2854,2026-12-16,"IRPSI operational September 2015, national card switch and mobile interoperability; RTGS separately upgraded June 2024."
+B4-IRQ-005,IRQ,modern,Retail payment modernization,Central Bank of Iraq,https://cbi.iq/news/view/2873,2026-12-16,April 2025 lists bank participation across payment systems.
+B4-IRQ-006,IRQ,modern,Retail payment modernization,UNDP,https://www.undp.org/arab-states/press-releases/turning-point-iraqs-leap-digital-economy,2026-12-16,"2024 digital payment regulation, not operational FPS evidence."

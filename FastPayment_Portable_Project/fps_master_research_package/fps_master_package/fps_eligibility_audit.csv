@@ -1,0 +1,91 @@
+iso3,event_role,all_mandatory_positive,annual_gate,monthly_gate,missing_criteria,failed_criteria,evidence_links,cohort_check,historical_precedence_or_timing,notes
+PAK,first,0,0,0,E2,,2,pass,pending_independent_review,"SBP reports introduction in 2006; prior register also identifies 2007, not independently corroborated here. Current capabilities do not establish launch-era availability. E2 left missing because continuous availability at introduction is not established."
+PAK,modern,1,1,1,,,3,pass,pending_independent_review,February rollout; circular day is not necessarily first operational day. Bulk phase January 2021 excluded.
+IND,first,1,1,1,,,3,pass,pending_independent_review,RBI identifies exact launch; earlier RTGS/NEFT not equivalent retail continuous system.
+IND,modern,1,1,1,,,4,pass,pending_independent_review,April pilot excluded; August public release; no exact day assigned.
+BRA,first,1,1,1,,,4,pass,pending_independent_review,Earlier TED/DOC not shown to meet full FPS definition; historical completeness remains reviewable.
+BRA,modern,1,1,1,,,4,pass,pending_independent_review,"Same event as initial FPS; national reform replacing limitations of prior transfers. Same event used in both treatment definitions, not a second independent shock."
+MYS,first,0,0,0,E2,,3,pass,pending_independent_review,BIS/IMF year supported; launch-era continuous availability needs explicit evidence.
+MYS,modern,1,1,1,,,3,pass,pending_independent_review,Migration of legacy instant transfer onto new alias-enabled platform.
+ZAF,first,0,0,0,E2,,2,pass,pending_independent_review,2006 supported; launch-era 24/7 and exact date not established.
+ZAF,modern,1,1,1,,,3,pass,pending_independent_review,New low-value interoperable infrastructure; distinct from RTC.
+IDN,first,0,0,0,E2;E5;E6,,1,pass,pending_independent_review,1990 shared ATM network is not evidence of launch of instant interbank transfers; operator reports pioneering transfers but gives no date.
+IDN,modern,1,1,1,,,4,pass,pending_independent_review,National infrastructure with individual credit transfers and initial 21 participants.
+PHL,first,1,0,0,,,2,pass,pending_independent_review,Launch verified; earlier BancNet interbank transfers not ruled out.
+PHL,modern,1,1,1,,,3,pass,pending_independent_review,"National retail interoperability reform. Later QR Ph P2M full launch 12 October 2021 is an overlay sensitivity event, not primary."
+HUN,first,1,1,1,,,3,pass,pending_independent_review,2019 infrastructure/pilot excluded.
+HUN,modern,1,1,1,,,4,pass,pending_independent_review,"National infrastructure reform; qvik September 2024 overlay excluded from primary date. Same event used in both treatment definitions, not a second independent shock."
+TUR,first,1,0,0,,,3,pass,pending_independent_review,Public launch verified; earlier RPS history not fully adjudicated.
+TUR,modern,1,1,1,,,3,pass,pending_independent_review,National 24/7 platform; December 2020 pilot excluded.
+ARE,first,0,0,0,E3,,1,pass,pending_independent_review,2019 central bank report supports consumer 24/7 launch; launch-era participation and earlier history require confirmation.
+ARE,modern,1,1,1,,,4,pass,pending_independent_review,National instant platform serving licensed institutions and PSPs; later rollout gradual.
+ARG,first,0,0,0,E2,,4,pass,pending_independent_review,Actual transfers began late April; historical 24/7 schedule not established by contemporaneous evidence.
+ARG,modern,1,1,1,,,4,pass,pending_independent_review,"Full interoperability milestone, not initial December 2020 phased rollout; 2016 mobile payment platform is an earlier reform candidate."
+MEX,first,1,1,1,,,3,pass,pending_independent_review,SPEI began 13 August 2004 with limited hours. Continuous infrastructure in November 2015; mandatory extended customer service for larger banks in 2017 is alternative timing.
+MEX,modern,1,1,1,,,3,pass,pending_independent_review,"Merchant collection functionality on SPEI, not new settlement rail. Dimo 2023 is additional reform."
+CHL,first,1,1,0,,,3,pass,pending_independent_review,2008 implementation corroborated; regulatory deadline 1 January is not observed launch date. Annual only.
+CHL,modern,1,1,0,,,3,pass,pending_independent_review,Broad Batch 1 definition includes first national infrastructure reform; later distinct modernization date not verified. Same event as initial adoption.
+COL,first,0,0,0,E2;E3;E5,,3,pass,pending_independent_review,Transfiya documented from 2019; Visionamos and earlier CENIT history need adjudication.
+COL,modern,1,1,1,,,3,pass,pending_independent_review,Controlled operation 23 September–5 October; public launch 6 October. Annual cohort 2026 outside sample; only two full post months.
+PER,first,1,1,1,,,3,pass,pending_independent_review,Earlier immediate transfers limited to business hours; World Bank tracker year requires reconciliation.
+PER,modern,0,0,0,E5,,2,pass,pending_independent_review,Technical completion 31 March; mass deployment April 1–May 8; national scope and timing of full access require adjudication. Alternative broader phase 2 September 2023.
+ECU,first,0,0,0,E1;E2;E4;E5,,3,pass,pending_independent_review,"Operator says 2009, IMF 2012; launch-era fund availability and hours unresolved."
+ECU,modern,0,0,0,E1;E2;E3;E4;E5;E6;E7,,1,pass,pending_independent_review,No qualifying separate reform date established; BCE online payment system requires further examination.
+CHN,first,0,0,0,E1;E2;E5,,3,pass,pending_independent_review,Initial launch 30 August 2010; national rollout 24 January 2011. Earlier BEPS 2006 and other networks need screening; real-time messaging alone does not prove final funds availability.
+CHN,modern,0,0,0,E1;E2,,2,pass,pending_independent_review,National rollout confirmed; launch-era continuous service and recipient fund availability not verified; later NetsUnion not adjudicated.
+KOR,first,1,1,1,,,4,pass,pending_independent_review,BIS identifies first system meeting continuous and speed criteria; earlier ATM network offered instant funds but continuous eligibility not established.
+KOR,modern,0,0,0,E1;E2,,3,pass,pending_independent_review,"Full open-banking rollout after October pilot; transfer API access is documented, but continuous immediate funds at reform date not established."
+THA,first,1,0,0,,,3,pass,pending_independent_review,Earlier ORFT interbank system not fully screened. 2016 government payments do not establish public P2P availability.
+THA,modern,1,1,1,,,3,pass,pending_independent_review,"Public interbank launch, not registration or government-only launch in 2016."
+VNM,first,0,0,0,E5,,3,pass,pending_independent_review,"Already operating by 4 June 2021; first launch date not established. Operator history labels June 2021 VietQR launch, not necessarily original service."
+VNM,modern,1,1,1,,,3,pass,pending_independent_review,QR-based interbank transfers introduced across 14 initial member banks; broader rollout timing sensitivity recommended.
+SAU,first,1,1,1,,,4,pass,pending_independent_review,Provisional earliest identified qualifying system; older SARIE name is not proof of earlier retail FPS.
+SAU,modern,1,1,1,,,3,pass,pending_independent_review,Same event as first adoption; new continuous low-value bank rail and aliases.
+QAT,first,1,1,1,,,3,pass,pending_independent_review,QCB annual report says April; March 29 press coverage describes launch ceremony. Operational month convention follows annual report.
+QAT,modern,1,1,1,,,2,pass,pending_independent_review,Bank-account instant service distinct from earlier wallet QMP.
+BHR,first,1,1,1,,,4,pass,pending_independent_review,Operational November 5; formal December ceremony not used.
+BHR,modern,1,1,0,,,2,pass,pending_independent_review,Broad modernization: real-time transfers added and EFTS access extended to PSPs. No exact month; narrow infrastructure replacement not demonstrated.
+OMN,first,1,1,1,,,4,pass,pending_independent_review,Earliest identified qualifying retail platform; prior ATM switches not adjudicated as FPS.
+OMN,modern,1,1,1,,,3,pass,pending_independent_review,Same event under broad modernization definition. 2023 RTGS replacement alone is not retail FPS reform.
+EGY,first,0,0,0,E2,,3,pass,pending_independent_review,Earlier interoperable wallet system candidate; launch-era 24/7 and earlier history unresolved.
+EGY,modern,1,1,1,,,4,pass,pending_independent_review,CBE dedicated system page gives March 22; December release says April 2022. Test May cohort as alternative.
+JOR,first,0,0,0,E2,,3,pass,pending_independent_review,Operator reports April 1; historical continuous availability and interoperability at launch need stronger evidence.
+JOR,modern,1,1,1,,,4,pass,pending_independent_review,Bank instant service launch; wallet linkage followed later ISO 20022 upgrade; do not backdate full cross-domain interoperability.
+NGA,first,0,0,0,E2,,4,pass,pending_independent_review,Launch year strong; launch-era 24/7 not verified in retrieved evidence.
+NGA,modern,0,0,0,E1;E2;E3;E4;E5,E6,2,pass,pending_independent_review,"Date refers to unveiling, not proven operational launch; 2026 rollout reported. Do not use 2025 as treatment or infer no reform before 2025."
+KEN,first,1,1,1,,,5,pass,pending_independent_review,February phased rollout; exact commercial first day not independently verified. M-Pesa earlier closed-loop service excluded provisionally.
+KEN,modern,0,0,0,E2,,2,pass,pending_independent_review,Cross-network rollout documented; launch-era continuous availability not established. PesaLink 2017 remains broad alternative.
+GHA,first,0,0,0,E2,,3,pass,pending_independent_review,Operator confirms year; August launch reported by press. Launch-era 24/7 not verified.
+GHA,modern,0,0,0,E2,,4,pass,pending_independent_review,Phase 1 launch verified; continuous launch-era service and timing of full provider coverage need adjudication.
+MAR,first,0,0,0,E2,,2,pass,pending_independent_review,Earlier wallet interoperability candidate; launch-era continuous operation and exact date unresolved.
+MAR,modern,1,1,1,,,3,pass,pending_independent_review,June 1 launch reported by press quoting joint BAM/GSIMT statement; direct original release not retrieved. Same-month cohort because day 1.
+POL,first,1,1,1,,,3,pass,pending_independent_review,Contemporary bank announcement supports date; KIR confirms June. BlueCash also entered in 2012; earlier informal transfer arrangements not exhaustively screened.
+POL,modern,1,0,0,,,4,pass,pending_independent_review,"World Bank dates P2P to 2015, operator anniversary chronology places P2P in 2016; February 2015 brand launch did not include P2P. No cohort until discrepancy resolved."
+ROU,first,1,1,1,,,2,pass,pending_independent_review,Public service date rather than 2018 technical commissioning.
+ROU,modern,1,1,1,,,3,pass,pending_independent_review,Broad overlay modernization; AliasPay development completed September 2020; first public AliasPay launch not established. RoPay not a new settlement rail.
+KAZ,first,0,0,0,E2,,2,pass,pending_independent_review,September 2018 pilot excluded; operator confirms public interbank P2P February 2019; launch-era 24/7 guarantee not explicit.
+KAZ,modern,1,1,1,,,3,pass,pending_independent_review,"Upgraded platform, phased services. World Bank 2024 Open API is distinct later system; do not substitute for 2022 launch."
+GEO,first,0,0,0,E1;E2;E3;E4;E5,E6,3,pass,pending_independent_review,National central bank IPS not demonstrated operational by sample end; private earlier services not ruled out.
+GEO,modern,0,0,0,E1;E2;E3;E4;E5;E7,E6,2,pass,pending_independent_review,Planned project is not treatment; no verified never-treated classification.
+ARM,first,0,0,0,E2,,3,pass,pending_independent_review,24/7 at initial rollout and earliest qualifying history not established.
+ARM,modern,0,0,0,E2,,2,pass,pending_independent_review,New domestic bank P2P platform; continuous operation at launch needs evidence.
+UZB,first,0,0,0,E5,E4;E6,4,pass,pending_independent_review,Pilot restricted to business users; not qualifying consumer retail launch. Other card-based interbank systems require screening.
+UZB,modern,0,0,0,E1;E2;E3;E5;E6,E4,3,pass,pending_independent_review,No verified qualifying household retail modernization date.
+MNG,first,0,0,0,E1;E3,,2,pass,pending_independent_review,2014 continuous real-time processing supported; launch-era recipient availability and inter-provider access not explicit.
+MNG,modern,1,1,0,,,3,pass,pending_independent_review,New ACH+ platform documented in 2019; exact month missing; E1 inferred from FASTT classification and central bank real-time retail description.
+LKA,first,1,1,1,,,3,pass,pending_independent_review,August 2015 supported by central bank chronology; earlier same-day SLIPS not qualifying.
+LKA,modern,1,1,1,,,4,pass,pending_independent_review,Later official chronology dates launch July 2017; 2017 statement gives 2016 and operator history is consistent with earlier development. Use July 2017 provisionally; test 2016 annual alternative. Broad overlay only.
+MDV,first,1,1,1,,,3,pass,pending_independent_review,Earliest identified qualifying platform; earlier retail arrangements not exhaustively ruled out.
+MDV,modern,1,1,1,,,3,pass,pending_independent_review,"Same event as initial adoption; new national platform, aliases and requests; not two independent reforms."
+IRQ,first,0,0,0,E1;E2,,3,pass,pending_independent_review,Retail infrastructure and interoperability documented; immediate recipient funds and 24/7 not established at launch.
+IRQ,modern,0,0,0,E1;E2;E3;E4;E5;E6,,3,pass,pending_independent_review,2024 RTGS upgrade is not retail FPS launch; no qualifying operational modernization date verified.
+URY,first,1,1,1,,,3,pass,pending_independent_review,2021 service lacked continuous operation; 2023 date is qualifying upgrade. Earlier alternatives not exhaustively screened.
+URY,modern,0,0,0,E2,,4,pass,pending_independent_review,"September public availability supported; launch-era continuous merchant service not explicitly established. Broad overlay, not new rail."
+PRY,first,1,1,1,,,5,pass,pending_independent_review,4 July service date supported by BCP schedule and bank customer FAQ; May pilot excluded. Earlier qualifying alternatives not exhaustively screened.
+PRY,modern,1,1,1,,,3,pass,pending_independent_review,Broad modernization: subparticipant access and return functions expand existing SPI. Narrow new-rail specification should exclude this overlay; first SPI introduction is alternative broad event.
+CRI,first,0,0,0,E2,,2,pass,pending_independent_review,March 2000 launch supported; launch-era continuous service not established separately from current characteristics.
+CRI,modern,1,1,1,,,4,pass,pending_independent_review,Low-value mobile alias payments expand prior higher-value retail TFT/PIN. Exact day not verified.
+SEN,first,1,0,0,,,6,pass,pending_independent_review,Earliest qualifying candidate identified; prior GIM-UEMOA and bilateral bank-wallet arrangements not exhaustively excluded.
+SEN,modern,1,1,1,,,5,pass,pending_independent_review,New regional interoperable rail; 13 local authorized providers. Only three full post months in sample; annual cohort outside sample. Shared regional shock.
+ZMB,first,0,0,0,E2,,5,pass,pending_independent_review,BoZ April 2020 versus operator Q1 2020; 2019 tracker refers to NFS broader platform. Launch-era continuous service and earlier e-money eligibility unresolved.
+ZMB,modern,0,0,0,E2,,5,pass,pending_independent_review,Material bank/wallet interoperability expansion; exact continuous retail availability and phased rollout unresolved.

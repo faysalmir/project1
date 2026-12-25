@@ -1,0 +1,9 @@
+specification,frequency,candidate_events,calendar_window_pass,periods_with_treated_and_potential_controls,last_potential_comparison_period,verified_controls
+first,annual,18,17,20,2021,0
+first,monthly,17,16,264,2023-04,0
+broad,annual,31,27,15,2023,0
+broad,monthly,28,24,121,2025-06,0
+narrow,annual,22,19,6,2023,0
+narrow,monthly,21,18,101,2025-06,0
+bank,annual,28,24,15,2023,0
+bank,monthly,27,23,121,2025-06,0

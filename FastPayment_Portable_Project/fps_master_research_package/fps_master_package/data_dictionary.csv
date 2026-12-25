@@ -1,0 +1,157 @@
+file,variable,definition
+fps_audit_summary.csv,specification,"first, broad, narrow or bank"
+fps_audit_summary.csv,frequency,annual or monthly
+fps_audit_summary.csv,candidate_events,"Number of provisional eligible documented events, including outside-sample cohorts"
+fps_audit_summary.csv,calendar_window_pass,Number with minimum candidate calendar pre/post windows
+fps_audit_summary.csv,periods_with_treated_and_potential_controls,Number of periods with both candidate treated and potential comparison countries
+fps_audit_summary.csv,last_potential_comparison_period,Latest period with both candidate treated and potential comparisons
+fps_audit_summary.csv,verified_controls,Number of verified controls; zero throughout
+fps_candidate_treatment_panel.csv,iso3,ISO 3166-1 alpha-3 country identifier
+fps_candidate_treatment_panel.csv,specification,"first, broad, narrow or bank"
+fps_candidate_treatment_panel.csv,frequency,annual or monthly
+fps_candidate_treatment_panel.csv,period,Calendar year or YYYY-MM
+fps_candidate_treatment_panel.csv,treatment_candidate,"1 post selected event, 0 pre selected event outside buffer, blank unresolved or excluded; not approved treatment"
+fps_candidate_treatment_panel.csv,event_time_candidate,Calendar period difference from candidate cohort; blank if no candidate cohort
+fps_candidate_treatment_panel.csv,comparison_candidate,1 potential later-event comparison; 0 otherwise
+fps_candidate_treatment_panel.csv,comparison_verified,1 independently verified comparison; 0 not verified
+fps_candidate_treatment_panel.csv,state,Candidate panel observation classification
+fps_comparison_support.csv,specification,"first, broad, narrow or bank"
+fps_comparison_support.csv,frequency,annual or monthly
+fps_comparison_support.csv,period,Calendar year or YYYY-MM
+fps_comparison_support.csv,candidate_treated,Count of post-selected-event candidates in period
+fps_comparison_support.csv,potential_later_event_controls,Count of candidates before their selected event and buffer; not verified controls
+fps_comparison_support.csv,potential_control_iso3,Semicolon-separated potential comparison country codes; blank none
+fps_comparison_support.csv,verified_controls,Number of verified controls; zero throughout
+fps_comparison_support.csv,interpretation,Scope of support assessment
+fps_eligibility_audit.csv,iso3,ISO 3166-1 alpha-3 country identifier
+fps_eligibility_audit.csv,event_role,Initial or modernization event role
+fps_eligibility_audit.csv,all_mandatory_positive,"1 all required criteria positive, 0 otherwise"
+fps_eligibility_audit.csv,annual_gate,"1 passes inherited eligibility, criteria and annual timing checks"
+fps_eligibility_audit.csv,monthly_gate,1 additionally passes monthly timing checks
+fps_eligibility_audit.csv,missing_criteria,Semicolon-separated missing criteria; blank none
+fps_eligibility_audit.csv,failed_criteria,Semicolon-separated failed criteria; blank none
+fps_eligibility_audit.csv,evidence_links,Count of linked source records
+fps_eligibility_audit.csv,cohort_check,Arithmetic consistency result
+fps_eligibility_audit.csv,historical_precedence_or_timing,Independent historical/timing review status
+fps_eligibility_audit.csv,notes,Inherited event research notes
+fps_evidence_links.csv,iso3,ISO 3166-1 alpha-3 country identifier
+fps_evidence_links.csv,event_role,Initial or modernization event role
+fps_evidence_links.csv,evidence_id,Unique inherited evidence record identifier
+fps_master_country_status.csv,iso3,ISO 3166-1 alpha-3 country identifier
+fps_master_country_status.csv,country,Country name
+fps_master_country_status.csv,legacy_fps_before_modernization,"Inherited evidence of earlier FPS; blank unresolved, not no"
+fps_master_country_status.csv,sample_end,Study cutoff date
+fps_master_country_status.csv,independent_second_coder_status,"Independent review status, inherited"
+fps_master_country_status.csv,first_system,first: Identified event/system name
+fps_master_country_status.csv,first_year,first: Candidate implementation year
+fps_master_country_status.csv,first_month,first: Candidate implementation month (1–12)
+fps_master_country_status.csv,first_date,first: Candidate exact date; blank if not established
+fps_master_country_status.csv,first_date_precision,"first: day, month, year or unknown"
+fps_master_country_status.csv,first_E1,"first: Immediate recipient fund availability; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_E2,"first: Continuous operation; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_E3,"first: Interoperability; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_E4,"first: Retail access; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_E5,"first: National accessibility; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_E6,"first: Commercial public operation; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_E7,"first: Substantive modernization; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,first_verification_status,"first: Inherited evidence status, not independent approval"
+fps_master_country_status.csv,first_notes,first: Inherited historical conflicts and interpretation
+fps_master_country_status.csv,first_evidence_ids,first: Semicolon-separated inherited source evidence IDs
+fps_master_country_status.csv,first_source_url,first: Inherited primary source URL
+fps_master_country_status.csv,first_include_annual_provisional,first: Inherited annual eligibility flag
+fps_master_country_status.csv,first_include_monthly_provisional,first: Inherited monthly eligibility flag
+fps_master_country_status.csv,first_treatment_status,first: Inherited provisional treatment classification; superseded for analysis by harmonized gates
+fps_master_country_status.csv,first_cohort_year,first: Candidate first following calendar year
+fps_master_country_status.csv,first_cohort_month,first: Candidate first full calendar month
+fps_master_country_status.csv,modern_system,modern: Identified event/system name
+fps_master_country_status.csv,modern_year,modern: Candidate implementation year
+fps_master_country_status.csv,modern_month,modern: Candidate implementation month (1–12)
+fps_master_country_status.csv,modern_date,modern: Candidate exact date; blank if not established
+fps_master_country_status.csv,modern_date_precision,"modern: day, month, year or unknown"
+fps_master_country_status.csv,modern_E1,"modern: Immediate recipient fund availability; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_E2,"modern: Continuous operation; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_E3,"modern: Interoperability; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_E4,"modern: Retail access; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_E5,"modern: National accessibility; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_E6,"modern: Commercial public operation; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_E7,"modern: Substantive modernization; 1 supported, 0 not satisfied, blank unknown or not applicable (initial E7)"
+fps_master_country_status.csv,modern_verification_status,"modern: Inherited evidence status, not independent approval"
+fps_master_country_status.csv,modern_notes,modern: Inherited historical conflicts and interpretation
+fps_master_country_status.csv,modern_evidence_ids,modern: Semicolon-separated inherited source evidence IDs
+fps_master_country_status.csv,modern_source_url,modern: Inherited primary source URL
+fps_master_country_status.csv,modern_include_annual_provisional,modern: Inherited annual eligibility flag
+fps_master_country_status.csv,modern_include_monthly_provisional,modern: Inherited monthly eligibility flag
+fps_master_country_status.csv,modern_treatment_status,modern: Inherited provisional treatment classification; superseded for analysis by harmonized gates
+fps_master_country_status.csv,modern_cohort_year,modern: Candidate first following calendar year
+fps_master_country_status.csv,modern_cohort_month,modern: Candidate first full calendar month
+fps_master_country_status.csv,source_batch,Original research batch number
+fps_master_country_status.csv,first_gate_annual,"first: Harmonized annual event gate (1 passes, 0 not eligible or unresolved)"
+fps_master_country_status.csv,first_gate_monthly,"first: Harmonized monthly event gate (1 passes, 0 not eligible or unresolved)"
+fps_master_country_status.csv,first_status_harmonized,first: Candidate eligibility or unresolved status
+fps_master_country_status.csv,first_criteria_missing,first: Number of missing mandatory eligibility criteria
+fps_master_country_status.csv,first_criteria_failed,first: Number of failed mandatory eligibility criteria
+fps_master_country_status.csv,modern_gate_annual,"modern: Harmonized annual event gate (1 passes, 0 not eligible or unresolved)"
+fps_master_country_status.csv,modern_gate_monthly,"modern: Harmonized monthly event gate (1 passes, 0 not eligible or unresolved)"
+fps_master_country_status.csv,modern_status_harmonized,modern: Candidate eligibility or unresolved status
+fps_master_country_status.csv,modern_criteria_missing,modern: Number of missing mandatory eligibility criteria
+fps_master_country_status.csv,modern_criteria_failed,modern: Number of failed mandatory eligibility criteria
+fps_master_country_status.csv,narrow_event_qualifies,"Selected modernization event meets narrow definition: 1 yes, 0 no, blank uncertain; not country treatment"
+fps_master_country_status.csv,bank_event_qualifies,"Selected event supports bank-account interoperability: 1 yes, 0 no, blank uncertain; not country treatment"
+fps_master_country_status.csv,modern_event_type,Second-pass category of selected modernization event
+fps_master_country_status.csv,specification_rationale,Reason for second-pass narrow/bank classification
+fps_master_country_status.csv,earlier_reform_review,Earlier candidate reforms or historical review note
+fps_master_country_status.csv,control_history_status,Historical control eligibility assessment
+fps_master_country_status.csv,never_treated_verified,"1 verified never-treated history; 0 not verified, not evidence of adoption"
+fps_master_country_status.csv,final_estimation_approved,1 approved for definitive estimation; 0 not approved
+fps_master_country_status.csv,broad_include_annual_candidate,broad: 1 selected event passes specification and annual gate; 0 otherwise
+fps_master_country_status.csv,broad_cohort_year,broad: Candidate first following calendar year
+fps_master_country_status.csv,broad_include_monthly_candidate,broad: 1 selected event passes specification and monthly gate; 0 otherwise
+fps_master_country_status.csv,broad_cohort_month,broad: Candidate first full calendar month
+fps_master_country_status.csv,broad_country_status,broad: Selected event candidate or unresolved; no control assignment
+fps_master_country_status.csv,narrow_include_annual_candidate,narrow: 1 selected event passes specification and annual gate; 0 otherwise
+fps_master_country_status.csv,narrow_cohort_year,narrow: Candidate first following calendar year
+fps_master_country_status.csv,narrow_include_monthly_candidate,narrow: 1 selected event passes specification and monthly gate; 0 otherwise
+fps_master_country_status.csv,narrow_cohort_month,narrow: Candidate first full calendar month
+fps_master_country_status.csv,narrow_country_status,narrow: Selected event candidate or unresolved; no control assignment
+fps_master_country_status.csv,bank_include_annual_candidate,bank: 1 selected event passes specification and annual gate; 0 otherwise
+fps_master_country_status.csv,bank_cohort_year,bank: Candidate first following calendar year
+fps_master_country_status.csv,bank_include_monthly_candidate,bank: 1 selected event passes specification and monthly gate; 0 otherwise
+fps_master_country_status.csv,bank_cohort_month,bank: Candidate first full calendar month
+fps_master_country_status.csv,bank_country_status,bank: Selected event candidate or unresolved; no control assignment
+fps_master_country_status.csv,first_annual_pre_calendar,"first: annual pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,first_annual_post_calendar,"first: annual post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,first_annual_window_candidate,"first: annual window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,first_monthly_pre_calendar,"first: monthly pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,first_monthly_post_calendar,"first: monthly post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,first_monthly_window_candidate,"first: monthly window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,broad_annual_pre_calendar,"broad: annual pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,broad_annual_post_calendar,"broad: annual post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,broad_annual_window_candidate,"broad: annual window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,broad_monthly_pre_calendar,"broad: monthly pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,broad_monthly_post_calendar,"broad: monthly post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,broad_monthly_window_candidate,"broad: monthly window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,narrow_annual_pre_calendar,"narrow: annual pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,narrow_annual_post_calendar,"narrow: annual post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,narrow_annual_window_candidate,"narrow: annual window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,narrow_monthly_pre_calendar,"narrow: monthly pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,narrow_monthly_post_calendar,"narrow: monthly post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,narrow_monthly_window_candidate,"narrow: monthly window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,bank_annual_pre_calendar,"bank: annual pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,bank_annual_post_calendar,"bank: annual post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,bank_annual_window_candidate,"bank: annual window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,bank_monthly_pre_calendar,"bank: monthly pre calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,bank_monthly_post_calendar,"bank: monthly post calendar; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_country_status.csv,bank_monthly_window_candidate,"bank: monthly window candidate; count of candidate calendar periods or 1 if minimum window met, 0 otherwise; blank no candidate cohort"
+fps_master_evidence.csv,evidence_id,Unique inherited evidence record identifier
+fps_master_evidence.csv,iso3,ISO 3166-1 alpha-3 country identifier
+fps_master_evidence.csv,event_role,Initial or modernization event role
+fps_master_evidence.csv,system,Payment system referenced by source
+fps_master_evidence.csv,publisher,Source publisher
+fps_master_evidence.csv,source_url,"Original source URL, not newly link-verified"
+fps_master_evidence.csv,access_date,Inherited source access date
+fps_master_evidence.csv,evidence_summary,Inherited summary of source evidence
+fps_master_evidence.csv,source_batch,Original research batch number
+source_manifest.csv,file,Original input filename
+source_manifest.csv,rows,Input row count
+source_manifest.csv,columns,Input column count
+source_manifest.csv,sha256,SHA-256 checksum of original input bytes

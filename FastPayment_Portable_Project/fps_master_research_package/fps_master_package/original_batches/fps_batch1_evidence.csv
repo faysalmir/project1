@@ -1,0 +1,60 @@
+﻿evidence_id,iso3,event_role,system,publisher,source_url,access_date,evidence_summary
+PAK-first-1,PAK,first,1LINK IBFT,SBP,https://www.sbp.org.pk/PS/PDF/FiscalYear-2020-21.pdf,2026-12-16,FY2020-21 review dates IBFT introduction to 2006.
+PAK-first-2,PAK,first,1LINK IBFT,SBP,https://www.sbp.org.pk/our-operations/payment-systems,2026-12-16,1LINK currently supports continuous real-time retail P2P.
+PAK-modern-1,PAK,modern,Raast P2P,SBP,https://www.sbp.org.pk/circulars/disd-circular-no-1-of-2022,2026-12-16,"February circular describes retail P2P, alias and bank participation; bulk phase began January 2021."
+PAK-modern-2,PAK,modern,Raast P2P,SBP,https://archive.sbp.org.pk/dfs/Raast-P2P.html,2026-12-16,Round-the-clock P2P and mobile aliases.
+PAK-modern-3,PAK,modern,Raast P2P,World Bank FASTT,https://fastpayments.worldbank.org/node/396,2026-12-16,Raast system profile.
+IND-first-1,IND,first,IMPS,RBI,https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=18290,2026-12-16,IMPS launch 22 November 2010.
+IND-first-2,IND,first,IMPS,NPCI,https://www.npci.org.in/who-we-are/milestone,2026-12-16,IMPS instant 24-hour interbank service.
+IND-first-3,IND,first,IMPS,World Bank FASTT,https://fastpayments.worldbank.org/node/399,2026-12-16,IMPS system profile.
+IND-modern-1,IND,modern,UPI,NPCI,https://www.npci.org.in/who-we-are/milestone,2026-12-16,Separates pilot and August rollout.
+IND-modern-2,IND,modern,UPI,Government of India,https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962&lang=1&reg=1,2026-12-16,Public rollout August; multi-account payment interface.
+IND-modern-3,IND,modern,UPI,RBI,https://www.rbi.org.in/scripts/PublicationsView.aspx?Id=20315,2026-12-16,UPI and IMPS are fast payments with different service frameworks.
+IND-modern-4,IND,modern,UPI,World Bank FASTT,https://fastpayments.worldbank.org/node/547,2026-12-16,UPI system profile.
+BRA-first-1,BRA,first,Pix,BCB,https://www.bcb.gov.br/en/pressdetail/2361/nota,2026-12-16,Full public operation 16 November 2020 with 734 institutions.
+BRA-first-2,BRA,first,Pix,BCB,https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB,2026-12-16,Regulation specifies real-time availability and continuous service.
+BRA-first-3,BRA,first,Pix,BIS,https://www.bis.org/publications/bulletin-52-central-banks-monetary-system-and-public-payment-infrastructures-lessons-brazils-pix,2026-12-16,Public infrastructure and interoperability; November 2020 launch.
+BRA-first-4,BRA,first,Pix,World Bank FASTT,https://fastpayments.worldbank.org/node/173,2026-12-16,Pix system profile.
+BRA-modern-1,BRA,modern,Pix,BCB,https://www.bcb.gov.br/en/pressdetail/2361/nota,2026-12-16,Full public operation 16 November 2020 with 734 institutions.
+BRA-modern-2,BRA,modern,Pix,BCB,https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB,2026-12-16,Regulation specifies real-time availability and continuous service.
+BRA-modern-3,BRA,modern,Pix,BIS,https://www.bis.org/publications/bulletin-52-central-banks-monetary-system-and-public-payment-infrastructures-lessons-brazils-pix,2026-12-16,Public infrastructure and interoperability; November 2020 launch.
+BRA-modern-4,BRA,modern,Pix,World Bank FASTT,https://fastpayments.worldbank.org/node/173,2026-12-16,Pix system profile.
+MYS-first-1,MYS,first,Instant Interbank Fund Transfer,BIS,https://www.bis.org/publications/quest-speed-payments,2026-12-16,Malaysia and South Africa introduced fast payments in 2006.
+MYS-first-2,MYS,first,Instant Interbank Fund Transfer,IMF,https://www.elibrary.imf.org/view/journals/001/2022/228/article-A001-en.xml,2026-12-16,Lists IBFT 2006 and RPP 2018.
+MYS-first-3,MYS,first,Instant Interbank Fund Transfer,PayNet,https://paynet.my/about-us/our-story.html,2026-12-16,Operator historical milestones.
+MYS-modern-1,MYS,modern,RPP / DuitNow,Bank Negara Malaysia,https://www.bnm.gov.my/documents/20124/856365/fs2018_book.pdf,2026-12-16,RPP went live December 2018; recipient aliases.
+MYS-modern-2,MYS,modern,RPP / DuitNow,World Bank,https://fastpayments.worldbank.org/sites/default/files/2021-09/World_Bank_FPS_Malaysia_RPP_Case_Study.pdf,2026-12-16,Page 10 describes migration and December 2018 launch.
+MYS-modern-3,MYS,modern,RPP / DuitNow,World Bank FASTT,https://fastpayments.worldbank.org/node/214,2026-12-16,RPP/DuitNow profile.
+ZAF-first-1,ZAF,first,Real-Time Clearing,BIS,https://www.bis.org/publications/quest-speed-payments,2026-12-16,Malaysia and South Africa introduced fast payments in 2006.
+ZAF-first-2,ZAF,first,Real-Time Clearing,World Bank FASTT,https://fastpayments.worldbank.org/node/567,2026-12-16,RTC implemented 2006; BankservAfrica operator.
+ZAF-modern-1,ZAF,modern,PayShap,SARB,https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2023/South-Africa-clears-the-way-for-broader-financial-inclusion-with-the-launch-of-a-low-value%2C-real-time-digital-payment-service,2026-12-16,Launch press release dated 13 March 2023.
+ZAF-modern-2,ZAF,modern,PayShap,World Bank FASTT,https://fastpayments.worldbank.org/node/510,2026-12-16,PayShap profile.
+ZAF-modern-3,ZAF,modern,PayShap,World Bank,https://fastpayments.worldbank.org/sites/default/files/2025-07/FPS_Governance%20Note_Final.pdf,2026-12-16,Page 83 describes next-generation 24/7 retail FPS.
+IDN-first-1,IDN,first,ATM Bersama / earlier shared switch,ATM Bersama,https://bersama.id/en/news/know-the-important-role-of-switching-companies-in-the-banking-system-in-indonesia,2026-12-16,Network established 1990; Artajasa established 2000 and pioneered real-time interbank ATM transfers.
+IDN-modern-1,IDN,modern,BI-FAST,Bank Indonesia,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2333421.aspx,2026-12-16,Launch on 21 December 2021.
+IDN-modern-2,IDN,modern,BI-FAST,Bank Indonesia,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2330321.aspx,2026-12-16,24/7 real-time retail infrastructure.
+IDN-modern-3,IDN,modern,BI-FAST,Bank Indonesia,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_238721.aspx,2026-12-16,Proxy addresses and real-time customer settlement.
+IDN-modern-4,IDN,modern,BI-FAST,World Bank FASTT,https://fastpayments.worldbank.org/node/303,2026-12-16,BI-FAST system profile.
+PHL-first-1,PHL,first,InstaPay,BSP,https://www.bsp.gov.ph/Pages/PAYMENTS%20AND%20SETTLEMENTS/National%20Retail%20Payment%20System/Empowering-Every-Juan-and-Maria.aspx,2026-12-16,InstaPay public launch April 23; interoperable low-value retail scheme.
+PHL-first-2,PHL,first,InstaPay,World Bank FASTT,https://fastpayments.worldbank.org/node/481,2026-12-16,InstaPay system profile.
+PHL-modern-1,PHL,modern,InstaPay,BSP,https://www.bsp.gov.ph/Pages/PAYMENTS%20AND%20SETTLEMENTS/National%20Retail%20Payment%20System/Empowering-Every-Juan-and-Maria.aspx,2026-12-16,National retail payment framework and April 2018 launch.
+PHL-modern-2,PHL,modern,InstaPay,World Bank FASTT,https://fastpayments.worldbank.org/node/481,2026-12-16,InstaPay profile.
+PHL-modern-3,PHL,modern,InstaPay,BSP,https://www.bsp.gov.ph/Pages/MediaandResearch/QRPh%20TikTok%20Challenge/QR_Ph_P2M_FAQs.pdf,2026-12-16,QR Ph P2M full launch 12 October 2021.
+HUN-first-1,HUN,first,GIROInstant,MNB,https://mnb.hu/en/payments/instantpayments,2026-12-16,"Public launch 2 March 2020; inter-account seconds, 24/7/365."
+HUN-first-2,HUN,first,GIROInstant,MNB,https://www.mnb.hu/en/pressroom/press-releases/press-releases-2019/position-of-the-financial-stability-board-regarding-the-payment-system,2026-12-16,Infrastructure July 2019; public availability March 2020.
+HUN-first-3,HUN,first,GIROInstant,World Bank FASTT,https://fastpayments.worldbank.org/node/528,2026-12-16,GIROInstant implementation 2020.
+HUN-modern-1,HUN,modern,GIROInstant,MNB,https://mnb.hu/en/payments/instantpayments,2026-12-16,"Public launch 2 March 2020; inter-account seconds, 24/7/365."
+HUN-modern-2,HUN,modern,GIROInstant,MNB,https://www.mnb.hu/en/pressroom/press-releases/press-releases-2019/position-of-the-financial-stability-board-regarding-the-payment-system,2026-12-16,Infrastructure July 2019; public availability March 2020.
+HUN-modern-3,HUN,modern,GIROInstant,World Bank FASTT,https://fastpayments.worldbank.org/node/528,2026-12-16,GIROInstant implementation 2020.
+HUN-modern-4,HUN,modern,GIROInstant,MNB,https://www.mnb.hu/sajtoszoba/sajtokozlemenyek/2024-evi-sajtokozlemenyek/ujabb-szintugras-a-hazai-digitalis-fizeteseknel-elindult-a-qvik,2026-12-16,qvik available from 1 September 2024 on existing instant rail.
+TUR-first-1,TUR,first,FAST,CBRT,https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB%2BEN/Main%2BMenu/Announcements/Press%2BReleases/2021/ANO2021-01,2026-12-16,Public launch January 8 2021 after pilot; 24/7 retail.
+TUR-first-2,TUR,first,FAST,CBRT,https://www3.tcmb.gov.tr/yillikrapor/2021/en/m-2-5.html,2026-12-16,Retail payments shifted from RPS to FAST.
+TUR-first-3,TUR,first,FAST,World Bank FASTT,https://fastpayments.worldbank.org/node/201,2026-12-16,"Tracker gives 2020 implementation; interpreted as pilot year, not public launch."
+TUR-modern-1,TUR,modern,FAST,CBRT,https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB%2BEN/Main%2BMenu/Announcements/Press%2BReleases/2021/ANO2021-01,2026-12-16,Public launch January 8 2021 after pilot; 24/7 retail.
+TUR-modern-2,TUR,modern,FAST,CBRT,https://www3.tcmb.gov.tr/yillikrapor/2021/en/m-2-5.html,2026-12-16,Retail payments shifted from RPS to FAST.
+TUR-modern-3,TUR,modern,FAST,World Bank FASTT,https://fastpayments.worldbank.org/node/201,2026-12-16,"Tracker gives 2020 implementation; interpreted as pilot year, not public launch."
+ARE-first-1,ARE,first,IPI,CBUAE,https://centralbank.ae/media/2vjcet3u/financial-stability-report-for-the-year-2019_0.pdf,2026-12-16,Page 51 records IPI introduction in 2019 and continuous real-time consumer payments.
+ARE-modern-1,ARE,modern,Aani,CBUAE,https://centralbank.ae/en/news-and-publications/news-and-insights/press-release/al-etihad-payments-launches-aani-an-instant-payments-platform-for-digital-transactions-in-the-uae/,2026-12-16,Official Aani launch announcement.
+ARE-modern-2,ARE,modern,Aani,WAM,https://www.wam.ae/en/details/1395303210151,2026-12-16,"16 October 2023 launch, 24/7."
+ARE-modern-3,ARE,modern,Aani,Al Etihad Payments,https://aep.ae/en/services/aani/,2026-12-16,Operator describes instant payments and participating institutions.
+ARE-modern-4,ARE,modern,Aani,World Bank FASTT,https://fastpayments.worldbank.org/node/202,2026-12-16,Aani implementation 2023.

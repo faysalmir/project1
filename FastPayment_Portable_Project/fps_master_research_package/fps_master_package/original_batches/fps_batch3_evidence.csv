@@ -1,0 +1,65 @@
+﻿evidence_id,iso3,event_role,system,publisher,source_url,access_date,evidence_summary
+B3-SAU-001,SAU,first,sarie,SAMA,https://www.rulebook.sama.gov.sa/en/instant-payments-launch-sarie,2026-12-16,Official public launch date 21 February 2021; distinguishes older Saudi Financial Transfers System.
+B3-SAU-002,SAU,first,sarie,SAMA,https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-649.aspx,2026-12-16,Retail low-value interbank transfers around the clock; mobile aliases and account validation; announcement dated 20 February.
+B3-SAU-003,SAU,first,sarie,World Bank,https://fastpayments.worldbank.org/node/205,2026-12-16,Sarie implementation year 2021.
+B3-SAU-004,SAU,first,sarie,BIS,https://www.bis.org/publications/payment-systems-saudi-arabia,2026-12-16,Historical payment system context; does not establish earlier qualifying retail FPS.
+B3-SAU-005,SAU,modern,sarie,SAMA,https://www.rulebook.sama.gov.sa/en/instant-payments-launch-sarie,2026-12-16,Official public launch date 21 February 2021; distinguishes older Saudi Financial Transfers System.
+B3-SAU-006,SAU,modern,sarie,SAMA,https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-649.aspx,2026-12-16,Retail low-value interbank transfers around the clock; mobile aliases and account validation; announcement dated 20 February.
+B3-SAU-007,SAU,modern,sarie,World Bank,https://fastpayments.worldbank.org/node/205,2026-12-16,Sarie implementation year 2021.
+B3-QAT-001,QAT,first,QMP,QCB,https://www.qcb.gov.qa/PublicationFiles/2020_annual_year.pdf#page=110,2026-12-16,April 2020 launch; instant clearing and settlement 24/7.
+B3-QAT-002,QAT,first,QMP,QCB,https://www.qcb.gov.qa/en/pages/qatarmobilepayment.aspx,2026-12-16,National interoperable mobile switch connects licensed providers.
+B3-QAT-003,QAT,first,QMP,The Peninsula,https://thepeninsulaqatar.com/article/29/03/2020/QCB-launches-Mobile-Payment-System,2026-12-16,March 29 launch coverage; timing discrepancy.
+B3-QAT-004,QAT,modern,Fawran,Qatar News Agency,https://qna.org.qa/en/news/news-details?date=7%2F03%2F2024&id=0036-qcb-launches-%27fawran%27-instant-payment-service,2026-12-16,"QCB announced official launch March 7; 24/7, six initial banks."
+B3-QAT-005,QAT,modern,Fawran,QCB,https://www.qcb.gov.qa/en/Pages/Retail-payment-systems.aspx,2026-12-16,Fawran and QMP separately listed as retail systems.
+B3-BHR-001,BHR,first,Fawri+ / EFTS,CBB,https://www.cbb.gov.bh/wp-content/uploads/2019/03/FSR-Mar-2019-Public-final.pdf#page=98,2026-12-16,EFTS launched November 5 and links retail banks.
+B3-BHR-002,BHR,first,Fawri+ / EFTS,BBK,https://www.bbkonline.com/bbk-launches-electronic-fund-transfer-system-efts-service-through-internet-banking/,2026-12-16,Contemporaneous November 5 service launch; Fawri+ real time 24/7.
+B3-BHR-003,BHR,first,Fawri+ / EFTS,World Bank,https://fastpayments.worldbank.org/node/479,2026-12-16,Implementation 2015.
+B3-BHR-004,BHR,first,Fawri+ / EFTS,IMF,https://www.elibrary.imf.org/view/journals/002/2016/170/article-A001-en.xml,2026-12-16,Near-real-time interbank credit within 30 seconds.
+B3-BHR-005,BHR,modern,BenefitPay phase 2 / EFTS PSP access,BENEFIT,https://benefit.bh/MediaManager/Media/Reports/annual-report-2018.pdf#page=24,2026-12-16,2018 extension of Fawri+ to BenefitPay and PSP participation.
+B3-BHR-006,BHR,modern,BenefitPay phase 2 / EFTS PSP access,BENEFIT,https://benefit.bh/about-us/,2026-12-16,2015 EFTS and 2017 BenefitPay launch are distinct.
+B3-OMN-001,OMN,first,MpClear,CBO,https://cbo.gov.om/sites/assets/Documents/English/Publications/AnnualReports/AnnualReport2017eng.pdf#page=116,2026-12-16,"MpClear implemented 23 July 2017, real time 24/7, interoperable mobile banks and wallets; P2P."
+B3-OMN-002,OMN,first,MpClear,CBO,https://cbo.gov.om/Pages/PaymentSystemReforms.aspx?source=digitalidentityindex.com,2026-12-16,2017 interoperable mobile payments; earlier ATM switches and 2023 wholesale RTGS replacement.
+B3-OMN-003,OMN,first,MpClear,World Bank,https://fastpayments.worldbank.org/node/350,2026-12-16,Implementation 2017.
+B3-OMN-004,OMN,first,MpClear,CBO,https://cbo.gov.om/Pages/ElectronicFundsTransfer.aspx,2026-12-16,24/7 mobile payment applications.
+B3-OMN-005,OMN,modern,MpClear,CBO,https://cbo.gov.om/sites/assets/Documents/English/Publications/AnnualReports/AnnualReport2017eng.pdf#page=116,2026-12-16,"MpClear implemented 23 July 2017, real time 24/7, interoperable mobile banks and wallets; P2P."
+B3-OMN-006,OMN,modern,MpClear,CBO,https://cbo.gov.om/Pages/PaymentSystemReforms.aspx?source=digitalidentityindex.com,2026-12-16,2017 interoperable mobile payments; earlier ATM switches and 2023 wholesale RTGS replacement.
+B3-OMN-007,OMN,modern,MpClear,World Bank,https://fastpayments.worldbank.org/node/350,2026-12-16,Implementation 2017.
+B3-EGY-001,EGY,first,Meeza Digital / mobile wallet switch,EBC,https://egyptianbanks.com/our-legacy/,2026-12-16,Historical Tahweel wallet network milestone; exact operational date not established.
+B3-EGY-002,EGY,first,Meeza Digital / mobile wallet switch,CBE,https://www.cbe.org.eg/en/payment-systems-and-services/payment-services/mobile-wallet,2026-12-16,Current mobile wallets support instant payments and interoperability.
+B3-EGY-003,EGY,first,Meeza Digital / mobile wallet switch,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,"Lists Meeza Digital 2017, IPN 2022."
+B3-EGY-004,EGY,modern,IPN / InstaPay,CBE,https://www.cbe.org.eg/en/payment-systems-and-services/instant-payment-network,2026-12-16,National interbank network launched March 22 2022.
+B3-EGY-005,EGY,modern,IPN / InstaPay,CBE,https://www.cbe.org.eg/en/news-publications/news/2022/12/cbe-issues-new-decisions-to-support-egypt%E2%80%99s-less-cash-transformation-strategy,2026-12-16,December 2022 release instead reports April launch.
+B3-EGY-006,EGY,modern,IPN / InstaPay,World Bank,https://fastpayments.worldbank.org/node/302,2026-12-16,Implementation 2022.
+B3-EGY-007,EGY,modern,IPN / InstaPay,CBE,https://www.cbe.org.eg/-/media/project/cbe/listing/research/volumes/2022-2023/volume-63-no%2C-d-%2C-3-en.pdf#page=22,2026-12-16,March 2022 launch and 24/7 service.
+B3-JOR-001,JOR,first,JoMoPay,JoPACC,https://www.jopacc.com/sites/default/files/2023-11/covid-19_report_english_0.pdf#page=24,2026-12-16,Official launch April 1 2014; immediate small payments via wallets.
+B3-JOR-002,JOR,first,JoMoPay,JoPACC,https://www.jopacc.com/what-we-do/systems-platforms/what-jomopay,2026-12-16,2014 launch; current bank-wallet interoperability.
+B3-JOR-003,JOR,first,JoMoPay,CBJ,https://www.cbj.gov.jo/EN/Pages/Mobile_Payment_Service_JoMoPay,2026-12-16,National wallet and ATM interoperability initiatives.
+B3-JOR-004,JOR,modern,CliQ,JoPACC,https://www.jopacc.com/media-center/news/jopacc-launches-new-system-instant-payments-cliq,2026-12-16,"June 10 launch, retail and corporate instant transfers."
+B3-JOR-005,JOR,modern,CliQ,JoPACC,https://www.jopacc.com/what-we-do/systems-platforms/instant-payment-system-cliq/cliq-features,2026-12-16,24/7 transfers and later wallet linkage.
+B3-JOR-006,JOR,modern,CliQ,World Bank,https://fastpayments.worldbank.org/node/305,2026-12-16,CliQ implementation 2020.
+B3-JOR-007,JOR,modern,CliQ,JoPACC,https://www.jopacc.com/media-center/news/jopacc-goes-live-upgrade-jomopay-iso-20022-financial-messaging-standard,2026-12-16,Subsequent upgrade enabled transactions between CliQ and JoMoPay.
+B3-NGA-001,NGA,first,NIP,NIBSS,https://nibss-plc.com.ng/from-3-day-wait-to-per-second-transaction-how-bank-transfers-work/,2026-12-16,"2011 NIP launch, real-time digital clearing."
+B3-NGA-002,NGA,first,NIP,NIBSS,https://nibss-plc.com.ng/nibss-instant-payments-nip-the-game-changer/,2026-12-16,2011 account-based interbank service; instant beneficiary finality.
+B3-NGA-003,NGA,first,NIP,World Bank,https://fastpayments.worldbank.org/node/276,2026-12-16,NIP implementation 2011.
+B3-NGA-004,NGA,first,NIP,NIBSS,https://nibss-plc.com.ng/nibss-instant-payment/,2026-12-16,Current NIP service; launch-era operating hours not established.
+B3-NGA-005,NGA,modern,National Payment Stack (NPS),NIBSS,https://nibss-plc.com.ng/nibss-unveils-the-national-payment-stack-to-power-the-future-of-instant-payments-in-nigeria/,2026-12-16,June 23 2025 unveiling of successor infrastructure.
+B3-NGA-006,NGA,modern,National Payment Stack (NPS),NIBSS,https://nibss-plc.com.ng/nibss-new-payment-system-records-26-5m-transactions-worth-n1-4trn/,2026-12-16,August 2026 rollout report; full migration still pending.
+B3-KEN-001,KEN,first,PesaLink,CBK,https://www.centralbank.go.ke/uploads/banking_sector_annual_reports/849246690_2017%20Annual%20Report.pdf#page=25,2026-12-16,PesaLink introduced 2017; KBA/IPSL managed.
+B3-KEN-002,KEN,first,PesaLink,World Bank,https://fastpayments.worldbank.org/node/275,2026-12-16,Implementation 2017.
+B3-KEN-003,KEN,first,PesaLink,IPSL,https://ipsl-website.dev.pesalink.co.ke/about-us,2026-12-16,Real-time 24/7 banking channels.
+B3-KEN-004,KEN,first,PesaLink,FinTech Futures,https://www.fintechfutures.com/bankingtech/kenya-bankers-association-unveils-real-time-interbank-switch,2026-12-16,February 2017 phased rollout of interbank P2P platform.
+B3-KEN-005,KEN,first,PesaLink,BIS,https://www.bis.org/publications/innovations-payments,2026-12-16,M-Pesa described as closed-loop; not sufficient for interoperability.
+B3-KEN-006,KEN,modern,Mobile money interoperability,CBK,https://www.centralbank.go.ke/uploads/press_releases/1648360391_Press%20Release%20-%20Mobile%20Money%20Interoperability.pdf#page=1,2026-12-16,Implementation of mobile financial service interoperability from April 10 2018.
+B3-KEN-007,KEN,modern,Mobile money interoperability,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,Kenya mobile money interoperability 2018; PesaLink 2017.
+B3-GHA-001,GHA,first,GIP,GhIPSS,https://ghipss.net/press-release-july-1-2025/,2026-12-16,"GIP launched 2015, MMI 2018; incorporation in 2007 is not GIP launch."
+B3-GHA-002,GHA,first,GIP,World Bank,https://fastpayments.worldbank.org/node/180,2026-12-16,GIP implementation 2015.
+B3-GHA-003,GHA,first,GIP,Ghana Business News,https://www.ghanabusinessnews.com/2015/08/20/ghipss-launches-two-payment-services/,2026-12-16,August 2015 launch report.
+B3-GHA-004,GHA,modern,Mobile Money Interoperability,AFI,https://afi-global.org/news/ghanas-first-mobile-money-interoperability-system-deepens-financial-inclusion-and-promotes-cashless-agenda/,2026-12-16,"May 10 launch, cross-wallet transfers."
+B3-GHA-005,GHA,modern,Mobile Money Interoperability,Ghana Chamber of Telecommunications,https://www.telecomschamber.org/industry-news/ghana-launches-mobile-money-interoperability-system/,2026-12-16,May 10 launch with central bank and operator.
+B3-GHA-006,GHA,modern,Mobile Money Interoperability,GhIPSS,https://ghipss.net/our-services/real-time-payments/mobile-money-interoperability/,2026-12-16,Operator lists MMI service.
+B3-GHA-007,GHA,modern,Mobile Money Interoperability,GhIPSS,https://ghipss.net/press-release-july-1-2025/,2026-12-16,Confirms MMI in 2018.
+B3-MAR-001,MAR,first,MarocPay / Switch Mobile,Switch Al Maghrib,https://www.swam.ma/a-propos/,2026-12-16,Mobile payment launch 2018; new interoperable switch infrastructure.
+B3-MAR-002,MAR,first,MarocPay / Switch Mobile,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,MarocPay 2018; Virement Instantané 2023.
+B3-MAR-003,MAR,modern,Virement Instantané,Le Matin,https://lematin.ma/express/2023/virements-interbancaires-instantanes-lances-1er-juin/390522.html,2026-12-16,Joint BAM/GSIMT launch announcement June 1.
+B3-MAR-004,MAR,modern,Virement Instantané,Morocco World News,https://www.moroccoworldnews.com/2023/05/33004/morocco-debuts-instant-interbank-transfers-starting-june-1st/,2026-12-16,"Reports interbank transfer under 20 seconds, 24/7, ISO 20022."
+B3-MAR-005,MAR,modern,Virement Instantané,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,Lists 2023 bank FPS separately from MarocPay.

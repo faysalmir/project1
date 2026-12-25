@@ -1,0 +1,46 @@
+iso3,claude_primary_system,claude_first_year,claude_primary_year,claude_primary_month,claude_effective_annual,claude_group_time,claude_confidence,master_first_system,master_modern_system,master_first_year,master_modern_year,master_first_cohort,master_broad_cohort,master_narrow_cohort,master_bank_cohort,master_control_status,master_never_treated_verified,unknown_claude_year_zero_group,broad_effective_year_match
+ARE,Aani (Instant Payment Platform),2023.0,2023.0,10.0,2024.0,2024.0,high,IPI,Aani,2019.0,2023.0,,2024.0,2024.0,2024.0,unverified,0.0,0,1
+ARG,Transferencias 3.0 (Pagos con Transferencia / interoperable QR),2020.0,2020.0,12.0,2021.0,2021.0,medium,Immediate transfers,Transferencias 3.0,2011.0,2021.0,,2022.0,2022.0,2022.0,unverified,0.0,0,0
+ARM,ArCa Pay (Armenian Card),2024.0,2024.0,11.0,2025.0,2025.0,medium,ArcaPay,ArcaPay,2024.0,2024.0,,,,,unverified,0.0,0,
+BHR,Fawri+ (EFTS),2015.0,2015.0,11.0,2016.0,2016.0,high,Fawri+ / EFTS,BenefitPay phase 2 / EFTS PSP access,2015.0,2018.0,2016.0,2019.0,,,unverified,0.0,0,0
+BRA,Pix (SPI),2020.0,2020.0,11.0,2021.0,2021.0,high,Pix,Pix,2020.0,2020.0,2021.0,2021.0,2021.0,2021.0,unverified,0.0,0,1
+CHL,TEF en línea (CCA online electronic funds transfers),2008.0,2008.0,,2008.0,2008.0,high,TEF / CCA,TEF / CCA,2008.0,2008.0,2009.0,2009.0,,2009.0,unverified,0.0,0,0
+CHN,"IBPS (Internet Banking Payment System, CNAPS)",2010.0,2010.0,8.0,2011.0,2011.0,medium,IBPS,IBPS nationwide rollout,2010.0,2011.0,,,,,unverified,0.0,0,
+COL,Bre-B,2025.0,2025.0,10.0,2026.0,2026.0,high,Transfiya / Visionamos,Bre-B,2019.0,2025.0,,2026.0,2026.0,2026.0,unverified,0.0,0,1
+CRI,SINPE Móvil,2015.0,2015.0,5.0,2015.0,2015.0,medium,TFT / PIN,SINPE Móvil,2000.0,2015.0,,2016.0,,2016.0,unverified,0.0,0,0
+ECU,none,,,,,0.0,medium,BANRED Pago Directo,,2009.0,,,,,,unverified,0.0,1,
+EGY,Instant Payment Network (IPN) / InstaPay,2022.0,2022.0,3.0,2022.0,2022.0,high,Meeza Digital / mobile wallet switch,IPN / InstaPay,2017.0,2022.0,,2023.0,2023.0,2023.0,unverified,0.0,0,0
+GEO,none,,,,,0.0,high,National IPS,National IPS,,,,,,,unverified,0.0,1,
+GHA,GhIPSS Instant Pay (GIP),2016.0,2016.0,6.0,2016.0,2016.0,medium,GIP,Mobile Money Interoperability,2015.0,2018.0,,,,,unverified,0.0,0,
+HUN,"AFR (Azonnali Fizetési Rendszer, instant payment system)",2020.0,2020.0,3.0,2020.0,2020.0,high,GIROInstant,GIROInstant,2020.0,2020.0,2021.0,2021.0,2021.0,2021.0,unverified,0.0,0,0
+IDN,BI-FAST,2021.0,2021.0,12.0,2022.0,2022.0,high,ATM Bersama / earlier shared switch,BI-FAST,,2021.0,,2022.0,2022.0,2022.0,unverified,0.0,0,1
+IND,UPI (Unified Payments Interface),2010.0,2016.0,4.0,2016.0,2016.0,high,IMPS,UPI,2010.0,2016.0,2011.0,2017.0,,2017.0,unverified,0.0,0,0
+IRQ,not found,,,,,0.0,low,IRPSI,Retail payment modernization,2015.0,,,,,,unverified,0.0,1,
+JOR,CliQ,2020.0,2020.0,,2020.0,2020.0,low,JoMoPay,CliQ,2014.0,2020.0,,2021.0,2021.0,2021.0,unverified,0.0,0,0
+KAZ,"Instant Payment System (СМП, National Bank)",2022.0,2022.0,6.0,2022.0,2022.0,high,Sunqar,Upgraded IPS,2019.0,2022.0,,2023.0,2023.0,2023.0,unverified,0.0,0,0
+KEN,PesaLink,2017.0,2017.0,2.0,2017.0,2017.0,high,PesaLink,Mobile money interoperability,2017.0,2018.0,2018.0,,,,unverified,0.0,0,
+KOR,Electronic Banking System (KFTC),1989.0,2001.0,,2001.0,2001.0,high,Electronic Banking System,Open Banking,2001.0,2019.0,2002.0,,,,unverified,0.0,0,
+LKA,"CEFTS (Common Electronic Fund Transfer Switch, LankaPay)",2015.0,2015.0,8.0,2016.0,2016.0,medium,CEFTS,JustPay,2015.0,2017.0,2016.0,2018.0,,2018.0,unverified,0.0,0,0
+MAR,Virement interbancaire instantané (GSIMT),2023.0,2023.0,6.0,2023.0,2023.0,high,MarocPay / Switch Mobile,Virement Instantané,2018.0,2023.0,,2024.0,2024.0,2024.0,unverified,0.0,0,0
+MDV,Favara (MMA instant payments & smart addressing),2023.0,2023.0,10.0,2024.0,2024.0,medium,Favara,Favara,2023.0,2023.0,2024.0,2024.0,2024.0,2024.0,unverified,0.0,0,1
+MEX,SPEI,2004.0,2004.0,,2004.0,2004.0,high,SPEI continuous service,CoDi,2015.0,2019.0,2016.0,2020.0,,2020.0,unverified,0.0,0,0
+MNG,ACH+ real-time transfer (RTP) module (Bank of Mongolia / NETC),,,,,0.0,low,Low-value payment system,ACH+,2014.0,2019.0,,2020.0,2020.0,,unverified,0.0,1,
+MYS,RPP / DuitNow (PayNet Real-time Retail Payments Platform),2018.0,2018.0,12.0,2019.0,2019.0,high,Instant Interbank Fund Transfer,RPP / DuitNow,2006.0,2018.0,,2019.0,2019.0,2019.0,unverified,0.0,0,1
+NGA,NIP (NIBSS Instant Payment),2011.0,2011.0,,2011.0,2011.0,medium,NIP,National Payment Stack (NPS),2011.0,2025.0,,,,,unverified,0.0,0,
+OMN,MPCSS / mpClear (Mobile Payment Clearing & Switching System),2017.0,2017.0,7.0,2018.0,2018.0,high,MpClear,MpClear,2017.0,2017.0,2018.0,2018.0,2018.0,,unverified,0.0,0,1
+PAK,Raast,2021.0,2021.0,1.0,2021.0,2021.0,medium,1LINK IBFT,Raast P2P,,2022.0,,2023.0,2023.0,2023.0,unverified,0.0,0,0
+PER,Transferencias Inmediatas (CCE),2016.0,2016.0,9.0,2017.0,2017.0,high,CCE 24/7 immediate transfers,Yape–Plin interoperability phase 1,2020.0,2023.0,2021.0,,,,unverified,0.0,0,
+PHL,InstaPay,2018.0,2018.0,4.0,2018.0,2018.0,high,InstaPay,InstaPay,2018.0,2018.0,,2019.0,2019.0,2019.0,unverified,0.0,0,0
+POL,Express Elixir (KIR),2012.0,2012.0,6.0,2012.0,2012.0,high,Express Elixir,BLIK P2P,2012.0,2015.0,2013.0,,,,unverified,0.0,0,
+PRY,"SPI (Sistema de Pagos Instantáneos, BCP)",2022.0,2022.0,5.0,2022.0,2022.0,high,SPI,SPI subparticipant expansion,2022.0,2023.0,2023.0,2024.0,,2024.0,unverified,0.0,0,0
+QAT,Fawran,2024.0,2024.0,3.0,2024.0,2024.0,high,QMP,Fawran,2020.0,2024.0,2021.0,2025.0,2025.0,2025.0,unverified,0.0,0,0
+ROU,"IPS (Plăți Instant, TransFonD)",2018.0,2018.0,,2018.0,2018.0,medium,Plati Instant,RoPay,2019.0,2024.0,2020.0,2025.0,,2025.0,unverified,0.0,0,0
+SAU,sarie (instant payment system),2021.0,2021.0,2.0,2021.0,2021.0,high,sarie,sarie,2021.0,2021.0,2022.0,2022.0,2022.0,2022.0,unverified,0.0,0,0
+SEN,"PI-SPI (BCEAO regional instant payment system, WAEMU)",2025.0,2025.0,9.0,2026.0,2026.0,high,PI-SPI,PI-SPI,2025.0,2025.0,,2026.0,2026.0,2026.0,unverified,0.0,0,1
+THA,PromptPay (on ITMX),2017.0,2017.0,1.0,2017.0,2017.0,medium,PromptPay,PromptPay,2017.0,2017.0,,2018.0,2018.0,2018.0,unverified,0.0,0,0
+TUR,FAST (Fonların Anlık ve Sürekli Transferi),2021.0,2021.0,1.0,2021.0,2021.0,high,FAST,FAST,2021.0,2021.0,,2022.0,2022.0,2022.0,unverified,0.0,0,0
+URY,Transferencias instantáneas (CCA/Urutec),2021.0,2021.0,,2021.0,2021.0,medium,Interbank instant transfers,Toke,2023.0,2024.0,2024.0,,,,unverified,0.0,0,
+UZB,CBU Instant Payment System,2020.0,2020.0,2.0,2020.0,2020.0,medium,Anor (pilot),Anor / subsequent expansion,2020.0,,,,,,unverified,0.0,0,
+VNM,NAPAS 24/7 interbank fast funds transfer (NAPAS FastFund 247),2012.0,2012.0,1.0,2012.0,2012.0,medium,NAPAS FastFund 247,VietQR / NAPAS247,,2021.0,,2022.0,,2022.0,unverified,0.0,0,0
+ZAF,PayShap (Rapid Payments Programme),2006.0,2023.0,3.0,2023.0,2023.0,high,Real-Time Clearing,PayShap,2006.0,2023.0,,2024.0,2024.0,2024.0,unverified,0.0,0,0
+ZMB,none (no dedicated FPS identified),,,,,0.0,low,NFS mobile module,NFS mobile module,2020.0,2020.0,,,,,unverified,0.0,1,

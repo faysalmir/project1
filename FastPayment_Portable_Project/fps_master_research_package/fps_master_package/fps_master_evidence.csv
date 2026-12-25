@@ -1,0 +1,274 @@
+evidence_id,iso3,event_role,system,publisher,source_url,access_date,evidence_summary,source_batch
+PAK-first-1,PAK,first,1LINK IBFT,SBP,https://www.sbp.org.pk/PS/PDF/FiscalYear-2020-21.pdf,2026-12-16,FY2020-21 review dates IBFT introduction to 2006.,1
+PAK-first-2,PAK,first,1LINK IBFT,SBP,https://www.sbp.org.pk/our-operations/payment-systems,2026-12-16,1LINK currently supports continuous real-time retail P2P.,1
+PAK-modern-1,PAK,modern,Raast P2P,SBP,https://www.sbp.org.pk/circulars/disd-circular-no-1-of-2022,2026-12-16,"February circular describes retail P2P, alias and bank participation; bulk phase began January 2021.",1
+PAK-modern-2,PAK,modern,Raast P2P,SBP,https://archive.sbp.org.pk/dfs/Raast-P2P.html,2026-12-16,Round-the-clock P2P and mobile aliases.,1
+PAK-modern-3,PAK,modern,Raast P2P,World Bank FASTT,https://fastpayments.worldbank.org/node/396,2026-12-16,Raast system profile.,1
+IND-first-1,IND,first,IMPS,RBI,https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=18290,2026-12-16,IMPS launch 22 November 2010.,1
+IND-first-2,IND,first,IMPS,NPCI,https://www.npci.org.in/who-we-are/milestone,2026-12-16,IMPS instant 24-hour interbank service.,1
+IND-first-3,IND,first,IMPS,World Bank FASTT,https://fastpayments.worldbank.org/node/399,2026-12-16,IMPS system profile.,1
+IND-modern-1,IND,modern,UPI,NPCI,https://www.npci.org.in/who-we-are/milestone,2026-12-16,Separates pilot and August rollout.,1
+IND-modern-2,IND,modern,UPI,Government of India,https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962&lang=1&reg=1,2026-12-16,Public rollout August; multi-account payment interface.,1
+IND-modern-3,IND,modern,UPI,RBI,https://www.rbi.org.in/scripts/PublicationsView.aspx?Id=20315,2026-12-16,UPI and IMPS are fast payments with different service frameworks.,1
+IND-modern-4,IND,modern,UPI,World Bank FASTT,https://fastpayments.worldbank.org/node/547,2026-12-16,UPI system profile.,1
+BRA-first-1,BRA,first,Pix,BCB,https://www.bcb.gov.br/en/pressdetail/2361/nota,2026-12-16,Full public operation 16 November 2020 with 734 institutions.,1
+BRA-first-2,BRA,first,Pix,BCB,https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB,2026-12-16,Regulation specifies real-time availability and continuous service.,1
+BRA-first-3,BRA,first,Pix,BIS,https://www.bis.org/publications/bulletin-52-central-banks-monetary-system-and-public-payment-infrastructures-lessons-brazils-pix,2026-12-16,Public infrastructure and interoperability; November 2020 launch.,1
+BRA-first-4,BRA,first,Pix,World Bank FASTT,https://fastpayments.worldbank.org/node/173,2026-12-16,Pix system profile.,1
+BRA-modern-1,BRA,modern,Pix,BCB,https://www.bcb.gov.br/en/pressdetail/2361/nota,2026-12-16,Full public operation 16 November 2020 with 734 institutions.,1
+BRA-modern-2,BRA,modern,Pix,BCB,https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=1&tipo=Resolu%C3%A7%C3%A3o+BCB,2026-12-16,Regulation specifies real-time availability and continuous service.,1
+BRA-modern-3,BRA,modern,Pix,BIS,https://www.bis.org/publications/bulletin-52-central-banks-monetary-system-and-public-payment-infrastructures-lessons-brazils-pix,2026-12-16,Public infrastructure and interoperability; November 2020 launch.,1
+BRA-modern-4,BRA,modern,Pix,World Bank FASTT,https://fastpayments.worldbank.org/node/173,2026-12-16,Pix system profile.,1
+MYS-first-1,MYS,first,Instant Interbank Fund Transfer,BIS,https://www.bis.org/publications/quest-speed-payments,2026-12-16,Malaysia and South Africa introduced fast payments in 2006.,1
+MYS-first-2,MYS,first,Instant Interbank Fund Transfer,IMF,https://www.elibrary.imf.org/view/journals/001/2022/228/article-A001-en.xml,2026-12-16,Lists IBFT 2006 and RPP 2018.,1
+MYS-first-3,MYS,first,Instant Interbank Fund Transfer,PayNet,https://paynet.my/about-us/our-story.html,2026-12-16,Operator historical milestones.,1
+MYS-modern-1,MYS,modern,RPP / DuitNow,Bank Negara Malaysia,https://www.bnm.gov.my/documents/20124/856365/fs2018_book.pdf,2026-12-16,RPP went live December 2018; recipient aliases.,1
+MYS-modern-2,MYS,modern,RPP / DuitNow,World Bank,https://fastpayments.worldbank.org/sites/default/files/2021-09/World_Bank_FPS_Malaysia_RPP_Case_Study.pdf,2026-12-16,Page 10 describes migration and December 2018 launch.,1
+MYS-modern-3,MYS,modern,RPP / DuitNow,World Bank FASTT,https://fastpayments.worldbank.org/node/214,2026-12-16,RPP/DuitNow profile.,1
+ZAF-first-1,ZAF,first,Real-Time Clearing,BIS,https://www.bis.org/publications/quest-speed-payments,2026-12-16,Malaysia and South Africa introduced fast payments in 2006.,1
+ZAF-first-2,ZAF,first,Real-Time Clearing,World Bank FASTT,https://fastpayments.worldbank.org/node/567,2026-12-16,RTC implemented 2006; BankservAfrica operator.,1
+ZAF-modern-1,ZAF,modern,PayShap,SARB,https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2023/South-Africa-clears-the-way-for-broader-financial-inclusion-with-the-launch-of-a-low-value%2C-real-time-digital-payment-service,2026-12-16,Launch press release dated 13 March 2023.,1
+ZAF-modern-2,ZAF,modern,PayShap,World Bank FASTT,https://fastpayments.worldbank.org/node/510,2026-12-16,PayShap profile.,1
+ZAF-modern-3,ZAF,modern,PayShap,World Bank,https://fastpayments.worldbank.org/sites/default/files/2025-07/FPS_Governance%20Note_Final.pdf,2026-12-16,Page 83 describes next-generation 24/7 retail FPS.,1
+IDN-first-1,IDN,first,ATM Bersama / earlier shared switch,ATM Bersama,https://bersama.id/en/news/know-the-important-role-of-switching-companies-in-the-banking-system-in-indonesia,2026-12-16,Network established 1990; Artajasa established 2000 and pioneered real-time interbank ATM transfers.,1
+IDN-modern-1,IDN,modern,BI-FAST,Bank Indonesia,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2333421.aspx,2026-12-16,Launch on 21 December 2021.,1
+IDN-modern-2,IDN,modern,BI-FAST,Bank Indonesia,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2330321.aspx,2026-12-16,24/7 real-time retail infrastructure.,1
+IDN-modern-3,IDN,modern,BI-FAST,Bank Indonesia,https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_238721.aspx,2026-12-16,Proxy addresses and real-time customer settlement.,1
+IDN-modern-4,IDN,modern,BI-FAST,World Bank FASTT,https://fastpayments.worldbank.org/node/303,2026-12-16,BI-FAST system profile.,1
+PHL-first-1,PHL,first,InstaPay,BSP,https://www.bsp.gov.ph/Pages/PAYMENTS%20AND%20SETTLEMENTS/National%20Retail%20Payment%20System/Empowering-Every-Juan-and-Maria.aspx,2026-12-16,InstaPay public launch April 23; interoperable low-value retail scheme.,1
+PHL-first-2,PHL,first,InstaPay,World Bank FASTT,https://fastpayments.worldbank.org/node/481,2026-12-16,InstaPay system profile.,1
+PHL-modern-1,PHL,modern,InstaPay,BSP,https://www.bsp.gov.ph/Pages/PAYMENTS%20AND%20SETTLEMENTS/National%20Retail%20Payment%20System/Empowering-Every-Juan-and-Maria.aspx,2026-12-16,National retail payment framework and April 2018 launch.,1
+PHL-modern-2,PHL,modern,InstaPay,World Bank FASTT,https://fastpayments.worldbank.org/node/481,2026-12-16,InstaPay profile.,1
+PHL-modern-3,PHL,modern,InstaPay,BSP,https://www.bsp.gov.ph/Pages/MediaandResearch/QRPh%20TikTok%20Challenge/QR_Ph_P2M_FAQs.pdf,2026-12-16,QR Ph P2M full launch 12 October 2021.,1
+HUN-first-1,HUN,first,GIROInstant,MNB,https://mnb.hu/en/payments/instantpayments,2026-12-16,"Public launch 2 March 2020; inter-account seconds, 24/7/365.",1
+HUN-first-2,HUN,first,GIROInstant,MNB,https://www.mnb.hu/en/pressroom/press-releases/press-releases-2019/position-of-the-financial-stability-board-regarding-the-payment-system,2026-12-16,Infrastructure July 2019; public availability March 2020.,1
+HUN-first-3,HUN,first,GIROInstant,World Bank FASTT,https://fastpayments.worldbank.org/node/528,2026-12-16,GIROInstant implementation 2020.,1
+HUN-modern-1,HUN,modern,GIROInstant,MNB,https://mnb.hu/en/payments/instantpayments,2026-12-16,"Public launch 2 March 2020; inter-account seconds, 24/7/365.",1
+HUN-modern-2,HUN,modern,GIROInstant,MNB,https://www.mnb.hu/en/pressroom/press-releases/press-releases-2019/position-of-the-financial-stability-board-regarding-the-payment-system,2026-12-16,Infrastructure July 2019; public availability March 2020.,1
+HUN-modern-3,HUN,modern,GIROInstant,World Bank FASTT,https://fastpayments.worldbank.org/node/528,2026-12-16,GIROInstant implementation 2020.,1
+HUN-modern-4,HUN,modern,GIROInstant,MNB,https://www.mnb.hu/sajtoszoba/sajtokozlemenyek/2024-evi-sajtokozlemenyek/ujabb-szintugras-a-hazai-digitalis-fizeteseknel-elindult-a-qvik,2026-12-16,qvik available from 1 September 2024 on existing instant rail.,1
+TUR-first-1,TUR,first,FAST,CBRT,https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB%2BEN/Main%2BMenu/Announcements/Press%2BReleases/2021/ANO2021-01,2026-12-16,Public launch January 8 2021 after pilot; 24/7 retail.,1
+TUR-first-2,TUR,first,FAST,CBRT,https://www3.tcmb.gov.tr/yillikrapor/2021/en/m-2-5.html,2026-12-16,Retail payments shifted from RPS to FAST.,1
+TUR-first-3,TUR,first,FAST,World Bank FASTT,https://fastpayments.worldbank.org/node/201,2026-12-16,"Tracker gives 2020 implementation; interpreted as pilot year, not public launch.",1
+TUR-modern-1,TUR,modern,FAST,CBRT,https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB%2BEN/Main%2BMenu/Announcements/Press%2BReleases/2021/ANO2021-01,2026-12-16,Public launch January 8 2021 after pilot; 24/7 retail.,1
+TUR-modern-2,TUR,modern,FAST,CBRT,https://www3.tcmb.gov.tr/yillikrapor/2021/en/m-2-5.html,2026-12-16,Retail payments shifted from RPS to FAST.,1
+TUR-modern-3,TUR,modern,FAST,World Bank FASTT,https://fastpayments.worldbank.org/node/201,2026-12-16,"Tracker gives 2020 implementation; interpreted as pilot year, not public launch.",1
+ARE-first-1,ARE,first,IPI,CBUAE,https://centralbank.ae/media/2vjcet3u/financial-stability-report-for-the-year-2019_0.pdf,2026-12-16,Page 51 records IPI introduction in 2019 and continuous real-time consumer payments.,1
+ARE-modern-1,ARE,modern,Aani,CBUAE,https://centralbank.ae/en/news-and-publications/news-and-insights/press-release/al-etihad-payments-launches-aani-an-instant-payments-platform-for-digital-transactions-in-the-uae/,2026-12-16,Official Aani launch announcement.,1
+ARE-modern-2,ARE,modern,Aani,WAM,https://www.wam.ae/en/details/1395303210151,2026-12-16,"16 October 2023 launch, 24/7.",1
+ARE-modern-3,ARE,modern,Aani,Al Etihad Payments,https://aep.ae/en/services/aani/,2026-12-16,Operator describes instant payments and participating institutions.,1
+ARE-modern-4,ARE,modern,Aani,World Bank FASTT,https://fastpayments.worldbank.org/node/202,2026-12-16,Aani implementation 2023.,1
+B2-ARG-001,ARG,first,Immediate transfers,BCRA,https://www.bcra.gob.ar/publicaciones/informe-sobre-bancos-julio-de-2011/,2026-12-16,Banks began immediate credit transfers in late April 2011.,2
+B2-ARG-002,ARG,first,Immediate transfers,BCRA,https://www.bcra.gob.ar/transferencias-3-0/,2026-12-16,Immediate transfers in force since April 2011; describes current continuous service.,2
+B2-ARG-003,ARG,first,Immediate transfers,World Bank,https://fastpayments.worldbank.org/node/392,2026-12-16,Implementation year 2011.,2
+B2-ARG-004,ARG,first,Immediate transfers,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015.",2
+B2-ARG-005,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/noticias/comienza-a-operar-pagos-con-transferencia/,2026-12-16,Progressive rollout scheduled for completion 29 November 2021.,2
+B2-ARG-006,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/publicaciones/informe-sobre-bancos-enero-de-2022/,2026-12-16,Confirms QR interoperability in force since late November 2021.,2
+B2-ARG-007,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/transferencias-3-0/,2026-12-16,"Describes immediate, continuous transfers across accounts.",2
+B2-ARG-008,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/publicaciones/informe-de-inclusion-financiera-primer-semestre-2024/,2026-12-16,Mobile payment platform extended use in 2016; 2020 project unified arrangements.,2
+B2-MEX-009,MEX,first,SPEI continuous service,Banco de México,https://www.banxico.org.mx/publicaciones-y-prensa/informe-anual-sobre-las-infraestructuras-de-los-me/%7BE0085475-B1D7-DED0-60AF-05ED88153BDC%7D.pdf#page=22,2026-12-16,"Chronology distinguishes 2004 launch, November 2015 24-hour operation, 2017 mandate and later CoDi/Dimo.",2
+B2-MEX-010,MEX,first,SPEI continuous service,World Bank,https://fastpayments.worldbank.org/node/160,2026-12-16,SPEI FPS implementation year 2015; P2P supported.,2
+B2-MEX-011,MEX,first,SPEI continuous service,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015.",2
+B2-MEX-012,MEX,modern,CoDi,Banco de México,https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/comunicados-miscelaneos-comun.html,2026-12-16,Lists start of CoDi operation on 30 September 2019.,2
+B2-MEX-013,MEX,modern,CoDi,Banco de México,https://www.banxico.org.mx/servicios/spei_-informacion-banco-mex.html,2026-12-16,SPEI continuous real-time settlement infrastructure.,2
+B2-MEX-014,MEX,modern,CoDi,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015.",2
+B2-CHL-015,CHL,first,TEF / CCA,World Bank,https://fastpayments.worldbank.org/node/208,2026-12-16,TEF implementation year 2008.,2
+B2-CHL-016,CHL,first,TEF / CCA,Central Bank of Chile via BIS,https://www.bis.org/speeches/20240531-central-banks-agenda-payment-systems-recent-developments-and-challenges,2026-12-16,CCA clearing since 2008; describes immediate funds and 24/7 operation.,2
+B2-CHL-017,CHL,first,TEF / CCA,Chile legal library,https://www.bcn.cl/leychile/navegar?cve=&i=&idLey=&idNorma=1070937&idVersion=2007-08-08&tipoVersion=,2026-12-16,Regulatory deadline for immediate simultaneous transfers 1 January 2008; not actual launch evidence.,2
+B2-CHL-018,CHL,modern,TEF / CCA,Central Bank of Chile via BIS,https://www.bis.org/speeches/20240531-central-banks-agenda-payment-systems-recent-developments-and-challenges,2026-12-16,National CCA infrastructure and instant retail transfers since 2008.,2
+B2-CHL-019,CHL,modern,TEF / CCA,World Bank,https://fastpayments.worldbank.org/node/208,2026-12-16,TEF implementation 2008.,2
+B2-CHL-020,CHL,modern,TEF / CCA,Central Bank of Chile,https://www.bcentral.cl/contenido/-/detalle/implementacion-nuevo-estandar-mensajeria-financiera,2026-12-16,"2024–25 ISO 20022 migration concerns high-value system, not a qualifying retail reform.",2
+B2-COL-021,COL,first,Transfiya / Visionamos,Banco de la República,https://www.banrep.gov.co/sites/default/files/reglamentacion/archivos/anexo-pr-dsp-002.pdf#page=1,2026-12-16,Transfiya operated immediate payments from 2019.,2
+B2-COL-022,COL,first,Transfiya / Visionamos,Banco de la República,https://www.banrep.gov.co/es/blog/bre-b-breve-historia-sistema-interoperado-pagos-inmediatos,2026-12-16,Transfiya and Visionamos existed by early 2023.,2
+B2-COL-023,COL,first,Transfiya / Visionamos,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015.",2
+B2-COL-024,COL,modern,Bre-B,Banco de la República,https://www.banrep.gov.co/es/noticias/bre-b-continua-avanzando,2026-12-16,Controlled operation distinguished from public availability on 6 October.,2
+B2-COL-025,COL,modern,Bre-B,Banco de la República,https://www.banrep.gov.co/es/noticias/celebramos-6-meses-bre-b,2026-12-16,Retrospectively confirms 6 October 2025 launch.,2
+B2-COL-026,COL,modern,Bre-B,Banco de la República,https://www.banrep.gov.co/es/bre-b/preguntas-frecuentes,2026-12-16,Continuous interoperable payments and regulatory framework.,2
+B2-PER-027,PER,first,CCE 24/7 immediate transfers,BCRP,https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-185/moneda-185.pdf#page=20,2026-12-16,24/7 clearing service began 7 December 2020 with 17 institutions.,2
+B2-PER-028,PER,first,CCE 24/7 immediate transfers,BCRP,https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/2020/memoria-bcrp-2020.pdf#page=134,2026-12-16,Confirms December 2020 continuous service and near-real-time funds.,2
+B2-PER-029,PER,first,CCE 24/7 immediate transfers,World Bank,https://fastpayments.worldbank.org/node/468,2026-12-16,CCE immediate payment system profile.,2
+B2-PER-030,PER,modern,Yape–Plin interoperability phase 1,BCRP,https://www.bcrp.gob.pe/eng-docs/Publications/white-paper-interoperability.pdf#page=18,2026-12-16,Phase 1 complete 31 March; progressive mass deployment April 1–May 8.,2
+B2-PER-031,PER,modern,Yape–Plin interoperability phase 1,BCRP,https://www.bcrp.gob.pe/docs/sistema-de-pagos/reportes/2024/informe-sistema-de-pagos-y-fintech-2024-2.pdf#page=20,2026-12-16,Phase 1 March and phase 2 September 2023.,2
+B2-ECU-032,ECU,first,BANRED Pago Directo,BANRED,https://www.banred.fin.ec/la-empresa/historia,2026-12-16,Operator records online interbank Pago Directo implementation in 2009.,2
+B2-ECU-033,ECU,first,BANRED Pago Directo,BANRED,https://www.banred.fin.ec/servicios/pago-directo,2026-12-16,Describes interbank online switching.,2
+B2-ECU-034,ECU,first,BANRED Pago Directo,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015.",2
+B2-ECU-035,ECU,modern,,BCE,https://www.bce.fin.ec/sistema-de-pagos/sistema-central-de-pagos/sistema-de-pago-en-linea-spl/,2026-12-16,"Online payment system regulatory information, not proof of qualifying reform launch.",2
+B2-CHN-036,CHN,first,IBPS,CNCC,https://www.cncc.cn/en/cnaps/ibps/,2026-12-16,Initial launch and nationwide rollout dates; real-time processing and retail internet banking.,2
+B2-CHN-037,CHN,first,IBPS,World Bank,https://fastpayments.worldbank.org/node/274,2026-12-16,IBPS implementation year 2010.,2
+B2-CHN-038,CHN,first,IBPS,CNCC,https://www.cncc.cn/en/cnaps/,2026-12-16,BEPS nationwide rollout June 2006.,2
+B2-CHN-039,CHN,modern,IBPS nationwide rollout,CNCC,https://www.cncc.cn/en/cnaps/ibps/,2026-12-16,Nationwide rollout January 24 2011.,2
+B2-CHN-040,CHN,modern,IBPS nationwide rollout,World Bank,https://fastpayments.worldbank.org/node/274,2026-12-16,IBPS system profile.,2
+B2-KOR-041,KOR,first,Electronic Banking System,Bank of Korea,https://www.bok.or.kr/eng/main/contents.do?menuNo=400106,2026-12-16,EBS established in 2001.,2
+B2-KOR-042,KOR,first,Electronic Banking System,BIS,https://www.bis.org/publications/quest-speed-payments,2026-12-16,Defines fast and continuous retail service; identifies Korea EBS as first system satisfying both.,2
+B2-KOR-043,KOR,first,Electronic Banking System,Bank of Korea,https://file-cdn.bok.or.kr/eng/5bd73a5d7debbe6480357aa8260231bb/1/FILE_201803300852539341.pdf,2026-12-16,Indexed historical chapter identifies April 2001 start; URL may require refreshed token.,2
+B2-KOR-044,KOR,first,Electronic Banking System,BIS,https://www.bis.org/cpmi/paysys/korea.pdf#page=26,2026-12-16,Earlier ATM network provided immediate access to funds.,2
+B2-KOR-045,KOR,modern,Open Banking,FSC,https://www.fsc.go.kr/eng/pr010101/22275,2026-12-16,Full bank and fintech launch 18 December 2019.,2
+B2-KOR-046,KOR,modern,Open Banking,FSC,https://www.fsc.go.kr/eng/pr010101/22247,2026-12-16,October 30 pilot in banking sector.,2
+B2-KOR-047,KOR,modern,Open Banking,FSC,https://www.fsc.go.kr/eng/pr010101/22203,2026-12-16,Standardized money transfer APIs.,2
+B2-THA-048,THA,first,PromptPay,World Bank,https://fastpayments.worldbank.org/sites/default/files/2021-09/World_Bank_FPS_Thailand_PromptPay_Case_Study.pdf#page=11,2026-12-16,Government payments December 2016; interbank public service 27 January 2017.,2
+B2-THA-049,THA,first,PromptPay,BOT,https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=681,2026-12-16,Separately identifies ORFT interbank transfers.,2
+B2-THA-050,THA,first,PromptPay,World Bank,https://fastpayments.worldbank.org/node/483,2026-12-16,Tracker reports 2016 implementation.,2
+B2-THA-051,THA,modern,PromptPay,World Bank,https://fastpayments.worldbank.org/sites/default/files/2021-09/World_Bank_FPS_Thailand_PromptPay_Case_Study.pdf#page=11,2026-12-16,Continuous real-time national system; public credit transfers 27 January 2017.,2
+B2-THA-052,THA,modern,PromptPay,BOT,https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/promptpay.html,2026-12-16,Alias transfers and lower fees.,2
+B2-THA-053,THA,modern,PromptPay,Bangkok Bank,https://www.bangkokbank.com/en/about-us/news-and-media/2017/bee37781-accf-4e9a-8391-cc9d3216e4e5,2026-12-16,Official launch ceremony 27 January 2017.,2
+B2-VNM-054,VNM,first,NAPAS FastFund 247,NAPAS,https://napas.com.vn/napas-va-cac-ngan-hang-chinh-thuc-ra-mat-thuong-hieu-vietqr-va-dich-vu-chuyen-tien-nhanh-napas247-bang-ma-qr-182755.htm,2026-12-16,Existing FastFund transactions recorded 4–15 June 2021.,2
+B2-VNM-055,VNM,first,NAPAS FastFund 247,NAPAS,https://en.napas.com.vn/development-journey,2026-12-16,Corporate history records VietQR and FastFund in June 2021; 2016 is corporate renaming.,2
+B2-VNM-056,VNM,first,NAPAS FastFund 247,World Bank,https://fastpayments.worldbank.org/node/204,2026-12-16,Vietnam profile; no implementation year established in retrieved text.,2
+B2-VNM-057,VNM,modern,VietQR / NAPAS247,NAPAS,https://napas.com.vn/napas-va-cac-ngan-hang-chinh-thuc-ra-mat-thuong-hieu-vietqr-va-dich-vu-chuyen-tien-nhanh-napas247-bang-ma-qr-182755.htm,2026-12-16,Official launch on 15 June 2021 across 14 banks; new QR interface for existing fast transfer network.,2
+B2-VNM-058,VNM,modern,VietQR / NAPAS247,NAPAS,https://en.napas.com.vn/development-journey,2026-12-16,Confirms June 2021 milestone.,2
+B2-VNM-059,VNM,modern,VietQR / NAPAS247,Vietnam Development Bank,https://vdb.gov.vn/tin-tuc/13422/14-ngan-hang-ap-dung-chuyen-tien-nhanh-napas247-bang-ma-qr.aspx,2026-12-16,Corroborates participating banks and QR transfer service.,2
+B3-SAU-001,SAU,first,sarie,SAMA,https://www.rulebook.sama.gov.sa/en/instant-payments-launch-sarie,2026-12-16,Official public launch date 21 February 2021; distinguishes older Saudi Financial Transfers System.,3
+B3-SAU-002,SAU,first,sarie,SAMA,https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-649.aspx,2026-12-16,Retail low-value interbank transfers around the clock; mobile aliases and account validation; announcement dated 20 February.,3
+B3-SAU-003,SAU,first,sarie,World Bank,https://fastpayments.worldbank.org/node/205,2026-12-16,Sarie implementation year 2021.,3
+B3-SAU-004,SAU,first,sarie,BIS,https://www.bis.org/publications/payment-systems-saudi-arabia,2026-12-16,Historical payment system context; does not establish earlier qualifying retail FPS.,3
+B3-SAU-005,SAU,modern,sarie,SAMA,https://www.rulebook.sama.gov.sa/en/instant-payments-launch-sarie,2026-12-16,Official public launch date 21 February 2021; distinguishes older Saudi Financial Transfers System.,3
+B3-SAU-006,SAU,modern,sarie,SAMA,https://www.sama.gov.sa/en-us/mediacenter/news/pages/news-649.aspx,2026-12-16,Retail low-value interbank transfers around the clock; mobile aliases and account validation; announcement dated 20 February.,3
+B3-SAU-007,SAU,modern,sarie,World Bank,https://fastpayments.worldbank.org/node/205,2026-12-16,Sarie implementation year 2021.,3
+B3-QAT-001,QAT,first,QMP,QCB,https://www.qcb.gov.qa/PublicationFiles/2020_annual_year.pdf#page=110,2026-12-16,April 2020 launch; instant clearing and settlement 24/7.,3
+B3-QAT-002,QAT,first,QMP,QCB,https://www.qcb.gov.qa/en/pages/qatarmobilepayment.aspx,2026-12-16,National interoperable mobile switch connects licensed providers.,3
+B3-QAT-003,QAT,first,QMP,The Peninsula,https://thepeninsulaqatar.com/article/29/03/2020/QCB-launches-Mobile-Payment-System,2026-12-16,March 29 launch coverage; timing discrepancy.,3
+B3-QAT-004,QAT,modern,Fawran,Qatar News Agency,https://qna.org.qa/en/news/news-details?date=7%2F03%2F2024&id=0036-qcb-launches-%27fawran%27-instant-payment-service,2026-12-16,"QCB announced official launch March 7; 24/7, six initial banks.",3
+B3-QAT-005,QAT,modern,Fawran,QCB,https://www.qcb.gov.qa/en/Pages/Retail-payment-systems.aspx,2026-12-16,Fawran and QMP separately listed as retail systems.,3
+B3-BHR-001,BHR,first,Fawri+ / EFTS,CBB,https://www.cbb.gov.bh/wp-content/uploads/2019/03/FSR-Mar-2019-Public-final.pdf#page=98,2026-12-16,EFTS launched November 5 and links retail banks.,3
+B3-BHR-002,BHR,first,Fawri+ / EFTS,BBK,https://www.bbkonline.com/bbk-launches-electronic-fund-transfer-system-efts-service-through-internet-banking/,2026-12-16,Contemporaneous November 5 service launch; Fawri+ real time 24/7.,3
+B3-BHR-003,BHR,first,Fawri+ / EFTS,World Bank,https://fastpayments.worldbank.org/node/479,2026-12-16,Implementation 2015.,3
+B3-BHR-004,BHR,first,Fawri+ / EFTS,IMF,https://www.elibrary.imf.org/view/journals/002/2016/170/article-A001-en.xml,2026-12-16,Near-real-time interbank credit within 30 seconds.,3
+B3-BHR-005,BHR,modern,BenefitPay phase 2 / EFTS PSP access,BENEFIT,https://benefit.bh/MediaManager/Media/Reports/annual-report-2018.pdf#page=24,2026-12-16,2018 extension of Fawri+ to BenefitPay and PSP participation.,3
+B3-BHR-006,BHR,modern,BenefitPay phase 2 / EFTS PSP access,BENEFIT,https://benefit.bh/about-us/,2026-12-16,2015 EFTS and 2017 BenefitPay launch are distinct.,3
+B3-OMN-001,OMN,first,MpClear,CBO,https://cbo.gov.om/sites/assets/Documents/English/Publications/AnnualReports/AnnualReport2017eng.pdf#page=116,2026-12-16,"MpClear implemented 23 July 2017, real time 24/7, interoperable mobile banks and wallets; P2P.",3
+B3-OMN-002,OMN,first,MpClear,CBO,https://cbo.gov.om/Pages/PaymentSystemReforms.aspx?source=digitalidentityindex.com,2026-12-16,2017 interoperable mobile payments; earlier ATM switches and 2023 wholesale RTGS replacement.,3
+B3-OMN-003,OMN,first,MpClear,World Bank,https://fastpayments.worldbank.org/node/350,2026-12-16,Implementation 2017.,3
+B3-OMN-004,OMN,first,MpClear,CBO,https://cbo.gov.om/Pages/ElectronicFundsTransfer.aspx,2026-12-16,24/7 mobile payment applications.,3
+B3-OMN-005,OMN,modern,MpClear,CBO,https://cbo.gov.om/sites/assets/Documents/English/Publications/AnnualReports/AnnualReport2017eng.pdf#page=116,2026-12-16,"MpClear implemented 23 July 2017, real time 24/7, interoperable mobile banks and wallets; P2P.",3
+B3-OMN-006,OMN,modern,MpClear,CBO,https://cbo.gov.om/Pages/PaymentSystemReforms.aspx?source=digitalidentityindex.com,2026-12-16,2017 interoperable mobile payments; earlier ATM switches and 2023 wholesale RTGS replacement.,3
+B3-OMN-007,OMN,modern,MpClear,World Bank,https://fastpayments.worldbank.org/node/350,2026-12-16,Implementation 2017.,3
+B3-EGY-001,EGY,first,Meeza Digital / mobile wallet switch,EBC,https://egyptianbanks.com/our-legacy/,2026-12-16,Historical Tahweel wallet network milestone; exact operational date not established.,3
+B3-EGY-002,EGY,first,Meeza Digital / mobile wallet switch,CBE,https://www.cbe.org.eg/en/payment-systems-and-services/payment-services/mobile-wallet,2026-12-16,Current mobile wallets support instant payments and interoperability.,3
+B3-EGY-003,EGY,first,Meeza Digital / mobile wallet switch,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,"Lists Meeza Digital 2017, IPN 2022.",3
+B3-EGY-004,EGY,modern,IPN / InstaPay,CBE,https://www.cbe.org.eg/en/payment-systems-and-services/instant-payment-network,2026-12-16,National interbank network launched March 22 2022.,3
+B3-EGY-005,EGY,modern,IPN / InstaPay,CBE,https://www.cbe.org.eg/en/news-publications/news/2022/12/cbe-issues-new-decisions-to-support-egypt%E2%80%99s-less-cash-transformation-strategy,2026-12-16,December 2022 release instead reports April launch.,3
+B3-EGY-006,EGY,modern,IPN / InstaPay,World Bank,https://fastpayments.worldbank.org/node/302,2026-12-16,Implementation 2022.,3
+B3-EGY-007,EGY,modern,IPN / InstaPay,CBE,https://www.cbe.org.eg/-/media/project/cbe/listing/research/volumes/2022-2023/volume-63-no%2C-d-%2C-3-en.pdf#page=22,2026-12-16,March 2022 launch and 24/7 service.,3
+B3-JOR-001,JOR,first,JoMoPay,JoPACC,https://www.jopacc.com/sites/default/files/2023-11/covid-19_report_english_0.pdf#page=24,2026-12-16,Official launch April 1 2014; immediate small payments via wallets.,3
+B3-JOR-002,JOR,first,JoMoPay,JoPACC,https://www.jopacc.com/what-we-do/systems-platforms/what-jomopay,2026-12-16,2014 launch; current bank-wallet interoperability.,3
+B3-JOR-003,JOR,first,JoMoPay,CBJ,https://www.cbj.gov.jo/EN/Pages/Mobile_Payment_Service_JoMoPay,2026-12-16,National wallet and ATM interoperability initiatives.,3
+B3-JOR-004,JOR,modern,CliQ,JoPACC,https://www.jopacc.com/media-center/news/jopacc-launches-new-system-instant-payments-cliq,2026-12-16,"June 10 launch, retail and corporate instant transfers.",3
+B3-JOR-005,JOR,modern,CliQ,JoPACC,https://www.jopacc.com/what-we-do/systems-platforms/instant-payment-system-cliq/cliq-features,2026-12-16,24/7 transfers and later wallet linkage.,3
+B3-JOR-006,JOR,modern,CliQ,World Bank,https://fastpayments.worldbank.org/node/305,2026-12-16,CliQ implementation 2020.,3
+B3-JOR-007,JOR,modern,CliQ,JoPACC,https://www.jopacc.com/media-center/news/jopacc-goes-live-upgrade-jomopay-iso-20022-financial-messaging-standard,2026-12-16,Subsequent upgrade enabled transactions between CliQ and JoMoPay.,3
+B3-NGA-001,NGA,first,NIP,NIBSS,https://nibss-plc.com.ng/from-3-day-wait-to-per-second-transaction-how-bank-transfers-work/,2026-12-16,"2011 NIP launch, real-time digital clearing.",3
+B3-NGA-002,NGA,first,NIP,NIBSS,https://nibss-plc.com.ng/nibss-instant-payments-nip-the-game-changer/,2026-12-16,2011 account-based interbank service; instant beneficiary finality.,3
+B3-NGA-003,NGA,first,NIP,World Bank,https://fastpayments.worldbank.org/node/276,2026-12-16,NIP implementation 2011.,3
+B3-NGA-004,NGA,first,NIP,NIBSS,https://nibss-plc.com.ng/nibss-instant-payment/,2026-12-16,Current NIP service; launch-era operating hours not established.,3
+B3-NGA-005,NGA,modern,National Payment Stack (NPS),NIBSS,https://nibss-plc.com.ng/nibss-unveils-the-national-payment-stack-to-power-the-future-of-instant-payments-in-nigeria/,2026-12-16,June 23 2025 unveiling of successor infrastructure.,3
+B3-NGA-006,NGA,modern,National Payment Stack (NPS),NIBSS,https://nibss-plc.com.ng/nibss-new-payment-system-records-26-5m-transactions-worth-n1-4trn/,2026-12-16,August 2026 rollout report; full migration still pending.,3
+B3-KEN-001,KEN,first,PesaLink,CBK,https://www.centralbank.go.ke/uploads/banking_sector_annual_reports/849246690_2017%20Annual%20Report.pdf#page=25,2026-12-16,PesaLink introduced 2017; KBA/IPSL managed.,3
+B3-KEN-002,KEN,first,PesaLink,World Bank,https://fastpayments.worldbank.org/node/275,2026-12-16,Implementation 2017.,3
+B3-KEN-003,KEN,first,PesaLink,IPSL,https://ipsl-website.dev.pesalink.co.ke/about-us,2026-12-16,Real-time 24/7 banking channels.,3
+B3-KEN-004,KEN,first,PesaLink,FinTech Futures,https://www.fintechfutures.com/bankingtech/kenya-bankers-association-unveils-real-time-interbank-switch,2026-12-16,February 2017 phased rollout of interbank P2P platform.,3
+B3-KEN-005,KEN,first,PesaLink,BIS,https://www.bis.org/publications/innovations-payments,2026-12-16,M-Pesa described as closed-loop; not sufficient for interoperability.,3
+B3-KEN-006,KEN,modern,Mobile money interoperability,CBK,https://www.centralbank.go.ke/uploads/press_releases/1648360391_Press%20Release%20-%20Mobile%20Money%20Interoperability.pdf#page=1,2026-12-16,Implementation of mobile financial service interoperability from April 10 2018.,3
+B3-KEN-007,KEN,modern,Mobile money interoperability,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,Kenya mobile money interoperability 2018; PesaLink 2017.,3
+B3-GHA-001,GHA,first,GIP,GhIPSS,https://ghipss.net/press-release-july-1-2025/,2026-12-16,"GIP launched 2015, MMI 2018; incorporation in 2007 is not GIP launch.",3
+B3-GHA-002,GHA,first,GIP,World Bank,https://fastpayments.worldbank.org/node/180,2026-12-16,GIP implementation 2015.,3
+B3-GHA-003,GHA,first,GIP,Ghana Business News,https://www.ghanabusinessnews.com/2015/08/20/ghipss-launches-two-payment-services/,2026-12-16,August 2015 launch report.,3
+B3-GHA-004,GHA,modern,Mobile Money Interoperability,AFI,https://afi-global.org/news/ghanas-first-mobile-money-interoperability-system-deepens-financial-inclusion-and-promotes-cashless-agenda/,2026-12-16,"May 10 launch, cross-wallet transfers.",3
+B3-GHA-005,GHA,modern,Mobile Money Interoperability,Ghana Chamber of Telecommunications,https://www.telecomschamber.org/industry-news/ghana-launches-mobile-money-interoperability-system/,2026-12-16,May 10 launch with central bank and operator.,3
+B3-GHA-006,GHA,modern,Mobile Money Interoperability,GhIPSS,https://ghipss.net/our-services/real-time-payments/mobile-money-interoperability/,2026-12-16,Operator lists MMI service.,3
+B3-GHA-007,GHA,modern,Mobile Money Interoperability,GhIPSS,https://ghipss.net/press-release-july-1-2025/,2026-12-16,Confirms MMI in 2018.,3
+B3-MAR-001,MAR,first,MarocPay / Switch Mobile,Switch Al Maghrib,https://www.swam.ma/a-propos/,2026-12-16,Mobile payment launch 2018; new interoperable switch infrastructure.,3
+B3-MAR-002,MAR,first,MarocPay / Switch Mobile,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,MarocPay 2018; Virement Instantané 2023.,3
+B3-MAR-003,MAR,modern,Virement Instantané,Le Matin,https://lematin.ma/express/2023/virements-interbancaires-instantanes-lances-1er-juin/390522.html,2026-12-16,Joint BAM/GSIMT launch announcement June 1.,3
+B3-MAR-004,MAR,modern,Virement Instantané,Morocco World News,https://www.moroccoworldnews.com/2023/05/33004/morocco-debuts-instant-interbank-transfers-starting-june-1st/,2026-12-16,"Reports interbank transfer under 20 seconds, 24/7, ISO 20022.",3
+B3-MAR-005,MAR,modern,Virement Instantané,AfricaNenda,https://www.africanenda.org/uploads/files/siips_2024_report_en.pdf#page=114,2026-12-16,Lists 2023 bank FPS separately from MarocPay.,3
+B4-POL-001,POL,first,Express Elixir,Bank Millennium,https://www.bankmillennium.pl/o-banku/centrum-prasowe/informacje-prasowe/-/news/ruszyly-przelewy-natychmiastowe?id=4729,2026-12-16,"14 June 2012 announcement: three banks started Express Elixir, seconds and continuous service.",4
+B4-POL-002,POL,first,Express Elixir,KIR,https://www.kir.pl/en/clearing,2026-12-16,"First Polish instant clearing system, 2012; continuous domestic bank transfers.",4
+B4-POL-003,POL,first,Express Elixir,World Bank,https://fastpayments.worldbank.org/node/398,2026-12-16,Implementation year 2012; credit transfers.,4
+B4-POL-004,POL,modern,BLIK P2P,World Bank,https://fastpayments.worldbank.org/sites/default/files/2025-07/FPS_Governance%20Note_Final.pdf#page=62,2026-12-16,Dates mobile-addressed P2P addition to 2015 (indexed excerpt).,4
+B4-POL-005,POL,modern,BLIK P2P,BLIK,https://www.blik.com/media/Raport%20BLIK%20-%2010%20lat%20BLIKN%C4%98%C5%81O%21.pdf#page=15,2026-12-16,Operator timeline page visually checked: P2P in 2016; brand launch 9 February 2015.,4
+B4-POL-006,POL,modern,BLIK P2P,mBank,https://pl.media.mbank.pl/36217-startuje-blik-polski-system-platnosci-mobilnych,2026-12-16,9 February 2015 release describes P2P as planned.,4
+B4-POL-007,POL,modern,BLIK P2P,mBank,https://pl.media.mbank.pl/35830-mbank-rozwija-blik-natychmiastowe-przelewy-na-numer-telefonu-dostepne,2026-12-16,4 April 2016 confirms four-bank P2P availability; not necessarily first launch.,4
+B4-ROU-001,ROU,first,Plati Instant,TRANSFOND,https://www.platiinstant.ro/en/the-service,2026-12-16,Public service at first two banks 22 April 2019; 24/7; technical testing completed in 2018.,4
+B4-ROU-002,ROU,first,Plati Instant,European Payments Council,https://www.europeanpaymentscouncil.eu/news-insights/insight/instant-payments-romania-engine-development-payments-sector,2026-12-16,Confirms 2019 domestic instant payment launch.,4
+B4-ROU-003,ROU,modern,RoPay,TRANSFOND,https://www.transfond.ro/en/about-us/history,2026-12-16,"RoPay launch 14 October 2024; QR, deep link, NFC and mobile alias.",4
+B4-ROU-004,ROU,modern,RoPay,RoPay,https://www.ropay.ro/lansare-ropay/,2026-12-16,Operational launch announcement on 14 October 2024.,4
+B4-ROU-005,ROU,modern,RoPay,TRANSFOND,https://www.platiinstant.ro/en/the-service,2026-12-16,Public service at first two banks 22 April 2019; 24/7; technical testing completed in 2018.,4
+B4-KAZ-001,KAZ,first,Sunqar,National Payment Corporation,https://npck.kz/en/sunqar-system/,2026-12-16,"7 February 2019 operation, three banks, phone aliases and P2P.",4
+B4-KAZ-002,KAZ,first,Sunqar,Government of Kazakhstan,https://primeminister.kz/en/news/17486,2026-12-16,7 September 2018 pilot.,4
+B4-KAZ-003,KAZ,modern,Upgraded IPS,National Bank of Kazakhstan,https://nationalbank.kz/en/news/novosti/13765,2026-12-16,20 June 2022 upgraded IPS launch; continuous interbank consumer service.,4
+B4-KAZ-004,KAZ,modern,Upgraded IPS,National Payment Corporation,https://npck.kz/en/results-of-the-instant-payment-system-for-three-months/,2026-12-16,Confirms launch and subsequent actual operation.,4
+B4-KAZ-005,KAZ,modern,Upgraded IPS,World Bank,https://fastpayments.worldbank.org/node/185,2026-12-16,Lists distinct Open API platform implementation in 2024.,4
+B4-GEO-001,GEO,first,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/natia-turnava-key-payment-system-projects-set-to-launch-in-2026,2026-12-16,National IPS planned for 2026.,4
+B4-GEO-002,GEO,first,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/the-national-bank-of-georgia-introduces-a-new-payment-system-for-automated-transfers-and-e,2026-12-16,May 2026 upgraded infrastructure described as foundation for future IPS.,4
+B4-GEO-003,GEO,first,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/payment-ecosystem,2026-12-16,Historical payment ecosystem overview; alternative retail systems require screening.,4
+B4-GEO-004,GEO,modern,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/natia-turnava-key-payment-system-projects-set-to-launch-in-2026,2026-12-16,National IPS planned for 2026.,4
+B4-GEO-005,GEO,modern,National IPS,National Bank of Georgia,https://nbg.gov.ge/en/media/news/the-national-bank-of-georgia-introduces-a-new-payment-system-for-automated-transfers-and-e,2026-12-16,May 2026 upgraded infrastructure described as foundation for future IPS.,4
+B4-ARM-001,ARM,first,ArcaPay,Central Bank of Armenia,https://www.cba.am/file_manager/Financial%20Stability%20Report%202024%20ENG.pdf#page=73,2026-12-16,Visually checked printed page 71: license June 2023; real-time P2P began November 2024; four banks by March 2025.,4
+B4-ARM-002,ARM,first,ArcaPay,World Bank,https://fastpayments.worldbank.org/node/531,2026-12-16,Arca Pay implementation 2024 (indexed record).,4
+B4-ARM-003,ARM,first,ArcaPay,Central Bank of Armenia,https://www.cba.am/en/payment-system-operators-and-participants,2026-12-16,Distinguishes ArCa card system founded 2001 and earlier RTGS from ArcaPay.,4
+B4-ARM-004,ARM,modern,ArcaPay,Central Bank of Armenia,https://www.cba.am/file_manager/Financial%20Stability%20Report%202024%20ENG.pdf#page=73,2026-12-16,Visually checked printed page 71: license June 2023; real-time P2P began November 2024; four banks by March 2025.,4
+B4-ARM-005,ARM,modern,ArcaPay,World Bank,https://fastpayments.worldbank.org/node/531,2026-12-16,Arca Pay implementation 2024 (indexed record).,4
+B4-UZB-001,UZB,first,Anor (pilot),Central Bank of Uzbekistan,https://cbu.uz/ru/press_center/news/121735/,2026-12-16,February 2020 Anor pilot; continuous real-time transfers for legal entities and individual entrepreneurs.,4
+B4-UZB-002,UZB,first,Anor (pilot),UzDaily,https://www.uzdaily.uz/en/anor-instant-payment-system-launched/,2026-12-16,"Reports pilot started 18 February 2020, business users, phased bank onboarding.",4
+B4-UZB-003,UZB,first,Anor (pilot),World Bank,https://fastpayments.worldbank.org/node/203,2026-12-16,Indexed country record has no populated system details.,4
+B4-UZB-004,UZB,first,Anor (pilot),Central Bank of Uzbekistan,https://cbu.uz/en/statistics/paysistem/2135511/,2026-12-16,December 2024 IPS transaction statistics; not proof of household retail access.,4
+B4-UZB-005,UZB,modern,Anor / subsequent expansion,Central Bank of Uzbekistan,https://cbu.uz/ru/press_center/news/121735/,2026-12-16,February 2020 Anor pilot; continuous real-time transfers for legal entities and individual entrepreneurs.,4
+B4-UZB-006,UZB,modern,Anor / subsequent expansion,UzDaily,https://www.uzdaily.uz/en/anor-instant-payment-system-launched/,2026-12-16,"Reports pilot started 18 February 2020, business users, phased bank onboarding.",4
+B4-UZB-007,UZB,modern,Anor / subsequent expansion,Central Bank of Uzbekistan,https://cbu.uz/en/statistics/paysistem/2135511/,2026-12-16,December 2024 IPS transaction statistics; not proof of household retail access.,4
+B4-MNG-001,MNG,first,Low-value payment system,Bank of Mongolia,https://www.mongolbank.mn/mn/p/1301,2026-12-16,Historical timeline: low-value system moved to real-time 24/7 in 2014; ACH+ introduced 2019.,4
+B4-MNG-002,MNG,first,Low-value payment system,Bank of Mongolia,https://www.mongolbank.mn/en/p/1301,2026-12-16,ACH+ supports continuous low-value real-time payments and separate batch processing.,4
+B4-MNG-003,MNG,modern,ACH+,Bank of Mongolia,https://www.mongolbank.mn/mn/p/1301,2026-12-16,Historical timeline: low-value system moved to real-time 24/7 in 2014; ACH+ introduced 2019.,4
+B4-MNG-004,MNG,modern,ACH+,Bank of Mongolia,https://www.mongolbank.mn/en/p/1301,2026-12-16,ACH+ supports continuous low-value real-time payments and separate batch processing.,4
+B4-MNG-005,MNG,modern,ACH+,World Bank,https://fastpayments.worldbank.org/node/307,2026-12-16,"ACH implementation 2019, indexed country record.",4
+B4-LKA-001,LKA,first,CEFTS,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/sites/default/files/Payments_Bulletin_3Q2025_e.pdf#page=39,2026-12-16,Chronology dates CEFTS launch August 2015 and describes earlier ATM switch.,4
+B4-LKA-002,LKA,first,CEFTS,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/en/financial-system/financial-infrastructure/payments-and-settlements-systems,2026-12-16,"CEFTS real-time transfers within seconds, continuous service.",4
+B4-LKA-003,LKA,first,CEFTS,LankaPay,https://www.lankapay.net/en/about-us,2026-12-16,"Operator history distinguishes same-day SLIPS, ATM switch and CEFTS.",4
+B4-LKA-004,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/sites/default/files/Payments_Bulletin_3Q2025_e.pdf#page=40,2026-12-16,Visually checked chronology printed p40: July 2017 launch.,4
+B4-LKA-005,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/en/node/1852,2026-12-16,2017 statement lists JustPay under 2016 with prospective functionality.,4
+B4-LKA-006,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/sites/default/files/Payments_Bulletin_2Q2023_e.pdf#page=26,2026-12-16,"Indexed bulletin describes 2017 implementation, real-time third-party app payments via CEFTS.",4
+B4-LKA-007,LKA,modern,JustPay,Central Bank of Sri Lanka,https://www.cbsl.gov.lk/en/financial-system/financial-infrastructure/payments-and-settlements-systems,2026-12-16,"CEFTS real-time transfers within seconds, continuous service.",4
+B4-MDV-001,MDV,first,Favara,Maldives Monetary Authority,https://www.mma.gov.mv/documents/iulaan/PR-2023-5181-english.pdf,2026-12-16,"Visually checked launch release: 26 August 2023, three banks, continuous instant transfers, aliases and requests.",4
+B4-MDV-002,MDV,first,Favara,World Bank,https://fastpayments.worldbank.org/node/363,2026-12-16,MIPS implementation 2023 (indexed record).,4
+B4-MDV-003,MDV,first,Favara,Maldives Islamic Bank,https://www.mib.com.mv/favara,2026-12-16,Confirms instant transfers between participating domestic banks.,4
+B4-MDV-004,MDV,modern,Favara,Maldives Monetary Authority,https://www.mma.gov.mv/documents/iulaan/PR-2023-5181-english.pdf,2026-12-16,"Visually checked launch release: 26 August 2023, three banks, continuous instant transfers, aliases and requests.",4
+B4-MDV-005,MDV,modern,Favara,World Bank,https://fastpayments.worldbank.org/node/363,2026-12-16,MIPS implementation 2023 (indexed record).,4
+B4-MDV-006,MDV,modern,Favara,Maldives Islamic Bank,https://www.mib.com.mv/favara,2026-12-16,Confirms instant transfers between participating domestic banks.,4
+B4-IRQ-001,IRQ,first,IRPSI,Central Bank of Iraq,https://cbi.iq/news/view/2854,2026-12-16,"IRPSI operational September 2015, national card switch and mobile interoperability; RTGS separately upgraded June 2024.",4
+B4-IRQ-002,IRQ,first,IRPSI,Central Bank of Iraq,https://cbi.iq/news/view/2873,2026-12-16,April 2025 lists bank participation across payment systems.,4
+B4-IRQ-003,IRQ,first,IRPSI,UNDP,https://www.undp.org/arab-states/press-releases/turning-point-iraqs-leap-digital-economy,2026-12-16,"2024 digital payment regulation, not operational FPS evidence.",4
+B4-IRQ-004,IRQ,modern,Retail payment modernization,Central Bank of Iraq,https://cbi.iq/news/view/2854,2026-12-16,"IRPSI operational September 2015, national card switch and mobile interoperability; RTGS separately upgraded June 2024.",4
+B4-IRQ-005,IRQ,modern,Retail payment modernization,Central Bank of Iraq,https://cbi.iq/news/view/2873,2026-12-16,April 2025 lists bank participation across payment systems.,4
+B4-IRQ-006,IRQ,modern,Retail payment modernization,UNDP,https://www.undp.org/arab-states/press-releases/turning-point-iraqs-leap-digital-economy,2026-12-16,"2024 digital payment regulation, not operational FPS evidence.",4
+B5-URY-001,URY,first,Interbank instant transfers,BCU,https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=229&title=El-vicepresidente-del-BCU-destac%C3%B3-la-importancia-de-alcanzar-la-interoperabilidad-para-que-la-ciudadan%C3%ADa-acceda-al-sistema-de-pagos-r%C3%A1pidos,2026-12-16,Confirms continuous instant transfers operational from 6 June 2023.,5
+B5-URY-002,URY,first,Interbank instant transfers,BCU,https://www.bcu.gub.uy/Comunicaciones/Paginas/Transferencias_interbancarias_instantaneas_BCU_Mayo_2021.aspx?c=Especial-CV19,2026-12-16,Four institutions began in 2021; continuous availability was still under development.,5
+B5-URY-003,URY,first,Interbank instant transfers,BCU,https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=362,2026-12-16,Retrospective confirms real-time continuous interbank transfers for low values.,5
+B5-URY-004,URY,modern,Toke,World Bank,https://fastpayments.worldbank.org/node/471,2026-12-16,"Tracker lists Toke, QR channel, implementation 2024; distinct from 2023 transfer service.",5
+B5-URY-005,URY,modern,Toke,BCU,https://www.bcu.gub.uy/Comunicaciones/Paginas/Detalle-Noticia.aspx?noticia=362,2026-12-16,Presented Toke on 12 September 2024 for merchant QR payments. Presentation is not necessarily first operation.,5
+B5-URY-006,URY,modern,Toke,BIS,https://www.bis.org/publ/bppdf/bispap152.pdf,2026-12-16,BIS Papers 152 reports users could transact through Toke from September 2024.,5
+B5-URY-007,URY,modern,Toke,Medios Públicos,https://mediospublicos.uy/quedo-operativo-toke-el-sistema-de-pagos-mediante-qr-al-que-adhirieron-6-bancos/,2026-12-16,11 September report quotes developer and reports six banks and three e-money operators; broader interoperability planned.,5
+B5-PRY-001,PRY,first,SPI,BCP,https://www.bcp.gov.py/web/institucional/w/avanza-implementaci%C3%B3n-del-spi,2026-12-16,4 July 2022 second stage scheduled to extend service to 24/7.,5
+B5-PRY-002,PRY,first,SPI,BCP,https://www.bcp.gov.py/en/web/institucional/w/nuevo-m%C3%B3dulo-de-sistema-de-pagos-instant%C3%A1neos-spi-inici%C3%B3-sus-operaciones-en-esquema-piloto-este-lunes,2026-12-16,23 May 2022 restricted-hours pilot; public continuous service to follow.,5
+B5-PRY-003,PRY,first,SPI,BCP,https://www.bcp.gov.py/web/institucional/w/el-bcp-recibe-premio-internacional-por-innovacion-de-pagos-digitales-en-paraguay,2026-12-16,Retrospective describes 2022 introduction and continuous real-time consumer service.,5
+B5-PRY-004,PRY,first,SPI,World Bank,https://fastpayments.worldbank.org/node/322,2026-12-16,Implementation year 2022.,5
+B5-PRY-005,PRY,first,SPI,Itaú Paraguay,https://www.itau.com.py/Content/archivos/Dinamicos/Varios-8585445502499014004.pdf,2026-12-16,Customer FAQ states online interbank transfers available continuously from Monday 4 July; supports public-service transition. Indexed excerpt.,5
+B5-PRY-006,PRY,modern,SPI subparticipant expansion,BCP,https://www.bcp.gov.py/es/web/institucional/w/nuevas-funcionalidades-del-spi-ya-est%C3%A1n-a-disposici%C3%B3n-del-p%C3%BAblico,2026-12-16,11 September 2023 public release of three functions.,5
+B5-PRY-007,PRY,modern,SPI subparticipant expansion,BCP,https://www.bcp.gov.py/es/web/institucional/w/implementaci%C3%B3n-de-nuevas-funcionalidades-del-spi,2026-12-16,"New functions include returns, return requests and subparticipant access.",5
+B5-CRI-001,CRI,first,TFT / PIN,BCCR,https://www.bccr.fi.cr/cr/en/payments-system/sinpe-services/services-for-individuals/immediate-payments.html,2026-12-16,"March 2000 launch; current description confirms seconds and continuous service, not necessarily launch-era hours.",5
+B5-CRI-002,CRI,first,TFT / PIN,BIS,https://www.bis.org/publ/bppdf/bispap152.pdf,2026-12-16,"Printed p.48 identifies TFT/PIN from 2000 as instant higher-value retail transfers, preceding SINPE Móvil. Visually inspected.",5
+B5-CRI-003,CRI,modern,SINPE Móvil,BCCR,https://www.bccr.fi.cr/cr/en/payments-system/sinpe-services/services-for-individuals/sinpe-movil.html,2026-12-16,Retail mobile aliases and immediate account credit.,5
+B5-CRI-004,CRI,modern,SINPE Móvil,BIS,https://www.bis.org/publ/bppdf/bispap152.pdf,2026-12-16,"May 2015 introduction; continuous access and interoperable national system described; printed pp.46,48 visually inspected.",5
+B5-CRI-005,CRI,modern,SINPE Móvil,World Bank,https://fastpayments.worldbank.org/node/176,2026-12-16,Implementation year 2015.,5
+B5-CRI-006,CRI,modern,SINPE Móvil,BCCR,https://www.bccr.fi.cr/cr/en/payments-system/statistics-and-surveys/sinpe-service-statistics.html,2026-12-16,Statistics portal includes service series; May 2015 start indicated in indexed listing.,5
+B5-SEN-001,SEN,first,PI-SPI,BCEAO,https://www.bceao.int/index.php/fr/content/lancement-officiel-de-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-spi,2026-12-16,Official launch 30 September 2025 in Dakar.,5
+B5-SEN-002,SEN,modern,PI-SPI,BCEAO,https://pispi.bceao.int/Actuali%C3%A9s/lancement-officiel-de-la-plateforme-interoperable-du-systeme-de-paiement-instantane-pi-0,2026-12-16,Continuous interoperable platform across eight WAEMU countries.,5
+B5-SEN-003,SEN,modern,PI-SPI,BCEAO,https://www.bceao.int/fr/communique-presse/liste-des-participants-autorises-ouvrir-les-services-de-pi-spi-au-public-30-sept-2025,2026-12-16,Linked official list visually inspected: 13 Senegal participants authorized to open public services on launch date.,5
+B5-SEN-004,SEN,first,PI-SPI,BCEAO,https://downloads.bceao.int/index.php/fr/content/dates-cles,2026-12-16,"Pilot began 22 July 2024, public launch 30 September 2025.",5
+B5-SEN-005,SEN,modern,PI-SPI,World Bank,https://fastpayments.worldbank.org/node/595,2026-12-16,Identifies standalone regional platform and multiple retail channels.,5
+B5-SEN-006,SEN,first,Earlier arrangements,IMF,https://www.elibrary.imf.org/view/journals/087/2025/004/article-A001-en.xml,2026-12-16,Describes PI-SPI as pilot and planned interoperability across bank and nonbank accounts. Does not rule out all earlier arrangements.,5
+B5-SEN-007,SEN,first,Earlier arrangements,BCEAO,https://www.bceao.int/en/content/payment-systems-management,2026-12-16,Identifies earlier regional clearing and wholesale settlement systems; not proof of qualifying retail FPS.,5
+B5-ZMB-001,ZMB,first,NFS mobile module,Bank of Zambia,https://www.boz.zm/sites/default/files/migrated/annual-reports/2020/BankofZambia2020AnualReport.pdf,2026-12-16,2020 annual report states mobile payments module implemented April 2020; 13 providers live by year-end. Extracted text; screenshot failed.,5
+B5-ZMB-002,ZMB,first,NFS,ZECHL,https://www.zechl.co.zm/services/,2026-12-16,"ATM switching September 2018, POS/e-money upgrade 2019, mobile switching described as Q1 2020.",5
+B5-ZMB-003,ZMB,first,NFS,World Bank,https://fastpayments.worldbank.org/node/314,2026-12-16,Tracker lists 2019 NFS implementation; not necessarily mobile transfer launch.,5
+B5-ZMB-004,ZMB,modern,NFS mobile module,AfricaNenda,https://www.africanenda.org/uploads/files/SIIPS_2023_MainReport_ENG.pdf,2026-12-16,"Case study describes continuous interoperable real-time transfers, instant receipt in bank or wallet; 2023 characteristics not proof of launch-era hours. Screenshot failed.",5
+B5-ZMB-005,ZMB,modern,NFS,ZECHL,https://www.zechl.co.zm/fqas/,2026-12-16,"ATM launch 23 September 2018, POS launch 30 September 2019.",5
+B5-ZMB-006,ZMB,modern,NFS mobile module,RegAlert (BoZ circular reproduction),https://regalert.today/document/go-live-dates-for-phase-ii-of-the-national-financial-switch-988a8668-bca4-474b-b0ad-172b7cf2ebd6,2026-12-16,"Reproduced circular describes staggered bank onboarding in late 2020; supplementary evidence, original not retrieved.",5

@@ -1,0 +1,7 @@
+master_lagged_variable,claude_prior_year_variable,paired,median_absolute_difference,max_absolute_difference,interpretation
+gdp_growth,gdp_growth,900,0.0,0.0,"Definitions, vintages and units may differ; do not automatically substitute"
+gdp_pc,gdppc_const,900,0.0,0.0,"Definitions, vintages and units may differ; do not automatically substitute"
+inflation,inflation_wdi,878,0.0,0.0,"Definitions, vintages and units may differ; do not automatically substitute"
+current_account,ca_gdp_wdi,875,0.0,0.0,"Definitions, vintages and units may differ; do not automatically substitute"
+public_debt,gg_debt_gdp,892,0.02424899999999397,0.04996199999999362,"Definitions, vintages and units may differ; do not automatically substitute"
+fiscal_balance,gg_balance_gdp,893,0.025930999999999926,0.04997099999999932,"Definitions, vintages and units may differ; do not automatically substitute"

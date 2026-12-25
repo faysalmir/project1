@@ -1,0 +1,19 @@
+check_id,iso3,frequency,series_a,series_b,n_overlap,pearson_r,median_abs_diff_bps,mean_abs_diff_bps,max_abs_diff_bps,exact_within_0_5_bps,note
+YNK_EQ_COL,COL,daily,CDS5Y::CDS-5Y::Colombia,CDS5Y::BondYields::CDS 5Y YNK,2246,1.0,0.0,0.0,0.0,2246,Exact identity confirms YNK = Colombia
+DAILY_TUR_MV_VS_JG,TUR,daily,vkpwndz8wr::TUR,CDS5Y::CDS-5Y::Turkey,2233,0.993195,2.663,4.7278,169.484,285,vkpwndz8wr integer-rounded; CDS5Y decimal
+DAILY_BRA_MV_VS_JG,BRA,daily,vkpwndz8wr::BRA,CDS5Y::CDS-5Y::Brazil,2249,0.995531,2.807,4.9908,165.371,246,vkpwndz8wr integer-rounded; CDS5Y decimal
+DAILY_CHN_MV_VS_JG,CHN,daily,vkpwndz8wr::CHN,CDS5Y::CDS-5Y::China,1968,0.995821,0.6715,1.5017,47.414,798,vkpwndz8wr integer-rounded; CDS5Y decimal
+DAILY_ZAF_MV_VS_JG,ZAF,daily,vkpwndz8wr::ZAF,CDS5Y::CDS-5Y::SouthAfrica,2134,0.994175,2.5635,4.5739,109.721,285,vkpwndz8wr integer-rounded; CDS5Y decimal
+TUR_Z19_VS_JG_LAST,TUR,monthly,zenodo_19952672::Data_Turk.dta,CDS5Y::TUR month_end,101,0.998708,1.851,2.576,12.296,15,Tests month-end vs monthly-mean
+TUR_Z19_VS_JG_MEAN,TUR,monthly,zenodo_19952672::Data_Turk.dta,CDS5Y::TUR monthly_mean,101,0.968878,9.2252,11.523,54.8116,3,Tests month-end vs monthly-mean
+TUR_Z19_VS_MV_LAST,TUR,monthly,zenodo_19952672::Data_Turk.dta,vkpwndz8wr::TUR month_end,120,0.993081,3.245,5.1618,53.02,12,Tests month-end vs monthly-mean
+TUR_Z19_VS_MV_MEAN,TUR,monthly,zenodo_19952672::Data_Turk.dta,vkpwndz8wr::TUR monthly_mean,120,0.953974,9.3282,13.5853,137.6287,3,Tests month-end vs monthly-mean
+TUR_Z19_VS_AA_LAST,TUR,monthly,zenodo_19952672::Data_Turk.dta,AliAltintas64::TUR month_end_fri,191,0.995968,2.66,6.4704,89.705,48,Tests month-end vs monthly-mean
+TUR_Z19_VS_AA_MEAN,TUR,monthly,zenodo_19952672::Data_Turk.dta,AliAltintas64::TUR monthly_mean_fri,191,0.984093,10.754,16.7242,124.992,6,Tests month-end vs monthly-mean
+MEX_DTA_VS_JGY_FIRST_LAG0,MEX,monthly,5j2xtjv7mt::cds_mex_cleaned.dta::sovereign,CDS5Y::BondYields::MEX first_of_month (t),117,0.999815,0.6478,0.9095,5.426,51,Tests first-of-month vs lagged month-end vs mean
+MEX_DTA_VS_JGY_LAST_LAG1,MEX,monthly,5j2xtjv7mt::cds_mex_cleaned.dta::sovereign,CDS5Y::BondYields::MEX month_end (t-1),116,0.994808,1.9285,3.8146,36.015,20,Tests first-of-month vs lagged month-end vs mean
+MEX_DTA_VS_JGY_LAST_LAG0,MEX,monthly,5j2xtjv7mt::cds_mex_cleaned.dta::sovereign,CDS5Y::BondYields::MEX month_end (t),117,0.888084,12.099,18.9068,166.934,3,Tests first-of-month vs lagged month-end vs mean
+MEX_DTA_VS_JGY_MEAN_LAG0,MEX,monthly,5j2xtjv7mt::cds_mex_cleaned.dta::sovereign,CDS5Y::BondYields::MEX monthly_mean (t),117,0.926688,8.0471,13.4454,192.0048,11,Tests first-of-month vs lagged month-end vs mean
+TUR_ANN_Z24_VS_AA,TUR,annual,zenodo_24377131::annual_mean,AliAltintas64::annual_mean_of_weekly,15,0.999964,0.7243,0.8961,3.0923,5,Both from Investing.com (2010-2024)
+TUR_ANN_Z24_VS_Z19,TUR,annual,zenodo_24377131::annual_mean,zenodo_19952672::annual_mean_of_monthend,16,0.99844,4.6085,6.099,17.4486,0,2009-2024
+TUR_ANN_Z24_VS_MV,TUR,annual,zenodo_24377131::annual_mean,vkpwndz8wr::annual_mean_of_daily,11,0.999607,1.3438,1.986,5.092,2,2008-2018

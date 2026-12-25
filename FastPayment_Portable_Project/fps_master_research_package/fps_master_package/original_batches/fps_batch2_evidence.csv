@@ -1,0 +1,60 @@
+﻿evidence_id,iso3,event_role,system,publisher,source_url,access_date,evidence_summary
+B2-ARG-001,ARG,first,Immediate transfers,BCRA,https://www.bcra.gob.ar/publicaciones/informe-sobre-bancos-julio-de-2011/,2026-12-16,Banks began immediate credit transfers in late April 2011.
+B2-ARG-002,ARG,first,Immediate transfers,BCRA,https://www.bcra.gob.ar/transferencias-3-0/,2026-12-16,Immediate transfers in force since April 2011; describes current continuous service.
+B2-ARG-003,ARG,first,Immediate transfers,World Bank,https://fastpayments.worldbank.org/node/392,2026-12-16,Implementation year 2011.
+B2-ARG-004,ARG,first,Immediate transfers,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015."
+B2-ARG-005,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/noticias/comienza-a-operar-pagos-con-transferencia/,2026-12-16,Progressive rollout scheduled for completion 29 November 2021.
+B2-ARG-006,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/publicaciones/informe-sobre-bancos-enero-de-2022/,2026-12-16,Confirms QR interoperability in force since late November 2021.
+B2-ARG-007,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/transferencias-3-0/,2026-12-16,"Describes immediate, continuous transfers across accounts."
+B2-ARG-008,ARG,modern,Transferencias 3.0,BCRA,https://www.bcra.gob.ar/publicaciones/informe-de-inclusion-financiera-primer-semestre-2024/,2026-12-16,Mobile payment platform extended use in 2016; 2020 project unified arrangements.
+B2-MEX-009,MEX,first,SPEI continuous service,Banco de México,https://www.banxico.org.mx/publicaciones-y-prensa/informe-anual-sobre-las-infraestructuras-de-los-me/%7BE0085475-B1D7-DED0-60AF-05ED88153BDC%7D.pdf#page=22,2026-12-16,"Chronology distinguishes 2004 launch, November 2015 24-hour operation, 2017 mandate and later CoDi/Dimo."
+B2-MEX-010,MEX,first,SPEI continuous service,World Bank,https://fastpayments.worldbank.org/node/160,2026-12-16,SPEI FPS implementation year 2015; P2P supported.
+B2-MEX-011,MEX,first,SPEI continuous service,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015."
+B2-MEX-012,MEX,modern,CoDi,Banco de México,https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/comunicados-miscelaneos-comun.html,2026-12-16,Lists start of CoDi operation on 30 September 2019.
+B2-MEX-013,MEX,modern,CoDi,Banco de México,https://www.banxico.org.mx/servicios/spei_-informacion-banco-mex.html,2026-12-16,SPEI continuous real-time settlement infrastructure.
+B2-MEX-014,MEX,modern,CoDi,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015."
+B2-CHL-015,CHL,first,TEF / CCA,World Bank,https://fastpayments.worldbank.org/node/208,2026-12-16,TEF implementation year 2008.
+B2-CHL-016,CHL,first,TEF / CCA,Central Bank of Chile via BIS,https://www.bis.org/speeches/20240531-central-banks-agenda-payment-systems-recent-developments-and-challenges,2026-12-16,CCA clearing since 2008; describes immediate funds and 24/7 operation.
+B2-CHL-017,CHL,first,TEF / CCA,Chile legal library,https://www.bcn.cl/leychile/navegar?cve=&i=&idLey=&idNorma=1070937&idVersion=2007-08-08&tipoVersion=,2026-12-16,Regulatory deadline for immediate simultaneous transfers 1 January 2008; not actual launch evidence.
+B2-CHL-018,CHL,modern,TEF / CCA,Central Bank of Chile via BIS,https://www.bis.org/speeches/20240531-central-banks-agenda-payment-systems-recent-developments-and-challenges,2026-12-16,National CCA infrastructure and instant retail transfers since 2008.
+B2-CHL-019,CHL,modern,TEF / CCA,World Bank,https://fastpayments.worldbank.org/node/208,2026-12-16,TEF implementation 2008.
+B2-CHL-020,CHL,modern,TEF / CCA,Central Bank of Chile,https://www.bcentral.cl/contenido/-/detalle/implementacion-nuevo-estandar-mensajeria-financiera,2026-12-16,"2024–25 ISO 20022 migration concerns high-value system, not a qualifying retail reform."
+B2-COL-021,COL,first,Transfiya / Visionamos,Banco de la República,https://www.banrep.gov.co/sites/default/files/reglamentacion/archivos/anexo-pr-dsp-002.pdf#page=1,2026-12-16,Transfiya operated immediate payments from 2019.
+B2-COL-022,COL,first,Transfiya / Visionamos,Banco de la República,https://www.banrep.gov.co/es/blog/bre-b-breve-historia-sistema-interoperado-pagos-inmediatos,2026-12-16,Transfiya and Visionamos existed by early 2023.
+B2-COL-023,COL,first,Transfiya / Visionamos,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015."
+B2-COL-024,COL,modern,Bre-B,Banco de la República,https://www.banrep.gov.co/es/noticias/bre-b-continua-avanzando,2026-12-16,Controlled operation distinguished from public availability on 6 October.
+B2-COL-025,COL,modern,Bre-B,Banco de la República,https://www.banrep.gov.co/es/noticias/celebramos-6-meses-bre-b,2026-12-16,Retrospectively confirms 6 October 2025 launch.
+B2-COL-026,COL,modern,Bre-B,Banco de la República,https://www.banrep.gov.co/es/bre-b/preguntas-frecuentes,2026-12-16,Continuous interoperable payments and regulatory framework.
+B2-PER-027,PER,first,CCE 24/7 immediate transfers,BCRP,https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-185/moneda-185.pdf#page=20,2026-12-16,24/7 clearing service began 7 December 2020 with 17 institutions.
+B2-PER-028,PER,first,CCE 24/7 immediate transfers,BCRP,https://www.bcrp.gob.pe/docs/Publicaciones/Memoria/2020/memoria-bcrp-2020.pdf#page=134,2026-12-16,Confirms December 2020 continuous service and near-real-time funds.
+B2-PER-029,PER,first,CCE 24/7 immediate transfers,World Bank,https://fastpayments.worldbank.org/node/468,2026-12-16,CCE immediate payment system profile.
+B2-PER-030,PER,modern,Yape–Plin interoperability phase 1,BCRP,https://www.bcrp.gob.pe/eng-docs/Publications/white-paper-interoperability.pdf#page=18,2026-12-16,Phase 1 complete 31 March; progressive mass deployment April 1–May 8.
+B2-PER-031,PER,modern,Yape–Plin interoperability phase 1,BCRP,https://www.bcrp.gob.pe/docs/sistema-de-pagos/reportes/2024/informe-sistema-de-pagos-y-fintech-2024-2.pdf#page=20,2026-12-16,Phase 1 March and phase 2 September 2023.
+B2-ECU-032,ECU,first,BANRED Pago Directo,BANRED,https://www.banred.fin.ec/la-empresa/historia,2026-12-16,Operator records online interbank Pago Directo implementation in 2009.
+B2-ECU-033,ECU,first,BANRED Pago Directo,BANRED,https://www.banred.fin.ec/servicios/pago-directo,2026-12-16,Describes interbank online switching.
+B2-ECU-034,ECU,first,BANRED Pago Directo,IMF,https://www.elibrary.imf.org/view/journals/001/2024/119/article-A001-en.xml,2026-12-16,"Comparative Latin American chronology; reports Chile 2008, Argentina 2011, Ecuador 2012, Mexico 2015."
+B2-ECU-035,ECU,modern,,BCE,https://www.bce.fin.ec/sistema-de-pagos/sistema-central-de-pagos/sistema-de-pago-en-linea-spl/,2026-12-16,"Online payment system regulatory information, not proof of qualifying reform launch."
+B2-CHN-036,CHN,first,IBPS,CNCC,https://www.cncc.cn/en/cnaps/ibps/,2026-12-16,Initial launch and nationwide rollout dates; real-time processing and retail internet banking.
+B2-CHN-037,CHN,first,IBPS,World Bank,https://fastpayments.worldbank.org/node/274,2026-12-16,IBPS implementation year 2010.
+B2-CHN-038,CHN,first,IBPS,CNCC,https://www.cncc.cn/en/cnaps/,2026-12-16,BEPS nationwide rollout June 2006.
+B2-CHN-039,CHN,modern,IBPS nationwide rollout,CNCC,https://www.cncc.cn/en/cnaps/ibps/,2026-12-16,Nationwide rollout January 24 2011.
+B2-CHN-040,CHN,modern,IBPS nationwide rollout,World Bank,https://fastpayments.worldbank.org/node/274,2026-12-16,IBPS system profile.
+B2-KOR-041,KOR,first,Electronic Banking System,Bank of Korea,https://www.bok.or.kr/eng/main/contents.do?menuNo=400106,2026-12-16,EBS established in 2001.
+B2-KOR-042,KOR,first,Electronic Banking System,BIS,https://www.bis.org/publications/quest-speed-payments,2026-12-16,Defines fast and continuous retail service; identifies Korea EBS as first system satisfying both.
+B2-KOR-043,KOR,first,Electronic Banking System,Bank of Korea,https://file-cdn.bok.or.kr/eng/5bd73a5d7debbe6480357aa8260231bb/1/FILE_201803300852539341.pdf,2026-12-16,Indexed historical chapter identifies April 2001 start; URL may require refreshed token.
+B2-KOR-044,KOR,first,Electronic Banking System,BIS,https://www.bis.org/cpmi/paysys/korea.pdf#page=26,2026-12-16,Earlier ATM network provided immediate access to funds.
+B2-KOR-045,KOR,modern,Open Banking,FSC,https://www.fsc.go.kr/eng/pr010101/22275,2026-12-16,Full bank and fintech launch 18 December 2019.
+B2-KOR-046,KOR,modern,Open Banking,FSC,https://www.fsc.go.kr/eng/pr010101/22247,2026-12-16,October 30 pilot in banking sector.
+B2-KOR-047,KOR,modern,Open Banking,FSC,https://www.fsc.go.kr/eng/pr010101/22203,2026-12-16,Standardized money transfer APIs.
+B2-THA-048,THA,first,PromptPay,World Bank,https://fastpayments.worldbank.org/sites/default/files/2021-09/World_Bank_FPS_Thailand_PromptPay_Case_Study.pdf#page=11,2026-12-16,Government payments December 2016; interbank public service 27 January 2017.
+B2-THA-049,THA,first,PromptPay,BOT,https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=681,2026-12-16,Separately identifies ORFT interbank transfers.
+B2-THA-050,THA,first,PromptPay,World Bank,https://fastpayments.worldbank.org/node/483,2026-12-16,Tracker reports 2016 implementation.
+B2-THA-051,THA,modern,PromptPay,World Bank,https://fastpayments.worldbank.org/sites/default/files/2021-09/World_Bank_FPS_Thailand_PromptPay_Case_Study.pdf#page=11,2026-12-16,Continuous real-time national system; public credit transfers 27 January 2017.
+B2-THA-052,THA,modern,PromptPay,BOT,https://www.bot.or.th/en/financial-innovation/digital-finance/digital-payment/promptpay.html,2026-12-16,Alias transfers and lower fees.
+B2-THA-053,THA,modern,PromptPay,Bangkok Bank,https://www.bangkokbank.com/en/about-us/news-and-media/2017/bee37781-accf-4e9a-8391-cc9d3216e4e5,2026-12-16,Official launch ceremony 27 January 2017.
+B2-VNM-054,VNM,first,NAPAS FastFund 247,NAPAS,https://napas.com.vn/napas-va-cac-ngan-hang-chinh-thuc-ra-mat-thuong-hieu-vietqr-va-dich-vu-chuyen-tien-nhanh-napas247-bang-ma-qr-182755.htm,2026-12-16,Existing FastFund transactions recorded 4–15 June 2021.
+B2-VNM-055,VNM,first,NAPAS FastFund 247,NAPAS,https://en.napas.com.vn/development-journey,2026-12-16,Corporate history records VietQR and FastFund in June 2021; 2016 is corporate renaming.
+B2-VNM-056,VNM,first,NAPAS FastFund 247,World Bank,https://fastpayments.worldbank.org/node/204,2026-12-16,Vietnam profile; no implementation year established in retrieved text.
+B2-VNM-057,VNM,modern,VietQR / NAPAS247,NAPAS,https://napas.com.vn/napas-va-cac-ngan-hang-chinh-thuc-ra-mat-thuong-hieu-vietqr-va-dich-vu-chuyen-tien-nhanh-napas247-bang-ma-qr-182755.htm,2026-12-16,Official launch on 15 June 2021 across 14 banks; new QR interface for existing fast transfer network.
+B2-VNM-058,VNM,modern,VietQR / NAPAS247,NAPAS,https://en.napas.com.vn/development-journey,2026-12-16,Confirms June 2021 milestone.
+B2-VNM-059,VNM,modern,VietQR / NAPAS247,Vietnam Development Bank,https://vdb.gov.vn/tin-tuc/13422/14-ngan-hang-ap-dung-chuyen-tien-nhanh-napas247-bang-ma-qr.aspx,2026-12-16,Corroborates participating banks and QR transfer service.

@@ -1,0 +1,84 @@
+specification,iso3,potential_cells,distinct_cohorts,first_target,last_target,control_history_status,earlier_reform_review,verified_control
+bank,COL,51,9,2009,2023,unverified,2019 Transfiya / Visionamos,0
+bank,SEN,51,9,2009,2023,unverified,earlier regional and bilateral arrangements not excluded,0
+bank,ROU,42,8,2009,2022,unverified,2019 Plati Instant; AliasPay development 2020,0
+bank,MAR,34,7,2009,2021,unverified,2018 MarocPay,0
+bank,PRY,34,7,2009,2021,unverified,2022 SPI introduction,0
+bank,ZAF,34,7,2009,2021,unverified,2006 RTC,0
+bank,QAT,28,7,2016,2022,unverified,2020 QMP,0
+bank,EGY,27,6,2009,2020,unverified,2017 wallet switch,0
+bank,KAZ,27,6,2009,2020,unverified,2019 Sunqar,0
+bank,PAK,27,6,2009,2020,unverified,2006/07 1LINK; 2021 Raast bulk,0
+bank,IDN,21,5,2009,2019,unverified,prior shared ATM infrastructure,0
+bank,SAU,21,5,2009,2019,unverified,Earlier qualifying reforms not exhaustively excluded,0
+bank,TUR,21,5,2009,2019,unverified,earlier RPS,0
+bank,VNM,21,5,2009,2019,unverified,prior NAPAS247,0
+bank,BRA,16,4,2009,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+bank,HUN,16,4,2009,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+bank,JOR,16,4,2009,2018,unverified,2014 JoMoPay,0
+bank,MEX,12,3,2009,2017,unverified,2015 continuous SPEI,0
+bank,MYS,9,2,2009,2016,unverified,2006 IBFT,0
+bank,PHL,9,2,2009,2016,unverified,Earlier qualifying reforms not exhaustively excluded,0
+bank,LKA,7,1,2009,2015,unverified,2015 CEFTS introduction,0
+bank,THA,7,1,2009,2015,unverified,earlier ORFT,0
+bank,IND,6,1,2009,2014,unverified,2010 IMPS,0
+bank,MDV,6,3,2019,2021,unverified,Earlier qualifying reforms not exhaustively excluded,0
+bank,CRI,5,1,2009,2013,unverified,2000 TFT/PIN candidate,0
+broad,COL,51,9,2009,2023,unverified,2019 Transfiya / Visionamos,0
+broad,SEN,51,9,2009,2023,unverified,earlier regional and bilateral arrangements not excluded,0
+broad,ROU,42,8,2009,2022,unverified,2019 Plati Instant; AliasPay development 2020,0
+broad,MAR,34,7,2009,2021,unverified,2018 MarocPay,0
+broad,PRY,34,7,2009,2021,unverified,2022 SPI introduction,0
+broad,ZAF,34,7,2009,2021,unverified,2006 RTC,0
+broad,QAT,28,7,2016,2022,unverified,2020 QMP,0
+broad,EGY,27,6,2009,2020,unverified,2017 wallet switch,0
+broad,KAZ,27,6,2009,2020,unverified,2019 Sunqar,0
+broad,PAK,27,6,2009,2020,unverified,2006/07 1LINK; 2021 Raast bulk,0
+broad,IDN,21,5,2009,2019,unverified,prior shared ATM infrastructure,0
+broad,SAU,21,5,2009,2019,unverified,Earlier qualifying reforms not exhaustively excluded,0
+broad,TUR,21,5,2009,2019,unverified,earlier RPS,0
+broad,VNM,21,5,2009,2019,unverified,prior NAPAS247,0
+broad,BRA,16,4,2009,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+broad,HUN,16,4,2009,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+broad,JOR,16,4,2009,2018,unverified,2014 JoMoPay,0
+broad,MEX,12,3,2009,2017,unverified,2015 continuous SPEI,0
+broad,BHR,9,2,2009,2016,unverified,2015 EFTS introduction,0
+broad,MYS,9,2,2009,2016,unverified,2006 IBFT,0
+broad,PHL,9,2,2009,2016,unverified,Earlier qualifying reforms not exhaustively excluded,0
+broad,LKA,7,1,2009,2015,unverified,2015 CEFTS introduction,0
+broad,OMN,7,1,2009,2015,unverified,Earlier qualifying reforms not exhaustively excluded,0
+broad,THA,7,1,2009,2015,unverified,earlier ORFT,0
+broad,IND,6,1,2009,2014,unverified,2010 IMPS,0
+broad,MDV,6,3,2019,2021,unverified,Earlier qualifying reforms not exhaustively excluded,0
+broad,CRI,5,1,2009,2013,unverified,2000 TFT/PIN candidate,0
+broad,MNG,3,2,2016,2017,unverified,2014 low-value FPS,0
+first,URY,46,7,2009,2021,unverified,2023 continuous service,0
+first,PRY,39,6,2009,2020,unverified,2022 SPI introduction,0
+first,SAU,33,5,2009,2019,unverified,Earlier qualifying reforms not exhaustively excluded,0
+first,BRA,28,5,2009,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+first,HUN,28,5,2009,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+first,PER,28,5,2009,2018,unverified,2020 continuous CCE,0
+first,ROU,23,4,2009,2017,unverified,2019 Plati Instant; AliasPay development 2020,0
+first,KEN,15,3,2009,2015,unverified,2017 PesaLink,0
+first,OMN,15,3,2009,2015,unverified,Earlier qualifying reforms not exhaustively excluded,0
+first,BHR,9,3,2009,2013,unverified,2015 EFTS introduction,0
+first,LKA,9,3,2009,2013,unverified,2015 CEFTS introduction,0
+first,MEX,9,3,2009,2013,unverified,2015 continuous SPEI,0
+first,QAT,4,2,2016,2018,unverified,2020 QMP,0
+first,MDV,3,2,2020,2021,unverified,Earlier qualifying reforms not exhaustively excluded,0
+first,POL,2,1,2009,2010,unverified,2012 Express Elixir,0
+narrow,COL,21,6,2018,2023,unverified,2019 Transfiya / Visionamos,0
+narrow,SEN,21,6,2018,2023,unverified,earlier regional and bilateral arrangements not excluded,0
+narrow,QAT,15,5,2018,2022,unverified,2020 QMP,0
+narrow,MAR,10,4,2018,2021,unverified,2018 MarocPay,0
+narrow,ZAF,10,4,2018,2021,unverified,2006 RTC,0
+narrow,EGY,6,3,2018,2020,unverified,2017 wallet switch,0
+narrow,KAZ,6,3,2018,2020,unverified,2019 Sunqar,0
+narrow,MDV,6,3,2019,2021,unverified,Earlier qualifying reforms not exhaustively excluded,0
+narrow,PAK,6,3,2018,2020,unverified,2006/07 1LINK; 2021 Raast bulk,0
+narrow,IDN,3,2,2018,2019,unverified,prior shared ATM infrastructure,0
+narrow,SAU,3,2,2018,2019,unverified,Earlier qualifying reforms not exhaustively excluded,0
+narrow,TUR,3,2,2018,2019,unverified,earlier RPS,0
+narrow,BRA,1,1,2018,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+narrow,HUN,1,1,2018,2018,unverified,Earlier qualifying reforms not exhaustively excluded,0
+narrow,JOR,1,1,2018,2018,unverified,2014 JoMoPay,0

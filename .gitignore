@@ -5,6 +5,12 @@
 venv/
 *.csv
 !data/sample_*.csv
+!FastPayment_Portable_Project/
+!FastPayment_Portable_Project/*.csv
+!FastPayment_Portable_Project/**/*.csv
 Thumbs.db
 desktop.ini
 *.tmp
+!FastPayment_Portable_Project/
+!FastPayment_Portable_Project/*.csv
+!FastPayment_Portable_Project/**/*.csv
